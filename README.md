@@ -1,8 +1,4 @@
 # MPC México — sitio + panel de administración
-
-Réplica de https://mpcmx.regiosdigitales.com (WordPress + Elementor + WooCommerce) sobre la base
-estándar de `fletrack-app`: Next.js 15, contenido en `data/*.json` y panel en `/admin`.
-
 ## Arrancar
 ```
 npm install
