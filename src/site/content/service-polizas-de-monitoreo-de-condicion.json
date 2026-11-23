@@ -1,0 +1,210 @@
+{
+  "hero": {
+    "eyebrow": "Pólizas de monitoreo de condición",
+    "title": "Monitoreo de condición continuo para una operación más confiable."
+  },
+  "intro": {
+    "eyebrow": "Mayor confiabilidad, menos incertidumbre",
+    "title": "Mantenimiento basado en la <em>condición real </em>de tus equipos",
+    "paras": [
+      "<p>Las <strong>pólizas de monitoreo de condición</strong> de MPC establecen un programa periódico de supervisión y diagnóstico, diseñado de acuerdo con los <strong>activos críticos</strong> y las <strong>necesidades de cada planta</strong>.</p>",
+      "<p>Mediante <strong>inspecciones, análisis de tendencias y diagnóstico especializado</strong>, detectamos cambios en tus equipos para <strong>anticipar fallas, priorizar intervenciones y planificar paros con precisión</strong>.</p>"
+    ],
+    "buttons": [
+      {
+        "label": "Agenda una llamada",
+        "href": "/contacto/"
+      }
+    ],
+    "image": "/assets/la-mejor-empresa-de-mantenimiento-predictivo-en-monterrey.png"
+  },
+  "value": {
+    "eyebrow": "El valor de las pólizas de monitoreo de condición",
+    "title": "Diagnóstico con <em>criterio de expertos</em> para decidir dónde, cuándo y cómo intervenir.",
+    "cards": [
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 13a2 2 0 0 0 2-2V7a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0V4a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0v-4a2 2 0 0 1 2-2\"></path></svg>",
+        "title": "Anticipación de fallas",
+        "text": "Detecta condiciones anormales antes de que evolucionen en fallas críticas."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z\"></path><path d=\"M7 10v12\"></path></svg>",
+        "title": "Decisiones con certeza",
+        "text": "Convierte información técnica en decisiones oportunas y confiables."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"12\"></line><line x1=\"12\" x2=\"12.01\" y1=\"16\" y2=\"16\"></line></svg>",
+        "title": "Priorización de activos",
+        "text": "Enfoca los recursos de mantenimiento donde existe mayor riesgo operativo."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"2\" x2=\"5\" y1=\"12\" y2=\"12\"></line><line x1=\"19\" x2=\"22\" y1=\"12\" y2=\"12\"></line><line x1=\"12\" x2=\"12\" y1=\"2\" y2=\"5\"></line><line x1=\"12\" x2=\"12\" y1=\"19\" y2=\"22\"></line><circle cx=\"12\" cy=\"12\" r=\"7\"></circle><circle cx=\"12\" cy=\"12\" r=\"3\"></circle></svg>",
+        "title": "Diagnóstico especializado",
+        "text": "Identifica causas y severidad para definir la acción de mantenimiento correcta."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"10\" x2=\"14\" y1=\"2\" y2=\"2\"></line><line x1=\"12\" x2=\"15\" y1=\"14\" y2=\"11\"></line><circle cx=\"12\" cy=\"14\" r=\"8\"></circle></svg>",
+        "title": "Paros planificados",
+        "text": "Programa intervenciones con anticipación y reduce impactos en la operación."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path><path d=\"M16 3.128a4 4 0 0 1 0 7.744\"></path><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"></path><circle cx=\"9\" cy=\"7\" r=\"4\"></circle></svg>",
+        "title": "Optimización de recursos",
+        "text": "Enfoca tiempo, personal y presupuesto donde realmente generan valor."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 3v16a2 2 0 0 0 2 2h16\"></path><path d=\"M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7\"></path></svg>",
+        "title": "Confiabilidad continua",
+        "text": "Mantén la confiabilidad de tus activos con seguimiento permanente de su condición."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"m9 12 2 2 4-4\"></path></svg>",
+        "title": "Certidumbre operativa",
+        "text": "Obtén mayor control sobre tus activos y confianza en cada decisión."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "El proceso de una póliza de monitoreo",
+    "title": "Así llevamos la <em>confiabilidad </em> a los activos de tu planta.",
+    "lead": "<p>Integramos monitoreo, diagnóstico y tecnología especializada para anticipar fallas y convertir la condición de tus equipos en decisiones de mantenimiento.</p>",
+    "button": {
+      "label": "¡Solicita una cotización!",
+      "href": "/contacto/"
+    },
+    "steps": [
+      {
+        "n": "01.",
+        "title": "Levantamiento",
+        "text": "<p>Identificamos equipos, puntos de medición y frecuencias para establecer una <strong>estrategia de monitoreo efectiva</strong>.</p>"
+      },
+      {
+        "n": "02.",
+        "title": "Planeación",
+        "text": "<p>Diseñamos rutas, periodicidades y áreas de monitoreo para garantizar una <strong>cobertura eficiente</strong> de tus <strong>activos críticos</strong>.</p>"
+      },
+      {
+        "n": "03.",
+        "title": "Priorización",
+        "text": "<p>Priorizamos equipos, condiciones y riesgos para enfocar los <strong>esfuerzos de mantenimiento donde generan mayor impacto</strong>.</p>"
+      },
+      {
+        "n": "04.",
+        "title": "Monitoreo",
+        "text": "<p>Realizamos <strong>lecturas periódicas con tecnología especializada para detectar</strong> anomalías y cambios en la condición operativa.</p>"
+      },
+      {
+        "n": "05.",
+        "title": "Diagnóstico",
+        "text": "<p>Analizamos resultados, tendencias y patrones para <strong>identificar causas y determinar la severidad de cada condición</strong>.</p>"
+      },
+      {
+        "n": "06.",
+        "title": "Seguimiento",
+        "text": "<p>Integramos resultados y recomendaciones en <strong>ORIOS</strong> para mantener <strong>visibilidad sobre la condición de todos tus activos</strong>.</p>"
+      }
+    ],
+    "benefits": []
+  },
+  "techniques": null,
+  "industries": {
+    "title": "Así ayudan las pólizas de monitoreo de condición a las diferentes industrias.",
+    "lead": "<p>Cada industria enfrenta equipos, procesos y condiciones de operación diferentes. El <strong>monitoreo de condición</strong> permite conocer el estado real de tus activos, detectar cambios antes de que se conviertan en fallas y tomar decisiones de mantenimiento basadas en datos.</p>",
+    "button": {
+      "label": "Ver industrias",
+      "href": "/industrias/"
+    },
+    "tabs": [
+      {
+        "title": "Acerera",
+        "html": "<p>En la industria acerera, los equipos operan bajo <strong>altas cargas, temperaturas extremas y condiciones de trabajo exigentes</strong>, por lo que una falla puede generar paros costosos y afectar toda la cadena de producción.</p><p>El monitoreo de condición permite identificar cambios en el comportamiento de <strong>motores, reductores, ventiladores, bombas y otros activos críticos</strong>, anticipando posibles fallas para planificar intervenciones y mantener la continuidad de la operación.</p>"
+      },
+      {
+        "title": "Cementera",
+        "html": "<p>La producción de cemento depende de equipos que trabajan de forma continua y bajo condiciones severas. Una falla en un activo crítico puede detener procesos completos y generar importantes pérdidas de productividad.</p><p>Mediante el monitoreo de condición es posible conocer el estado real de <strong>molinos, trituradoras, ventiladores, transportadores, motores y reductores</strong>, detectando anomalías con anticipación para intervenir en el momento adecuado.</p>"
+      },
+      {
+        "title": "Papelera",
+        "html": "<p>Las líneas de producción de la industria papelera dependen de numerosos equipos que trabajan de manera continua y sincronizada. Una falla en un solo activo puede generar interrupciones que impacten directamente la productividad de toda la línea.</p><p>A través del monitoreo de condición, MPC identifica cambios en el comportamiento de <strong>motores, rodillos, reductores, ventiladores y otros activos críticos</strong>, permitiendo anticipar problemas y programar intervenciones con mayor precisión.</p>"
+      },
+      {
+        "title": "Minería",
+        "html": "<p>La minería opera con equipos sometidos a <strong>altas cargas, vibraciones, polvo y condiciones ambientales exigentes</strong>. En este entorno, una falla puede significar no solo un costo de reparación, sino una interrupción importante de la operación.</p><p>El monitoreo de condición permite conocer el comportamiento de <strong>trituradoras, molinos, bandas transportadoras, motores, bombas y otros activos críticos</strong>, identificando señales tempranas de deterioro para anticipar fallas y planificar intervenciones sin comprometer la continuidad operativa.</p>"
+      },
+      {
+        "title": "Automotriz",
+        "html": "<p>En la industria automotriz, la disponibilidad de las líneas de producción es crítica. Los paros inesperados pueden afectar volúmenes de producción, tiempos de entrega y eficiencia operativa, haciendo de la confiabilidad un factor estratégico.</p><p>El monitoreo de condición permite evaluar continuamente equipos como <strong>motores, reductores, transportadores, ventiladores y maquinaria de producción</strong>, detectando desviaciones antes de que provoquen una interrupción y facilitando decisiones de mantenimiento basadas en la condición real.</p>"
+      },
+      {
+        "title": "Alimentos",
+        "html": "<p>Una operación continua es esencial en la industria alimentaria, donde un paro inesperado puede afectar la producción, los tiempos de entrega y la eficiencia de toda la planta. Por ello, conocer la condición de los equipos antes de que fallen es una ventaja operativa.</p><p>El monitoreo de condición permite detectar anomalías en <strong>motores, bombas, reductores, ventiladores y equipos de producción</strong>, ayudando a planificar el mantenimiento sin esperar a que una falla interrumpa el proceso.</p>"
+      },
+      {
+        "title": "Química",
+        "html": "<p>En la industria química, la confiabilidad de los equipos es fundamental para mantener procesos estables, seguros y eficientes. Las condiciones de operación y la criticidad de ciertos activos hacen indispensable detectar cualquier cambio antes de que evolucione en una falla.</p><p>MPC monitorea la condición de <strong>bombas, motores, compresores, ventiladores y otros equipos rotativos</strong>, proporcionando información técnica para priorizar intervenciones, reducir riesgos y mantener la continuidad de los procesos.</p>"
+      }
+    ]
+  },
+  "banner": "Tu aliado en <em>confiabilidad</em>.",
+  "faq": {
+    "eyebrow": "Preguntas frecuentes",
+    "title": "Lo que necesitas saber.",
+    "items": [
+      {
+        "q": "¿Qué es una póliza de monitoreo de condición?",
+        "a": "<p>Es un servicio especializado mediante el cual MPC monitorea periódicamente la condición de tus activos para detectar anomalías, anticipar posibles fallas y ayudarte a tomar decisiones de mantenimiento con información técnica confiable.</p>"
+      },
+      {
+        "q": "¿Qué equipos pueden incluirse en una póliza?",
+        "a": "<p>Principalmente equipos rotativos como motores, bombas, reductores, ventiladores, compresores, molinos y otros activos críticos. La cobertura se define de acuerdo con las características y necesidades de cada planta.</p>"
+      },
+      {
+        "q": "¿Cómo se determina qué equipos deben monitorearse?",
+        "a": "<p>Realizamos un levantamiento inicial para identificar los activos, evaluar su criticidad, establecer puntos de medición y definir la frecuencia adecuada de monitoreo.</p>"
+      },
+      {
+        "q": "¿Cada cuánto se realizan los monitoreos?",
+        "a": "<p>La periodicidad depende de la criticidad, condición y características de cada activo. Con base en nuestro diagnóstico inicial establecemos una frecuencia de monitoreo adecuada para tu operación.</p>"
+      },
+      {
+        "q": "¿Qué tecnología utilizan para realizar el monitoreo?",
+        "a": "<p>Utilizamos analizadores y tecnología especializada para obtener información precisa sobre la condición de los activos, complementada con el análisis y experiencia de nuestros especialistas.</p>"
+      },
+      {
+        "q": "¿Qué sucede cuando detectan una anomalía?",
+        "a": "<p>Analizamos su comportamiento, determinamos su severidad y emitimos recomendaciones para que tu equipo pueda priorizar acciones y planificar la intervención antes de que evolucione en una falla.</p>"
+      },
+      {
+        "q": "¿MPC realiza únicamente el monitoreo o también el diagnóstico?",
+        "a": "<p>MPC integra el proceso completo: <strong>medición, análisis, diagnóstico y recomendación</strong>, para que los datos obtenidos se conviertan en acciones concretas de mantenimiento.</p>"
+      },
+      {
+        "q": "¿Cómo puedo consultar los resultados de los monitoreos?",
+        "a": "<p>Los resultados y recomendaciones se gestionan a través de <strong>ORIOS</strong>, nuestra plataforma de seguimiento, donde puedes consultar la condición y evolución de los activos de tu planta.</p>"
+      },
+      {
+        "q": "¿Puedo contratar una póliza si ya cuento con personal de mantenimiento?",
+        "a": "<p>Sí. Podemos integrarnos como una extensión de tu equipo de confiabilidad o trabajar bajo un esquema híbrido, brindando acompañamiento y conocimiento especializado a tu personal.</p>"
+      },
+      {
+        "q": "¿Qué beneficios genera una póliza de monitoreo de condición?",
+        "a": "<p>Permite <strong>anticipar fallas, reducir paros no programados, priorizar recursos, planificar intervenciones y aumentar la disponibilidad de los activos</strong>.</p>"
+      }
+    ]
+  },
+  "cta": {
+    "pill": "La confiabilidad de tu planta al siguiente nivel",
+    "title": "Convierte la condición de tus equipos en <em>certidumbre operativa</em>.",
+    "text": "<p>Construye una estrategia de monitoreo diseñada para tu operación.</p>",
+    "buttons": [
+      {
+        "label": "Agendemos una llamada",
+        "href": "/contacto/"
+      },
+      {
+        "label": "Ver casos de estudio",
+        "href": "/casos-de-estudio/"
+      }
+    ]
+  }
+}

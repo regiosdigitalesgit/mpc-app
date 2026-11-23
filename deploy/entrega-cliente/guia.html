@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>MPC México · Guía de instalación del sitio web</title>
+<style>
+@font-face { font-family: Switzer; src: url('../../public/fonts/Switzer-Variable.ttf'); font-weight: 100 900; }
+@font-face { font-family: Zalando; src: url('../../public/fonts/ZalandoSansExpanded-VariableFont_wght.ttf'); font-weight: 100 900; }
+@page { size: Letter; margin: 18mm 18mm 20mm; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Switzer, Arial, sans-serif; color: #050E2B; font-size: 10.5pt; line-height: 1.55; }
+.cover { background: linear-gradient(135deg, #0036B8, #0057FF); color: #fff; border-radius: 18px; padding: 34px 36px 30px; margin-bottom: 26px; }
+.cover img { height: 30px; }
+.kicker { font-family: Zalando, Arial, sans-serif; font-size: 8pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #C8FF00; margin: 26px 0 8px; }
+h1 { font-size: 26pt; line-height: 1.08; letter-spacing: -.02em; font-weight: 600; margin: 0; }
+.cover p { margin: 12px 0 0; font-size: 11pt; opacity: .92; max-width: 520px; }
+.meta { display: flex; gap: 26px; margin-top: 22px; font-size: 9pt; }
+.meta b { display: block; font-size: 10.5pt; }
+h2 { font-size: 14.5pt; font-weight: 600; letter-spacing: -.01em; margin: 26px 0 8px; padding-top: 4px; break-after: avoid; }
+h2 span { display: inline-grid; place-items: center; width: 24px; height: 24px; margin-right: 8px; border-radius: 7px; background: #0057FF; color: #fff; font-size: 10pt; vertical-align: 2px; }
+h3 { font-size: 11pt; margin: 16px 0 4px; break-after: avoid; }
+p { margin: 6px 0; }
+ol, ul { margin: 6px 0; padding-left: 20px; }
+li { margin: 4px 0; }
+code { font-family: Consolas, monospace; font-size: 9.5pt; background: #EEF3FF; color: #0036B8; padding: 1px 5px; border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 9.5pt; break-inside: avoid; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid #E3E8F2; vertical-align: top; }
+th { background: #F3F6FB; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .06em; color: #4B587A; }
+.box { border-radius: 12px; padding: 12px 16px; margin: 12px 0; break-inside: avoid; }
+.box--warn { background: #FFF6E5; border: 1px solid #F5D7A1; }
+.box--info { background: #EEF3FF; border: 1px solid #CCDAFF; }
+.box b:first-child { display: block; margin-bottom: 2px; }
+.step { break-inside: avoid; }
+.foot { margin-top: 30px; padding-top: 12px; border-top: 1px solid #E3E8F2; font-size: 8.5pt; color: #4B587A; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <img src="../../public/assets/isotipo-mpc-blanco.svg" alt="MPC">
+  <p class="kicker">Guía de instalación</p>
+  <h1>Sitio web de MPC México</h1>
+  <p>Cómo publicar el sitio y su panel de administración en un hosting con cPanel. La primera publicación es en la versión de pruebas <b>nuevo.mpc.mx</b>, oculta de Google.</p>
+  <div class="meta">
+    <div>Archivo<b>mpc-deploy.zip</b></div>
+    <div>Dominio<b>nuevo.mpc.mx</b></div>
+    <div>Versión<b>6 de noviembre de 2026</b></div>
+  </div>
+</div>
+
+<div class="box box--warn"><b>Confidencial</b>El zip trae el archivo <code>.env.production</code> con el acceso al panel. No lo compartas ni lo subas a un lugar público. El usuario y la contraseña del panel se entregan por separado.</div>
+
+<h2><span>1</span>Qué trae el paquete</h2>
+<p>Es el sitio ya compilado: no hay que compilar ni instalar nada adicional en el servidor.</p>
+<table>
+  <tr><th>Archivo o carpeta</th><th>Para qué sirve</th></tr>
+  <tr><td><code>app.js</code></td><td>Archivo de arranque que ejecuta cPanel</td></tr>
+  <tr><td><code>server.js</code>, <code>.next-build/</code>, <code>node_modules/</code>, <code>src/</code></td><td>El sitio compilado y lo necesario para que funcione</td></tr>
+  <tr><td><code>public/</code></td><td>Imágenes, tipografías, estilos y scripts</td></tr>
+  <tr><td><code>data/</code></td><td>Todo lo que se edita desde el panel: textos, menú, cursos, vacantes, artículos, casos, productos, formularios y SEO. Los prospectos (CRM) van vacíos</td></tr>
+  <tr><td><code>.env.production</code></td><td>Acceso al panel, llave de sesión, dominio y modo oculto de Google</td></tr>
+</table>
+
+<h2><span>2</span>Requisitos del hosting</h2>
+<ul>
+  <li>cPanel con la herramienta <b>Setup Node.js App</b> (CloudLinux / Passenger).</li>
+  <li><b>Node.js 24</b> (recomendada). También funciona con 22.23.4 o posterior; no uses versiones de la 22 anteriores a 22.23.4.</li>
+  <li>El <code>package.json</code> trae las versiones exactas de las dependencias (las mismas que se probaron) y el arranque <code>node app.js</code>. Si el hosting corre “Run NPM Install”, instala exactamente lo mismo.</li>
+  <li>Unos 75 MB de espacio libre, más el que ocupen las imágenes y CV que se reciban con el tiempo.</li>
+  <li>Una cuenta de correo del dominio para los avisos de formularios (paso 4).</li>
+</ul>
+
+<h2><span>3</span>Publicación paso a paso</h2>
+
+<div class="step"><h3>3.1 Crea el subdominio (si no existe)</h3>
+<ul>
+  <li>cPanel → <b>Domains</b> → <b>Create A New Domain</b> → <code>nuevo.mpc.mx</code>. Desmarca “Share document root”.</li>
+  <li>Si el DNS de <code>mpc.mx</code> no está en este cPanel (por ejemplo, en Cloudflare), crea allá un registro <b>A</b> llamado <code>nuevo</code> que apunte a la IP del hosting (cPanel → General Information → Shared IP Address).</li>
+</ul></div>
+
+<div class="step"><h3>3.2 Crea la aplicación</h3>
+<ol>
+  <li>cPanel → <b>Setup Node.js App</b> → <b>Create Application</b>.</li>
+  <li>Node.js version: <b>24</b> (mínimo 22.23.4).</li>
+  <li>Application mode: <b>Production</b>.</li>
+  <li>Application root: <code>mpc</code> (queda en <code>/home/TU_USUARIO/mpc</code>).</li>
+  <li>Application URL: <code>nuevo.mpc.mx</code>, sin subcarpeta.</li>
+  <li>Application startup file: <code>app.js</code>.</li>
+  <li>Clic en <b>Create</b>. <b>No</b> presiones “Run NPM Install”.</li>
+  <li>En la misma pantalla presiona <b>Stop App</b>.</li>
+</ol></div>
+
+<div class="step"><h3>3.3 Sube el paquete</h3>
+<ol>
+  <li>cPanel → <b>File Manager</b> → entra a la carpeta <code>mpc</code>.</li>
+  <li>Borra lo que cPanel haya creado ahí (normalmente un <code>app.js</code> de ejemplo y la carpeta <code>public</code>). Si ves un acceso directo llamado <code>node_modules</code>, déjalo por ahora (ver 3.5).</li>
+  <li><b>Upload</b> → sube <code>mpc-deploy.zip</code>.</li>
+  <li>Clic derecho en el zip → <b>Extract</b> → extrae en la misma carpeta <code>mpc</code>.</li>
+  <li>Activa <b>Settings → Show Hidden Files</b> y confirma que existen <code>.env.production</code> y <code>.next-build</code>.</li>
+  <li>Borra el zip cuando termine de extraerse.</li>
+</ol></div>
+
+<div class="step"><h3>3.4 Arranca el sitio</h3>
+<ol>
+  <li>Setup Node.js App → <b>Start App</b> (o <b>Restart</b>).</li>
+  <li>cPanel → <b>SSL/TLS Status</b> → <b>Run AutoSSL</b>, para que abra con <code>https://</code>.</li>
+  <li>Abre <code>https://nuevo.mpc.mx</code>: debe cargar el inicio.</li>
+</ol></div>
+
+<div class="step"><h3>3.5 Solo si cPanel marca un error con <code>node_modules</code></h3>
+<p>Si al arrancar aparece <i>“application should not contain folder node_modules”</i>: borra la carpeta <code>node_modules</code> que venía en el zip, presiona <b>Run NPM Install</b> en Setup Node.js App y después <b>Restart</b>.</p></div>
+
+<h2><span>4</span>Después de publicar</h2>
+<ol>
+  <li><b>Cambia la contraseña del panel.</b> Entra a <code>https://nuevo.mpc.mx/admin/</code> → <b>Mi cuenta</b> y define una nueva.</li>
+  <li><b>Configura el correo.</b> Panel → <b>Correo electrónico</b>: servidor SMTP, usuario, contraseña y el correo que recibirá los avisos. Con una cuenta del mismo cPanel el servidor suele ser <code>mail.mpc.mx</code>, puerto 465. Sin esto los formularios sí se guardan en <b>Prospectos</b>, pero no llega aviso por correo.</li>
+  <li><b>Activa la analítica.</b> Panel → <b>Integraciones</b>: pega el ID de Google Analytics (y, si lo usan, Microsoft Clarity).</li>
+  <li><b>Prueba los formularios:</b> uno de contacto, una inscripción a curso y una postulación con CV. Deben aparecer en <b>Prospectos</b>.</li>
+  <li><b>Confirma que está oculto:</b> <code>https://nuevo.mpc.mx/robots.txt</code> debe decir <code>Disallow: /</code>.</li>
+</ol>
+
+<h2><span>5</span>Actualizaciones</h2>
+<p>Cuando haya una versión nueva del sitio recibirás <code>mpc-actualizacion.zip</code>. Para instalarla: <b>Stop App</b> → súbelo a <code>mpc/</code> → <b>Extract</b> (reemplazar archivos) → <b>Restart</b>.</p>
+<div class="box box--info"><b>No se pierde nada</b>Ese paquete no trae <code>data/</code> ni <code>.env.production</code>: conserva lo editado en el panel, los prospectos, los CV recibidos y la contraseña.</div>
+
+<h2><span>6</span>Lanzamiento en mpc.mx</h2>
+<p>Cuando el sitio pase de pruebas a definitivo:</p>
+<ol>
+  <li>En <code>mpc/.env.production</code> cambia <code>SITE_URL=https://nuevo.mpc.mx</code> por <code>SITE_URL=https://mpc.mx</code> y <b>borra la línea</b> <code>SITE_NOINDEX=1</code>.</li>
+  <li>En Setup Node.js App cambia el Application URL a <code>mpc.mx</code> y presiona <b>Restart</b>.</li>
+  <li>Corre AutoSSL para <code>mpc.mx</code>, confirma que <code>https://mpc.mx/robots.txt</code> ya permite el acceso y envía <code>https://mpc.mx/sitemap.xml</code> en Google Search Console.</li>
+  <li>Las direcciones del sitio anterior (blog por fecha, <code>/producto/…</code>, <code>/tienda</code>, etc.) ya redirigen solas a las nuevas.</li>
+</ol>
+
+<h2><span>7</span>Respaldo</h2>
+<p>Respalda la carpeta <code>mpc/data/</code> con regularidad (File Manager → Compress). Es lo único que cambia con el uso: textos, prospectos, CV recibidos e imágenes subidas.</p>
+
+<h2><span>8</span>Si algo falla</h2>
+<table>
+  <tr><th>Síntoma</th><th>Qué revisar</th></tr>
+  <tr><td>Página en blanco o error 503</td><td>Que la versión de Node sea 24 (o 22.23.4 como mínimo), y presionar Restart. El detalle del error está en <code>mpc/stderr.log</code>.</td></tr>
+  <tr><td>El panel no guarda cambios</td><td>Permisos de escritura en <code>data/</code>: 755 en carpetas y 644 en archivos.</td></tr>
+  <tr><td>No abre con https</td><td>Esperar a que AutoSSL termine (unos minutos) y a que el DNS de <code>nuevo</code> apunte al hosting.</td></tr>
+  <tr><td>No llegan avisos de formularios</td><td>Los datos SMTP en Panel → Correo electrónico. Los mensajes igual quedan en Prospectos.</td></tr>
+</table>
+
+<p class="foot">MPC México · Sitio web y panel de administración · Guía de instalación para cPanel.</p>
+</body>
+</html>

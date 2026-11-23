@@ -1,0 +1,267 @@
+{
+  "hero": {
+    "eyebrow": "Plataforma ORIOS",
+    "title": "La condición de tus activos, <em>siempre disponible</em>.",
+    "lead": "ORIOS es el software de monitoreo de condición de MPC. El resultado del análisis de vibraciones efectuado por analistas certificados, presentado de una manera sencilla y práctica.",
+    "image": "/assets/orios/orios-screen.png",
+    "buttons": [
+      {
+        "label": "Solicitar una demo",
+        "href": "/contacto/"
+      },
+      {
+        "label": "Ver recorrido",
+        "href": "#recorrido"
+      }
+    ]
+  },
+  "pillars": {
+    "eyebrow": "Presentamos ORIOS",
+    "title": "Sencilla gestión del <em>monitoreo de condición</em>.",
+    "lead": "Desarrollada por MPC para que la información de tus equipos esté en línea en todo momento: sabrás cuándo un reporte está disponible, con el diagnóstico y la criticidad de cada posible falla.",
+    "items": [
+      {
+        "icon": "calendar",
+        "title": "Calendarización",
+        "text": "Calendarización del monitoreo y análisis de vibraciones de cada ruta."
+      },
+      {
+        "icon": "news",
+        "title": "Reportes en línea",
+        "text": "Entrega de reportes justo en el momento en que se generan."
+      },
+      {
+        "icon": "book",
+        "title": "Historial",
+        "text": "Historial del diagnóstico y del mantenimiento de cada equipo desde el inicio."
+      }
+    ]
+  },
+  "tour": {
+    "eyebrow": "Recorrido por ORIOS",
+    "title": "Del monitoreo a la <em>decisión</em>, en una sola plataforma.",
+    "steps": [
+      {
+        "key": "dashboard",
+        "label": "Dashboard",
+        "title": "Situación actual de la planta",
+        "text": "El Dashboard presenta el porcentaje de activos por prioridad y los indicadores de cumplimiento del programa de monitoreo, para conocer el estado de toda la planta de un vistazo.",
+        "points": [
+          "Activos por prioridad: P1, P2 y DL",
+          "Cumplimiento real, de operación y standby",
+          "Equipos no monitoreados y rutas pendientes"
+        ],
+        "image": "/assets/orios/orios-screen.png"
+      },
+      {
+        "key": "reportes",
+        "label": "Reportes",
+        "title": "Reportes de monitoreo en línea",
+        "text": "Cada reporte muestra el diagnóstico por equipo y componente, la recomendación del analista y la evidencia de la medición, disponible en cuanto se genera.",
+        "points": [
+          "Diagnóstico por componente",
+          "Recomendación de mantenimiento",
+          "Imágenes y espectros de la medición"
+        ],
+        "image": "/assets/orios/seccion1.png"
+      },
+      {
+        "key": "equipos",
+        "label": "Equipos",
+        "title": "Estatus e historial de equipos",
+        "text": "Resumen del estatus de cada equipo a nivel planta, ruta o individual, con su historial de condición para identificar tendencias y fallas recurrentes.",
+        "points": [
+          "Estatus por planta, ruta y equipo",
+          "Historial de condición",
+          "Filtros por línea y área"
+        ],
+        "image": "/assets/orios/seccion-2.png"
+      },
+      {
+        "key": "seguimiento",
+        "label": "Seguimiento",
+        "title": "Intervenciones y retroalimentación",
+        "text": "Registra las intervenciones realizadas y la retroalimentación de mantenimiento para cerrar el ciclo entre el diagnóstico y la acción en planta.",
+        "points": [
+          "Registro de intervenciones",
+          "Retroalimentación del personal",
+          "Notificaciones por correo electrónico"
+        ],
+        "image": "/assets/orios/macbook2.png"
+      }
+    ]
+  },
+  "priorities": {
+    "eyebrow": "Prioridad de cada activo",
+    "title": "Un código claro para <em>decidir dónde actuar</em>.",
+    "lead": "ORIOS clasifica la condición de cada equipo para que el equipo de mantenimiento priorice sus intervenciones.",
+    "items": [
+      {
+        "code": "P1",
+        "tone": "p1",
+        "title": "Situación de emergencia",
+        "text": "Condición crítica que requiere atención inmediata.",
+        "status": "Alerta activa",
+        "diag": "Falla en rodamiento",
+        "detail": "Impactos repetitivos en la frecuencia de falla de la pista exterior.",
+        "value": 11.2,
+        "zone": 92,
+        "action": "Intervenir de inmediato"
+      },
+      {
+        "code": "P2",
+        "tone": "p2",
+        "title": "Fuera de límites permisibles",
+        "text": "Condición anormal que debe programarse para intervención.",
+        "status": "En observación",
+        "diag": "Desbalance",
+        "detail": "Componente dominante a la velocidad de giro (1X) por encima del límite.",
+        "value": 5.6,
+        "zone": 62,
+        "action": "Programar intervención"
+      },
+      {
+        "code": "DL",
+        "tone": "dl",
+        "title": "Dentro de límites",
+        "text": "Equipo operando en condición aceptable.",
+        "status": "Operación normal",
+        "diag": "Sin anomalías",
+        "detail": "Vibración estable, dentro de los límites permisibles del equipo.",
+        "value": 1.8,
+        "zone": 18,
+        "action": "Continuar monitoreo"
+      }
+    ],
+    "note": "Señales y valores ilustrativos. Zonas de severidad de referencia según ISO 10816 / 20816."
+  },
+  "features": {
+    "eyebrow": "Funciones",
+    "title": "La información que necesitas, <em>disponible en todo momento</em>.",
+    "items": [
+      {
+        "icon": "news",
+        "title": "Reportes de fallas",
+        "text": "Reportes de las fallas diagnosticadas en cada uno de los equipos."
+      },
+      {
+        "icon": "book",
+        "title": "Información detallada de equipos",
+        "text": "Información de cada equipo y su historial desde el inicio."
+      },
+      {
+        "icon": "check",
+        "title": "Registro de intervenciones",
+        "text": "Registro y seguimiento de las intervenciones efectuadas a los equipos."
+      },
+      {
+        "icon": "users",
+        "title": "Retroalimentación de mantenimiento",
+        "text": "Retroalimentación de los mantenimientos realizados por el personal."
+      },
+      {
+        "icon": "mail",
+        "title": "Notificaciones y alertas",
+        "text": "Notificaciones y alertas automatizadas por correo electrónico."
+      },
+      {
+        "icon": "wave",
+        "title": "Estadísticas de desempeño",
+        "text": "KPI y estadísticas de desempeño de los activos para tener un panorama de tu planta."
+      },
+      {
+        "icon": "bolt",
+        "title": "Gráficas de síntomas",
+        "text": "Gráficas de los síntomas reportados para conocer la situación de tu planta."
+      },
+      {
+        "icon": "box",
+        "title": "Filtros y exportación",
+        "text": "Filtros y exportación de datos para manipularlos fácilmente."
+      }
+    ]
+  },
+  "ally": {
+    "eyebrow": "Tu mejor aliado en confiabilidad",
+    "title": "Define tu plan de <em>acciones de mantenimiento</em>.",
+    "paras": [
+      "ORIOS te permite consultar tus tipos de fallas más recurrentes y de mayor impacto para determinar las prioridades de mantenimiento.",
+      "Obtén estadísticas reales sobre el cumplimiento del programa de monitoreo de condición y la situación actual de todos tus equipos en cualquier momento."
+    ],
+    "image": "/assets/orios/seccion-2-2.png",
+    "chart": {
+      "title": "¿Cuándo conviene intervenir?",
+      "subtitle": "Condición del activo vs. costo de la intervención",
+      "stages": [
+        {
+          "code": "DL",
+          "tone": "dl",
+          "from": 0,
+          "to": 0.42,
+          "title": "Intervención planeada",
+          "text": "El monitoreo de condición detecta la falla en su etapa inicial. Hay tiempo para programar, conseguir refacciones y elegir la ventana de paro."
+        },
+        {
+          "code": "P2",
+          "tone": "p2",
+          "from": 0.42,
+          "to": 0.74,
+          "title": "Intervención programada",
+          "text": "La condición ya está fuera de límites. Todavía se puede decidir cuándo intervenir, con menos margen."
+        },
+        {
+          "code": "P1",
+          "tone": "p1",
+          "from": 0.74,
+          "to": 1,
+          "title": "Intervención de emergencia",
+          "text": "La falla está avanzada: paro no programado, mayor costo y riesgo de daño en otros componentes."
+        }
+      ],
+      "points": [
+        {
+          "x": 0.16,
+          "label": "Análisis de vibraciones"
+        },
+        {
+          "x": 0.3,
+          "label": "Análisis de motores eléctricos"
+        },
+        {
+          "x": 0.46,
+          "label": "Termografía infrarroja"
+        },
+        {
+          "x": 0.7,
+          "label": "Ruido audible",
+          "late": true
+        },
+        {
+          "x": 0.82,
+          "label": "Calor al tacto",
+          "late": true
+        }
+      ],
+      "legend": [
+        "Monitoreo de condición: detección temprana",
+        "Síntomas tardíos",
+        "Costo de intervenir"
+      ]
+    }
+  },
+  "cta": {
+    "pill": "Plataforma ORIOS",
+    "title": "Ve la condición de toda tu planta en <em>una sola pantalla</em>.",
+    "text": "Te mostramos ORIOS en una demostración guiada: prioridades P1, P2 y DL, reportes de monitoreo de condición e indicadores de tu programa.",
+    "buttons": [
+      {
+        "label": "Solicitar una demo",
+        "href": "/contacto/?tema=Demostración%20de%20ORIOS"
+      },
+      {
+        "label": "Ver soluciones",
+        "href": "/soluciones/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,624 @@
+{
+  "contacto": {
+    "label": "Formulario de cotización",
+    "recipientEmail": "contacto@mpc.mx",
+    "ccEmail": "",
+    "subject": "Nueva solicitud de cotización – MPC México",
+    "successMessage": "Gracias, recibimos tu solicitud. Un especialista de MPC te contactará para preparar tu propuesta.",
+    "active": true,
+    "fields": [
+      {
+        "key": "perfil",
+        "label": "¿Cuál es tu rol en la planta?",
+        "type": "choice",
+        "required": false,
+        "active": true,
+        "hint": "Así preparamos la información que te resulte útil.",
+        "options": [
+          "Mantenimiento",
+          "Confiabilidad / Ingeniería",
+          "Compras",
+          "Dirección de planta / Operaciones",
+          "Otro"
+        ]
+      },
+      {
+        "key": "industria",
+        "label": "¿En qué industria operas?",
+        "type": "choice",
+        "required": false,
+        "active": true,
+        "hint": "Cada sector tiene equipos y modos de falla distintos.",
+        "options": [
+          "Acerera",
+          "Cementera",
+          "Papelera",
+          "Minera",
+          "Automotriz",
+          "Alimentos y bebidas",
+          "Química",
+          "Otra industria"
+        ]
+      },
+      {
+        "key": "interes",
+        "label": "¿Qué necesitas hoy?",
+        "type": "multichoice",
+        "required": false,
+        "active": true,
+        "hint": "Puedes elegir varias opciones.",
+        "options": [
+          "Pólizas de monitoreo de condición",
+          "Análisis de vibraciones",
+          "Análisis avanzado de vibración",
+          "Motores eléctricos",
+          "Termografía infrarroja",
+          "Instrumentos y sensores",
+          "Plataforma ORIOS",
+          "Cursos con certificación"
+        ]
+      },
+      {
+        "key": "situacion",
+        "label": "¿Cuál es tu situación actual?",
+        "type": "choice",
+        "required": false,
+        "active": true,
+        "hint": "Nos ayuda a priorizar tu solicitud.",
+        "options": [
+          "Tengo un equipo con falla o síntomas",
+          "Quiero iniciar un programa predictivo",
+          "Quiero mejorar mi programa actual",
+          "Estoy comparando opciones"
+        ]
+      },
+      {
+        "key": "name",
+        "label": "Nombre",
+        "type": "text",
+        "required": true,
+        "active": true
+      },
+      {
+        "key": "company",
+        "label": "Empresa",
+        "type": "text",
+        "required": false,
+        "active": true
+      },
+      {
+        "key": "email",
+        "label": "Correo",
+        "type": "email",
+        "required": true,
+        "active": true
+      },
+      {
+        "key": "phone",
+        "label": "Teléfono",
+        "type": "tel",
+        "required": false,
+        "active": true
+      },
+      {
+        "key": "message",
+        "label": "Cuéntanos más de tu planta (opcional)",
+        "type": "textarea",
+        "required": false,
+        "active": true,
+        "placeholder": "Equipos críticos, fallas recientes, número de activos…"
+      }
+    ],
+    "usage": "Página Cotizar (/contacto/). Solicitudes de clientes: perfil, industria, necesidad y datos de contacto."
+  },
+  "inscripcion": {
+    "label": "Inscripción a cursos",
+    "recipientEmail": "contacto@mpc.mx",
+    "ccEmail": "",
+    "subject": "Nueva inscripción a curso – MPC México",
+    "successMessage": "¡Todo listo! Tu solicitud fue recibida. Un asesor de MPC te contactará en menos de 24 horas con los detalles de tu inscripción.",
+    "active": true,
+    "fields": [
+      {
+        "key": "name",
+        "label": "Nombre completo",
+        "type": "text",
+        "required": true,
+        "active": true
+      },
+      {
+        "key": "company",
+        "label": "Empresa",
+        "type": "text",
+        "required": true,
+        "active": true
+      },
+      {
+        "key": "puesto",
+        "label": "Puesto",
+        "type": "text",
+        "required": true,
+        "active": true
+      },
+      {
+        "key": "phone",
+        "label": "Teléfono",
+        "type": "tel",
+        "required": false,
+        "active": true
+      },
+      {
+        "key": "email",
+        "label": "Correo electrónico",
+        "type": "email",
+        "required": true,
+        "active": true
+      },
+      {
+        "key": "curso",
+        "label": "Curso en el que deseas inscribirte",
+        "type": "select",
+        "required": true,
+        "active": true,
+        "full": true,
+        "options": [
+          "Categoría I — 24 al 27 de noviembre 2026",
+          "Categoría II — 23 al 27 de noviembre 2026",
+          "Categoría III — 9 al 13 de noviembre 2026"
+        ]
+      }
+    ],
+    "usage": "Página de cada curso (/cursos/…). Inscripción o aviso de la próxima fecha; el campo de fecha se llena solo con las fechas del curso."
+  },
+  "descarga": {
+    "label": "Formulario de descarga",
+    "recipientEmail": "contacto@mpc.mx",
+    "ccEmail": "",
+    "subject": "Nueva descarga de recurso – MPC México",
+    "successMessage": "Listo. Tu descarga comenzará en un momento; también puedes usar el botón de abajo.",
+    "active": true,
+    "fields": [
+      {
+        "key": "name",
+        "label": "Nombre",
+        "type": "text",
+        "required": true,
+        "active": true
+      },
+      {
+        "key": "email",
+        "label": "Correo de trabajo",
+        "type": "email",
+        "required": true,
+        "active": true
+      },
+      {
+        "key": "company",
+        "label": "Empresa",
+        "type": "text",
+        "required": false,
+        "active": true
+      },
+      {
+        "key": "perfil",
+        "label": "Rol",
+        "type": "select",
+        "required": false,
+        "active": true,
+        "options": [
+          "Mantenimiento",
+          "Confiabilidad / Ingeniería",
+          "Compras",
+          "Dirección de planta / Operaciones",
+          "Otro"
+        ]
+      }
+    ],
+    "usage": "Página de cada descargable con registro (/descargables/…). Pide datos antes de entregar el PDF."
+  },
+  "cotizacion-producto": {
+    "label": "Cotización de producto",
+    "recipientEmail": "contacto@mpc.mx",
+    "ccEmail": "",
+    "subject": "Nueva cotización de producto – MPC México",
+    "successMessage": "Gracias, recibimos tu solicitud. Un especialista te enviará la cotización y confirmará la configuración adecuada.",
+    "active": true,
+    "fields": [
+      {
+        "key": "name",
+        "label": "Nombre",
+        "type": "text",
+        "required": true,
+        "active": true
+      },
+      {
+        "key": "company",
+        "label": "Empresa",
+        "type": "text",
+        "required": false,
+        "active": true
+      },
+      {
+        "key": "email",
+        "label": "Correo",
+        "type": "email",
+        "required": true,
+        "active": true
+      },
+      {
+        "key": "phone",
+        "label": "Teléfono",
+        "type": "tel",
+        "required": false,
+        "active": true
+      },
+      {
+        "key": "cantidad",
+        "label": "Cantidad de piezas",
+        "type": "text",
+        "required": false,
+        "active": true
+      },
+      {
+        "key": "aplicacion",
+        "label": "¿En qué equipo se instalará?",
+        "type": "select",
+        "required": false,
+        "active": true,
+        "options": [
+          "Motores eléctricos",
+          "Bombas",
+          "Ventiladores",
+          "Compresores",
+          "Reductores / cajas de engranes",
+          "Otro equipo"
+        ]
+      },
+      {
+        "key": "montaje",
+        "label": "Tipo de montaje",
+        "type": "select",
+        "required": false,
+        "active": true,
+        "options": [
+          "Espárrago (stud)",
+          "Base magnética",
+          "Adhesivo",
+          "No estoy seguro"
+        ]
+      },
+      {
+        "key": "ambiente",
+        "label": "Condiciones del área",
+        "type": "select",
+        "required": false,
+        "active": true,
+        "options": [
+          "Estándar",
+          "Alta temperatura",
+          "Húmeda o con lavado",
+          "Área clasificada",
+          "No estoy seguro"
+        ]
+      },
+      {
+        "key": "cableado",
+        "label": "Cables y accesorios",
+        "type": "select",
+        "required": false,
+        "active": true,
+        "options": [
+          "Necesito cables y conectores",
+          "Solo el sensor",
+          "No estoy seguro"
+        ]
+      },
+      {
+        "key": "plazo",
+        "label": "¿Para cuándo lo necesitas?",
+        "type": "select",
+        "required": false,
+        "active": true,
+        "options": [
+          "Lo antes posible",
+          "En 1 a 2 semanas",
+          "En 1 mes o más",
+          "Solo estoy cotizando"
+        ]
+      },
+      {
+        "key": "message",
+        "label": "Comentarios (sistema de monitoreo actual, modelo que reemplazas, etc.)",
+        "type": "textarea",
+        "required": false,
+        "active": true,
+        "placeholder": "Modelo que reemplazas, sistema de monitoreo actual, cantidad por equipo…"
+      }
+    ],
+    "usage": "Ventana «Cotizar este producto» en la ficha de cada producto (/productos/…)."
+  },
+  "postulacion": {
+    "label": "Postulación a vacantes",
+    "recipientEmail": "contacto@mpc.mx",
+    "ccEmail": "",
+    "subject": "Nueva postulación – MPC México",
+    "successMessage": "Gracias por postularte. Revisaremos tu perfil y te contactaremos si avanzas en el proceso.",
+    "active": true,
+    "fields": [
+      {
+        "key": "name",
+        "label": "Nombre completo",
+        "type": "text",
+        "required": true,
+        "active": true
+      },
+      {
+        "key": "email",
+        "label": "Correo",
+        "type": "email",
+        "required": true,
+        "active": true
+      },
+      {
+        "key": "phone",
+        "label": "Teléfono",
+        "type": "tel",
+        "required": false,
+        "active": true
+      },
+      {
+        "key": "whatsapp",
+        "label": "WhatsApp",
+        "type": "tel",
+        "required": false,
+        "active": true
+      },
+      {
+        "key": "linkedin",
+        "label": "Perfil de LinkedIn",
+        "type": "url",
+        "required": false,
+        "active": true,
+        "full": true,
+        "placeholder": "https://www.linkedin.com/in/tu-perfil"
+      },
+      {
+        "key": "cv",
+        "label": "CV",
+        "type": "file",
+        "required": true,
+        "active": true
+      },
+      {
+        "key": "pais",
+        "label": "País",
+        "type": "select",
+        "required": true,
+        "active": true,
+        "options": [
+          "México",
+          "Estados Unidos",
+          "Canadá",
+          "Guatemala",
+          "Colombia",
+          "Perú",
+          "Chile",
+          "Argentina",
+          "España",
+          "Otro"
+        ]
+      },
+      {
+        "key": "estado",
+        "label": "Estado",
+        "type": "select",
+        "required": false,
+        "active": true,
+        "options": [
+          "Aguascalientes",
+          "Baja California",
+          "Baja California Sur",
+          "Campeche",
+          "Chiapas",
+          "Chihuahua",
+          "Ciudad de México",
+          "Coahuila",
+          "Colima",
+          "Durango",
+          "Estado de México",
+          "Guanajuato",
+          "Guerrero",
+          "Hidalgo",
+          "Jalisco",
+          "Michoacán",
+          "Morelos",
+          "Nayarit",
+          "Nuevo León",
+          "Oaxaca",
+          "Puebla",
+          "Querétaro",
+          "Quintana Roo",
+          "San Luis Potosí",
+          "Sinaloa",
+          "Sonora",
+          "Tabasco",
+          "Tamaulipas",
+          "Tlaxcala",
+          "Veracruz",
+          "Yucatán",
+          "Zacatecas"
+        ],
+        "showIf": {
+          "field": "pais",
+          "equals": "México"
+        }
+      },
+      {
+        "key": "ciudad",
+        "label": "Ciudad",
+        "type": "text",
+        "required": false,
+        "active": true
+      },
+      {
+        "key": "message",
+        "label": "¿Por qué te interesa esta vacante?",
+        "type": "textarea",
+        "required": true,
+        "active": true,
+        "placeholder": "Cuéntanos qué te motiva de esta vacante y qué experiencia te respalda"
+      }
+    ],
+    "usage": "Página de cada vacante (/carreras/…). Postulación a una vacante específica."
+  },
+  "cv": {
+    "label": "Envío de CV",
+    "recipientEmail": "contacto@mpc.mx",
+    "ccEmail": "",
+    "subject": "Nuevo CV recibido – MPC México",
+    "successMessage": "Gracias, recibimos tu CV. Te contactaremos cuando haya una posición para tu perfil.",
+    "active": true,
+    "usage": "Ventana «Enviar mi CV» en Carreras y en cada vacante. Candidatos sin una vacante específica.",
+    "fields": [
+      {
+        "key": "name",
+        "label": "Nombre completo",
+        "type": "text",
+        "required": true,
+        "active": true
+      },
+      {
+        "key": "email",
+        "label": "Correo",
+        "type": "email",
+        "required": true,
+        "active": true
+      },
+      {
+        "key": "phone",
+        "label": "Teléfono",
+        "type": "tel",
+        "required": false,
+        "active": true
+      },
+      {
+        "key": "whatsapp",
+        "label": "WhatsApp",
+        "type": "tel",
+        "required": false,
+        "active": true
+      },
+      {
+        "key": "linkedin",
+        "label": "Perfil de LinkedIn",
+        "type": "url",
+        "required": false,
+        "active": true,
+        "full": true,
+        "placeholder": "https://www.linkedin.com/in/tu-perfil"
+      },
+      {
+        "key": "cv",
+        "label": "CV",
+        "type": "file",
+        "required": true,
+        "active": true
+      },
+      {
+        "key": "pais",
+        "label": "País",
+        "type": "select",
+        "required": true,
+        "active": true,
+        "options": [
+          "México",
+          "Estados Unidos",
+          "Canadá",
+          "Guatemala",
+          "Colombia",
+          "Perú",
+          "Chile",
+          "Argentina",
+          "España",
+          "Otro"
+        ]
+      },
+      {
+        "key": "estado",
+        "label": "Estado",
+        "type": "select",
+        "required": false,
+        "active": true,
+        "options": [
+          "Aguascalientes",
+          "Baja California",
+          "Baja California Sur",
+          "Campeche",
+          "Chiapas",
+          "Chihuahua",
+          "Ciudad de México",
+          "Coahuila",
+          "Colima",
+          "Durango",
+          "Estado de México",
+          "Guanajuato",
+          "Guerrero",
+          "Hidalgo",
+          "Jalisco",
+          "Michoacán",
+          "Morelos",
+          "Nayarit",
+          "Nuevo León",
+          "Oaxaca",
+          "Puebla",
+          "Querétaro",
+          "Quintana Roo",
+          "San Luis Potosí",
+          "Sinaloa",
+          "Sonora",
+          "Tabasco",
+          "Tamaulipas",
+          "Tlaxcala",
+          "Veracruz",
+          "Yucatán",
+          "Zacatecas"
+        ],
+        "showIf": {
+          "field": "pais",
+          "equals": "México"
+        }
+      },
+      {
+        "key": "ciudad",
+        "label": "Ciudad",
+        "type": "text",
+        "required": false,
+        "active": true
+      },
+      {
+        "key": "area",
+        "label": "Área de interés",
+        "type": "select",
+        "required": false,
+        "active": true,
+        "full": true,
+        "options": [
+          "Análisis de vibraciones",
+          "Termografía infrarroja",
+          "Motores eléctricos",
+          "Ventas y atención a clientes",
+          "Administración",
+          "Otra"
+        ]
+      },
+      {
+        "key": "message",
+        "label": "Cuéntanos de tu experiencia",
+        "type": "textarea",
+        "required": false,
+        "active": true,
+        "placeholder": "Tu experiencia, certificaciones y el área donde te gustaría trabajar"
+      }
+    ]
+  }
+}

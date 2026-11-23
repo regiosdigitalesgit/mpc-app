@@ -1,0 +1,37 @@
+# Dependencias y compilados
+node_modules
+.next
+.next-build
+.next-build-*
+
+# Secretos: nunca al repositorio (usa .env.example como guía)
+.env.local
+.env.production
+.env*.local
+
+# Paquetes de publicación (traen .env.production con el acceso al panel)
+deploy/*
+!deploy/INSTRUCCIONES-cPanel.md
+!deploy/entrega-cliente/
+deploy/entrega-cliente/*
+!deploy/entrega-cliente/guia.html
+
+# Datos privados del panel: CRM, cotizaciones, suscriptores, usuarios, CV e imágenes subidas.
+# Si faltan, el sitio arranca con listas vacías.
+data/uploads
+data/auth.json
+data/contacts.json
+data/quotes.json
+data/subscribers.json
+data/users.json
+data/sellers.json
+data/*.backup-*.json
+data/*.tmp*
+
+# Capturas de comparación (pesadas, solo para QA local)
+qa/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,194 @@
+{
+  "items": [
+    {
+      "type": "soluciones",
+      "label": "Soluciones",
+      "href": "/soluciones/"
+    },
+    {
+      "type": "industrias",
+      "label": "Industrias",
+      "href": "/industrias/"
+    },
+    {
+      "type": "link",
+      "label": "Productos",
+      "href": "/productos/"
+    },
+    {
+      "type": "link",
+      "label": "ORIOS",
+      "href": "/orios/"
+    },
+    {
+      "type": "cursos",
+      "label": "Cursos",
+      "href": "/cursos/"
+    },
+    {
+      "type": "link",
+      "label": "Nosotros",
+      "href": "/nosotros/"
+    },
+    {
+      "type": "recursos",
+      "label": "Recursos",
+      "href": "/recursos/"
+    },
+    {
+      "type": "link",
+      "label": "Carreras",
+      "href": "/carreras/"
+    }
+  ],
+  "cta": {
+    "label": "Cotizar",
+    "href": "/contacto/"
+  },
+  "soluciones": {
+    "items": [
+      {
+        "icon": "calendar",
+        "name": "Pólizas de monitoreo de condición",
+        "desc": "Monitoreo periódico de activos críticos.",
+        "href": "/polizas-de-monitoreo-de-condicion/"
+      },
+      {
+        "icon": "wave",
+        "name": "Análisis avanzado de vibración",
+        "desc": "Análisis especializado de problemas complejos.",
+        "href": "/analisis-avanzado-de-vibracion/"
+      },
+      {
+        "icon": "bolt",
+        "name": "Análisis de motores eléctricos",
+        "desc": "Diagnóstico integral de motores eléctricos.",
+        "href": "/analisis-de-circuitos-de-motores-electricos/"
+      },
+      {
+        "icon": "thermo",
+        "name": "Termografía infrarroja",
+        "desc": "Análisis y evaluación del comportamiento térmico.",
+        "href": "/termografia-infrarroja/"
+      }
+    ],
+    "moreLabel": "Ver todas las soluciones",
+    "moreHref": "/soluciones/",
+    "image": "/assets/analisis-de-vibraciones-mpc-mexico.png",
+    "sideText": "Agenda una llamada de 15 minutos con el equipo de MPC.",
+    "sideButton": {
+      "label": "Agendar llamada",
+      "href": "/contacto/"
+    },
+    "eyebrow": "Soluciones integrales de confiabilidad",
+    "title": "Confiabilidad que protege la continuidad de tu operación.",
+    "subtitle": "",
+    "sideTitle": "¿Listo para dar el siguiente paso?"
+  },
+  "industrias": {
+    "items": [
+      {
+        "icon": "nut",
+        "name": "Acerera",
+        "href": "/industria-acerera/"
+      },
+      {
+        "icon": "bricks",
+        "name": "Cemento",
+        "href": "/industria-cementera/"
+      },
+      {
+        "icon": "box",
+        "name": "Papelera",
+        "href": "/industria-papelera/"
+      },
+      {
+        "icon": "pick",
+        "name": "Minería",
+        "href": "/industria-minera/"
+      },
+      {
+        "icon": "car",
+        "name": "Automotriz",
+        "href": "/industria-automotriz/"
+      },
+      {
+        "icon": "apple",
+        "name": "Alimentos",
+        "href": "/industria-alimentos/"
+      },
+      {
+        "icon": "flask",
+        "name": "Química",
+        "href": "/industria-quimica/"
+      }
+    ],
+    "moreLabel": "Ver todos los sectores",
+    "moreHref": "/industrias/",
+    "eyebrow": "Las industrias que atendemos",
+    "title": "Soluciones adaptadas a la realidad de cada sector.",
+    "subtitle": "",
+    "image": "/assets/industria-mina.jpg",
+    "sideTitle": "Cada sector, retos distintos",
+    "sideText": "Estrategias alineadas a tus activos y procesos.",
+    "sideButton": {
+      "label": "Ver industrias",
+      "href": "/industrias/"
+    }
+  },
+  "recursos": {
+    "items": [
+      {
+        "icon": "items",
+        "name": "Todos los recursos",
+        "desc": "Artículos, casos y descargables en un solo lugar.",
+        "href": "/recursos/"
+      },
+      {
+        "icon": "news",
+        "name": "Blog y artículos",
+        "desc": "Guías y análisis de nuestros especialistas.",
+        "href": "/blog/"
+      },
+      {
+        "icon": "book",
+        "name": "Casos de estudio",
+        "desc": "Resultados reales en planta.",
+        "href": "/casos-de-estudio/"
+      },
+      {
+        "icon": "download",
+        "name": "Descargables",
+        "desc": "Guías y documentos técnicos en PDF.",
+        "href": "/descargables/"
+      }
+    ],
+    "eyebrow": "Recursos técnicos",
+    "title": "Conocimiento que fortalece tu criterio.",
+    "subtitle": "",
+    "image": "/assets/articulo-mtto.jpg",
+    "sideTitle": "Artículos y noticias",
+    "sideText": "Confiabilidad y mantenimiento predictivo.",
+    "sideButton": {
+      "label": "Ver blog",
+      "href": "/blog/"
+    },
+    "moreLabel": "",
+    "moreHref": ""
+  },
+  "cursos": {
+    "eyebrow": "Cursos con certificación",
+    "title": "Certifícate en análisis de vibraciones.",
+    "subtitle": "",
+    "items": [],
+    "moreLabel": "Ver todos los cursos",
+    "moreHref": "/cursos/",
+    "image": "/assets/categoriai.png",
+    "sideTitle": "Vibration Institute · ISO 18436-2",
+    "sideText": "Certificación con validez internacional.",
+    "sideButton": {
+      "label": "Ver cursos",
+      "href": "/cursos/"
+    }
+  }
+}

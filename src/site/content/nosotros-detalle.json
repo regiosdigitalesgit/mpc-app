@@ -1,0 +1,170 @@
+{
+  "hero": {
+    "eyebrow": "Nosotros",
+    "title": "Una empresa de mantenimiento predictivo con años de <em>criterio acumulado</em>.",
+    "lead": "MPC es una empresa de mantenimiento predictivo que combina tecnología de monitoreo con el criterio de analistas certificados para entregar certidumbre operativa a la industria.",
+    "buttons": [
+      {
+        "label": "Agendar una llamada",
+        "href": "/contacto/"
+      },
+      {
+        "label": "Conocer las soluciones",
+        "href": "/soluciones/"
+      }
+    ]
+  },
+  "manifesto": {
+    "eyebrow": "Nuestra esencia",
+    "quote": "La diferencia entre una alerta y un diagnóstico es el <em>criterio</em>.",
+    "text": "Un sensor indica que algo cambió. Un analista con experiencia explica qué está pasando, qué tan grave es y qué conviene hacer. Ese criterio, acumulado durante más de 35 años en plantas de toda la industria, es lo que MPC pone al servicio de cada cliente."
+  },
+  "years": {
+    "number": 35,
+    "label": "convirtiendo datos en decisiones confiables",
+    "text": "Un criterio que nos distingue en la industria y que protege la continuidad de tu operación.",
+    "facts": [
+      {
+        "big": "Miles",
+        "text": "de casos de éxito que avalan nuestro criterio"
+      },
+      {
+        "big": "Decenas",
+        "text": "de clientes a nivel nacional e internacional"
+      },
+      {
+        "big": "I – IV",
+        "text": "categorías de certificación en análisis de vibraciones"
+      }
+    ],
+    "image": "/assets/analisis-de-vibraciones-en-monterrey.png"
+  },
+  "pillars": {
+    "eyebrow": "Nuestra propuesta de valor",
+    "title": "Convertimos datos en <em>decisiones</em>.",
+    "items": [
+      {
+        "icon": "wave",
+        "title": "Tecnología de punta",
+        "text": "Sensores, analizadores y sistemas de monitoreo en línea."
+      },
+      {
+        "icon": "users",
+        "title": "Criterio",
+        "text": "Analistas certificados que interpretan cada medición."
+      },
+      {
+        "icon": "check",
+        "title": "Resultado",
+        "text": "Confiabilidad operativa y continuidad para tu planta."
+      },
+      {
+        "icon": "calendar",
+        "title": "Experiencia",
+        "text": "Apoyando a la industria por más de 35 años."
+      }
+    ]
+  },
+  "expertise": {
+    "eyebrow": "Autoridad técnica",
+    "title": "Detrás de cada diagnóstico, <em>un analista certificado</em>.",
+    "lead": "Nuestro equipo recibe capacitación constante de acuerdo con estándares internacionales.",
+    "items": [
+      {
+        "tone": "vib",
+        "title": "Análisis de vibraciones",
+        "cert": "Categorías I, II, III y IV",
+        "text": "Especialistas certificados por el Vibration Institute bajo la norma ISO 18436-2, programa acreditado por ANAB."
+      },
+      {
+        "tone": "ter",
+        "title": "Termografía infrarroja",
+        "cert": "Termógrafos categoría II",
+        "text": "Evaluación del comportamiento térmico de equipos eléctricos y mecánicos sin contacto."
+      },
+      {
+        "tone": "mot",
+        "title": "Motores eléctricos",
+        "cert": "Analistas de motores eléctricos",
+        "text": "Diagnóstico de aislamiento, rotor, estator y calidad de energía sin desmontar el equipo."
+      },
+      {
+        "tone": "ult",
+        "title": "Emisiones ultrasónicas",
+        "cert": "Analistas categoría I",
+        "text": "Detección de fugas, descargas eléctricas y fricción en etapas tempranas."
+      }
+    ],
+    "note": "MPC es representante internacional del Vibration Institute, organismo que establece uno de los más altos estándares de competencia en análisis de vibraciones."
+  },
+  "purpose": {
+    "mission": "Ser el principal socio de negocios en soluciones de mantenimiento predictivo y monitoreo de condición, incrementando la confiabilidad de los activos de nuestros clientes y la continuidad de sus procesos con tecnología innovadora.",
+    "vision": "Asegurar el máximo nivel de confiabilidad en los activos de la industria, con personal calificado y tecnología de punta."
+  },
+  "values": {
+    "eyebrow": "Nuestros valores",
+    "title": "Lo que guía <em>cada diagnóstico</em>.",
+    "items": [
+      {
+        "title": "Honestidad",
+        "text": "Reportamos la condición real de cada activo, aunque no sea la noticia esperada."
+      },
+      {
+        "title": "Integridad",
+        "text": "Cada recomendación se sostiene en evidencia técnica."
+      },
+      {
+        "title": "Compromiso",
+        "text": "Acompañamos al cliente hasta que la falla queda resuelta."
+      },
+      {
+        "title": "Innovación",
+        "text": "Incorporamos tecnología y métodos de análisis de vanguardia."
+      },
+      {
+        "title": "Colaboración",
+        "text": "Trabajamos junto al equipo de mantenimiento de cada planta."
+      },
+      {
+        "title": "Servicio al cliente",
+        "text": "Respuesta oportuna cuando un activo crítico lo necesita."
+      },
+      {
+        "title": "Flexibilidad",
+        "text": "Adaptamos cada programa a la realidad de cada operación."
+      }
+    ]
+  },
+  "partners": {
+    "eyebrow": "Tecnología que integramos",
+    "items": [
+      {
+        "name": "CTC",
+        "logo": "/assets/partners/ctc.png"
+      },
+      {
+        "name": "Viking Analytics",
+        "logo": "/assets/partners/viking-analytics.png"
+      },
+      {
+        "name": "Alta Solutions",
+        "logo": "/assets/partners/alta-solutions.png"
+      }
+    ]
+  },
+  "cta": {
+    "pill": "El siguiente paso hacia la certeza operativa",
+    "title": "Cuéntanos tu desafío, <em>considéralo solucionado</em>.",
+    "text": "¿Listo para llevar la confiabilidad de tu planta al siguiente nivel? Agendemos una llamada.",
+    "buttons": [
+      {
+        "label": "Agendemos una llamada",
+        "href": "/contacto/"
+      },
+      {
+        "label": "Ver casos de estudio",
+        "href": "/casos-de-estudio/"
+      }
+    ]
+  }
+}

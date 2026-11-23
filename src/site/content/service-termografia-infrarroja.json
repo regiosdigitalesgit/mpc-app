@@ -1,0 +1,184 @@
+{
+  "hero": {
+    "eyebrow": "Termografía infrarroja",
+    "title": "Termografía infrarroja para encontrar anomalías térmicas a tiempo."
+  },
+  "intro": {
+    "eyebrow": "Evidencia desde la temperatura",
+    "title": "Diagnóstico basado en el <em>comportamiento térmico</em>.",
+    "paras": [
+      "<p>Mediante <strong>termografía infrarroja</strong>, evaluamos el comportamiento térmico de equipos e instalaciones durante su operación para localizar desviaciones respecto a sus condiciones normales de funcionamiento.</p>",
+      "<p>El estudio de <strong>patrones de temperatura, gradientes térmicos y puntos de concentración de calor</strong> permite detectar condiciones anormales en componentes eléctricos y mecánicos, aportando evidencia para <strong>determinar su relevancia, establecer prioridades de atención y planificar intervenciones de mantenimiento</strong>.</p>"
+    ],
+    "buttons": [
+      {
+        "label": "Conoce los casos de estudio",
+        "href": "/casos-de-estudio/"
+      }
+    ],
+    "image": "/assets/solucion-termografia-infrarroja-monterrey.png"
+  },
+  "value": {
+    "eyebrow": "La temperatura como evidencia de condición",
+    "title": "Detectamos <em>diferencias de temperatura</em> y puntos calientes que revelan el estado del activo.",
+    "cards": [
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m11 7-3 5h4l-3 5\"></path><path d=\"M14.856 6H16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.935\"></path><path d=\"M22 14v-4\"></path><path d=\"M5.14 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h2.936\"></path></svg>",
+        "title": "Alta resistencia",
+        "text": "Incrementos de temperatura asociados con resistencia de contacto en conexiones eléctricas."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M11 8c2-3-2-3 0-6\"></path><path d=\"M15.5 8c2-3-2-3 0-6\"></path><path d=\"M6 10h.01\"></path><path d=\"M6 14h.01\"></path><path d=\"M10 16v-4\"></path><path d=\"M14 16v-4\"></path><path d=\"M18 16v-4\"></path><path d=\"M20 6a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3\"></path><path d=\"M5 20v2\"></path><path d=\"M19 20v2\"></path></svg>",
+        "title": "Sobrecarga eléctrica",
+        "text": "Elevaciones térmicas asociadas con corrientes superiores a las condiciones normales de operación."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 13h4\"></path><path d=\"M16 15v-4\"></path><path d=\"M18 5v2\"></path><path d=\"M6 13h4\"></path><path d=\"M6 5v2\"></path><rect x=\"2\" y=\"7\" width=\"20\" height=\"12\" rx=\"2\"></rect></svg>",
+        "title": "Desbalance de carga",
+        "text": "Diferencias térmicas entre fases derivadas de una distribución desigual de corriente."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2v2\"></path><path d=\"M12 8a4 4 0 0 0-1.645 7.647\"></path><path d=\"M2 12h2\"></path><path d=\"M20 14.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z\"></path><path d=\"m4.93 4.93 1.41 1.41\"></path><path d=\"m6.34 17.66-1.41 1.41\"></path></svg>",
+        "title": "Puntos calientes",
+        "text": "Concentraciones localizadas de temperatura asociadas con condiciones anormales del componente."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M13 13.74a2 2 0 0 1-2 0L2.5 8.87a1 1 0 0 1 0-1.74L11 2.26a2 2 0 0 1 2 0l8.5 4.87a1 1 0 0 1 0 1.74z\"></path><path d=\"m20 14.285 1.5.845a1 1 0 0 1 0 1.74L13 21.74a2 2 0 0 1-2 0l-8.5-4.87a1 1 0 0 1 0-1.74l1.5-.845\"></path></svg>",
+        "title": "Fricción y rozamiento",
+        "text": "Incrementos térmicos relacionados con contacto, rozamiento o resistencia durante la operación."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z\"></path><path d=\"M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97\"></path></svg>",
+        "title": "Problemas de lubricación",
+        "text": "Elevaciones térmicas asociadas con lubricación insuficiente o condiciones inadecuadas de operación."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 6h4a2 2 0 0 1 2 2v7\"></path><path d=\"M6 12v9\"></path><path d=\"m8.5 3.5-5 5\"></path><path d=\"m8.5 8.5-5-5\"></path><circle cx=\"18\" cy=\"18\" r=\"3\"></circle></svg>",
+        "title": "Deficiencias de aislamiento",
+        "text": "Comportamientos térmicos anormales asociados con deterioro o degradación del aislamiento."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6.3 20.3a2.4 2.4 0 0 0 3.4 0L12 18l-6-6-2.3 2.3a2.4 2.4 0 0 0 0 3.4Z\"></path><path d=\"m2 22 3-3\"></path><path d=\"M7.5 13.5 10 11\"></path><path d=\"M10.5 16.5 13 14\"></path><path d=\"m18 3-4 4h6l-4 4\"></path></svg>",
+        "title": "Desviaciones térmicas",
+        "text": "Diferencias respecto al comportamiento térmico esperado bajo condiciones normales de operación."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "Confiabilidad en planta",
+    "title": "Lo que la termografía aporta a la <em>confiabilidad industrial</em>.",
+    "lead": "<p>La <strong>termografía infrarroja</strong> aporta información sobre el comportamiento térmico de los activos durante su operación, permitiendo reconocer condiciones anormales y generar evidencia para la toma de decisiones de mantenimiento.</p>",
+    "button": {
+      "label": "¡Solicita una cotización!",
+      "href": "/contacto/"
+    },
+    "steps": [],
+    "benefits": [
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4\"></path></svg>",
+        "title": "Mayor seguridad operativa",
+        "text": "Reduce la exposición a condiciones térmicas anormales que pueden representar riesgos para equipos, instalaciones y personal."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"></path><path d=\"m9 12 2 2 4-4\"></path></svg>",
+        "title": "Detección oportuna de anomalías",
+        "text": "Permite reconocer anomalías térmicas antes de que afecten equipos y procesos industriales críticos."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 14v2.2l1.6 1\"></path><path d=\"M16 4h2a2 2 0 0 1 2 2v.832\"></path><path d=\"M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h2\"></path><circle cx=\"16\" cy=\"16\" r=\"6\"></circle><rect x=\"8\" y=\"2\" width=\"8\" height=\"4\" rx=\"1\"></rect></svg>",
+        "title": "Menos tiempos muertos",
+        "text": "Ayuda a detectar condiciones anormales antes de que generen interrupciones no previstas en la operación."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 2v3\"></path><path d=\"M16 2v3\"></path><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"></rect><path d=\"M3 9h18\"></path><path d=\"m9 15 2 2 4-4\"></path></svg>",
+        "title": "Mantenimiento planificado",
+        "text": "Aporta evidencia para definir prioridades y programar intervenciones de mantenimiento con mayor oportunidad."
+      }
+    ]
+  },
+  "techniques": null,
+  "industries": {
+    "title": "Así ayuda la termografía a las diferentes industrias.",
+    "lead": "<p>Cada industria tiene <strong>procesos, equipos y exigencias térmicas particulares</strong>. La <strong>termografía infrarroja</strong> se adapta a estas condiciones para evaluar activos durante su operación, reconocer anomalías y aportar información relevante para mantener la seguridad, disponibilidad y continuidad de cada proceso.</p>",
+    "button": {
+      "label": "Ver industrias",
+      "href": "/industrias/"
+    },
+    "tabs": [
+      {
+        "title": "Acerera",
+        "html": "<p>En minería, la continuidad depende de equipos de gran capacidad como <strong>trituradoras, transportadores, motores, bombas y sistemas eléctricos</strong>, muchos de ellos operando en ambientes con polvo y cargas variables.</p><p>La inspección termográfica permite revisar estos activos sin contacto y reconocer <strong>incrementos de temperatura en componentes eléctricos y mecánicos</strong>, así como condiciones que pueden representar un riesgo para la operación.</p>"
+      },
+      {
+        "title": "Cementera",
+        "html": "<p>La producción de cemento involucra <strong>molinos, hornos, ventiladores, bandas y sistemas eléctricos</strong> sometidos a operación continua y condiciones exigentes.</p><p>Mediante termografía es posible revisar la distribución de temperatura en <strong>equipos rotativos, componentes eléctricos y sistemas de proceso</strong>, aportando evidencia sobre fricción, sobrecalentamiento y otras condiciones anormales.</p>"
+      },
+      {
+        "title": "Minería",
+        "html": "<p>La minería opera con equipos sometidos a <strong>altas cargas, vibraciones, polvo y condiciones ambientales exigentes</strong>. En este entorno, una falla puede significar no solo un costo de reparación, sino una interrupción importante de la operación.</p><p>El monitoreo de condición permite conocer el comportamiento de <strong>trituradoras, molinos, bandas transportadoras, motores, bombas y otros activos críticos</strong>, identificando señales tempranas de deterioro para anticipar fallas y planificar intervenciones sin comprometer la continuidad operativa.</p>"
+      },
+      {
+        "title": "Automotriz",
+        "html": "<p>Las líneas automotrices dependen de una gran cantidad de <strong>motores, robots, transportadores, tableros y sistemas eléctricos</strong> que deben mantener un comportamiento estable durante los ciclos de producción.</p><p>La termografía facilita la revisión de estos sistemas mientras están operando, permitiendo comparar <strong>patrones térmicos y puntos de temperatura</strong> para localizar componentes que presentan un comportamiento fuera de condición.</p>"
+      },
+      {
+        "title": "Química",
+        "html": "<p>Los procesos químicos y petroquímicos pueden involucrar <strong>temperaturas elevadas, equipos presurizados y condiciones que dificultan una inspección convencional</strong>.</p><p>La termografía permite evaluar desde <strong>motores y sistemas eléctricos hasta tuberías, válvulas, hornos, recipientes y aislamiento</strong>, obteniendo información térmica desde una distancia segura y ayudando a localizar pérdidas, gradientes anormales o deficiencias de aislamiento.</p>"
+      }
+    ]
+  },
+  "banner": "Tu aliado en <em>confiabilidad</em>.",
+  "faq": {
+    "eyebrow": "Preguntas frecuentes",
+    "title": "Lo que necesitas saber.",
+    "items": [
+      {
+        "q": "¿Qué evaluamos mediante termografía infrarroja?",
+        "a": "<p>Evaluamos el comportamiento térmico de equipos e instalaciones durante su operación para reconocer desviaciones, puntos calientes y condiciones anormales.</p>"
+      },
+      {
+        "q": "¿Qué equipos podemos evaluar?",
+        "a": "<p>Motores, tableros, transformadores, conexiones, centros de control, bombas, reductores, transportadores y otros activos donde la temperatura sea relevante para su condición.</p>"
+      },
+      {
+        "q": "¿La inspección se realiza con los equipos en operación?",
+        "a": "<p>Sí. La termografía permite realizar inspecciones <strong>sin contacto y sin intervenir físicamente el equipo</strong>, siempre que las condiciones de seguridad y operación lo permitan.</p>"
+      },
+      {
+        "q": "¿Qué información obtenemos de una inspección?",
+        "a": "<p>Obtenemos evidencia sobre la distribución térmica del activo, incluyendo temperaturas, diferencias térmicas y patrones que permiten valorar la relevancia de una anomalía.</p>"
+      },
+      {
+        "q": "¿Cómo determinamos qué anomalías requieren atención?",
+        "a": "<p>Consideramos las condiciones de operación, carga, características del equipo y magnitud de la desviación térmica para establecer la relevancia y prioridad de cada hallazgo.</p>"
+      },
+      {
+        "q": "¿La termografía permite anticipar una falla?",
+        "a": "<p>Permite reconocer condiciones térmicas anormales que pueden estar asociadas con procesos de degradación y requieren seguimiento o intervención.</p>"
+      },
+      {
+        "q": "¿Qué entregamos después de una inspección?",
+        "a": "<p>Documentamos los hallazgos relevantes y su condición para facilitar la <strong>priorización de acciones, programación de intervenciones y seguimiento de los activos</strong>.</p>"
+      },
+      {
+        "q": "¿La termografía puede complementarse con otras soluciones?",
+        "a": "<p>Sí. Puede integrarse con análisis de vibraciones, análisis avanzado y otras soluciones de <strong>monitoreo de condición</strong> para obtener una evaluación más completa de los activos críticos.</p>"
+      }
+    ]
+  },
+  "cta": {
+    "pill": "Una nueva perspectiva sobre la condición de tus activos",
+    "title": "Visualiza lo que la temperatura puede revelar sobre <em>tu operación</em>.",
+    "text": "<p>Detecta anomalías térmicas y toma decisiones con mayor oportunidad.</p>",
+    "buttons": [
+      {
+        "label": "Agendemos una llamada",
+        "href": "/contacto/"
+      },
+      {
+        "label": "Ver casos de estudio",
+        "href": "/casos-de-estudio/"
+      }
+    ]
+  }
+}

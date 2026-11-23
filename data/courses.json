@@ -1,0 +1,156 @@
+[
+  {
+    "id": "curso-categoria-i",
+    "slug": "categoria-i",
+    "title": "Análisis de Vibraciones Categoría I",
+    "code": "CAT I",
+    "published": true,
+    "order": 0,
+    "level": 1,
+    "trainingHours": 30,
+    "description": "Proporciona los conocimientos teóricos y prácticos para interpretar señales de vibración en los dominios del tiempo y la frecuencia, y aplicar instrumentos de diagnóstico para la detección de fallas en maquinaria rotativa.",
+    "profile": "El analista categoría I realiza actividades de monitoreo de condición y diagnóstico de maquinaria con instrumentos de un canal: toma de datos en rutas predefinidas, pruebas en estado estable conforme a procedimientos y comparación de lecturas contra niveles de alerta establecidos.",
+    "image": "/assets/categoriai.png",
+    "brochure": "/docs/FLYER-CURSO-CAT-I-2026.pdf",
+    "audience": "Personal con al menos 6 meses de experiencia en vibraciones",
+    "skills": "Tomar datos confiables | Medir en rutas predefinidas con instrumentos de un canal y el montaje correcto del sensor.\nComparar contra alertas | Evaluar lecturas contra niveles de alerta establecidos y reconocer cambios de condición.\nDetectar datos deficientes | Reconocer mediciones dudosas y variaciones respecto a la línea base del equipo.",
+    "requirements": [
+      [
+        "Experiencia mínima",
+        "6 meses en vibraciones"
+      ],
+      [
+        "Capacitación mínima",
+        "30 horas"
+      ],
+      [
+        "Curso recomendado",
+        "Introducción a las vibraciones de maquinaria – CAT I"
+      ]
+    ],
+    "syllabus": "Principios de vibración | 6 | Movimiento básico; Período y frecuencia; Amplitud (pico, pico a pico, RMS); Mediciones de desplazamiento, velocidad y aceleración; Dominios del tiempo, orbital y de la frecuencia; Fase, frecuencia natural, resonancia y velocidades críticas; Vibración de flecha y de carcasa\nAdquisición de datos | 6 | Instrumentación y toma de lecturas; Transductores; Montaje de sensores y frecuencia natural de montaje; Procedimientos de prueba; Carga y descarga de la base de datos; Reconocimiento de datos deficientes; Calibración del sistema de vibración\nMonitoreo de condición | 4 | Severidad de vibración; Reconocimiento de variaciones respecto a la línea base\nProcesamiento de señales | 6 | Aplicación de la FFT\nAnálisis de datos | 4 | Análisis básico de espectros; Armónicos y bandas laterales\nPruebas de aceptación | 2 | Procedimientos de prueba\nPruebas y diagnóstico de equipos | 2 | Seguridad en el proceso\nDeterminación de severidad de fallas | 4 | Niveles global, de banda angosta y de componente\nBalanceo en campo | 2 | Un plano",
+    "editions": [
+      {
+        "active": true,
+        "start": "2026-11-24",
+        "end": "2026-11-27",
+        "duration": "4 días",
+        "schedule": "Lun–Jue, 8:00–17:30 h",
+        "exam": "Sáb 28 nov, 9:00–11:00 h",
+        "deadline": "2026-10-16",
+        "venue": "Krystal Urban Monterrey",
+        "city": "Monterrey, Nuevo León",
+        "map": "https://maps.app.goo.gl/c18o558aMpEVjxcF8"
+      }
+    ],
+    "seoTitle": "Curso análisis de vibraciones nivel 1 (Categoría I) | MPC",
+    "seoDesc": "Curso de análisis de vibraciones nivel 1 con examen de certificación Categoría I del Vibration Institute (ISO 18436-2) en Monterrey. Consulta fechas.",
+    "createdAt": "2026-11-04T19:03:30.647Z",
+    "updatedAt": "2026-11-04T19:03:30.647Z",
+    "certLogo": "/assets/partners/vibration-institute.png"
+  },
+  {
+    "id": "curso-categoria-ii",
+    "slug": "categoria-ii",
+    "title": "Análisis de Vibraciones Categoría II",
+    "code": "CAT II",
+    "published": true,
+    "order": 1,
+    "level": 2,
+    "trainingHours": 38,
+    "description": "Capacita en diagnóstico avanzado de fallas mediante análisis de espectros, formas de onda y fase. Provee las herramientas para la gestión integral de un programa de monitoreo de condición en planta industrial.",
+    "profile": "El analista categoría II realiza análisis de vibraciones con instrumentos de un canal conforme a procedimientos establecidos, configura los instrumentos y mantiene la base de datos de resultados.",
+    "image": "/assets/categoriaii.png",
+    "brochure": "/docs/FLYER-CURSO-CAT-II-2026.pdf",
+    "audience": "Personal con 12 a 18 meses de experiencia en análisis de vibraciones",
+    "skills": "Diagnosticar fallas comunes | Analizar espectros, formas de onda y fase para identificar desbalance, desalineamiento, holguras y defectos de rodamientos.\nConfigurar alarmas | Definir alarmas de banda angosta y envolvente, evaluar tendencias y mantener la base de datos.\nRecomendar acciones | Proponer alineación, balanceo en uno y dos planos, lubricación y otras acciones correctivas.",
+    "requirements": [
+      [
+        "Experiencia mínima",
+        "18 meses en vibraciones"
+      ],
+      [
+        "Capacitación mínima",
+        "38 horas + Categoría I del VI"
+      ],
+      [
+        "Ingreso directo (sin examen CAT I)",
+        "36 meses de experiencia, o 12 meses más carrera técnica o profesional, con 38 horas de capacitación"
+      ],
+      [
+        "Curso recomendado",
+        "Vibraciones básicas de maquinaria – CAT II"
+      ]
+    ],
+    "syllabus": "Principios de vibración | 2 | Movimiento básico; Período y frecuencia; Amplitud (pico, pico a pico, RMS); Mediciones de desplazamiento, velocidad y aceleración; Dominios del tiempo, orbital y de la frecuencia; Fase, frecuencia natural, resonancia y velocidades críticas; Vibración de flecha y de carcasa\nAdquisición de datos | 2 | Instrumentación y toma de lecturas; Transductores; Montaje de sensores y frecuencia natural de montaje; Procedimientos de prueba; Carga y descarga de la base de datos; Reconocimiento de datos deficientes; Calibración del sistema de vibración\nMonitoreo de condición | 2 | Severidad de vibración; Configuración de alarmas (banda angosta y envolvente); Evaluación de línea base y tendencias; Planeación de rutas y tareas; Tecnologías complementarias: aceite, partículas de desgaste, termografía, corriente de motor y emisión acústica; Reconocimiento de variaciones de línea base; Determinación de niveles de alarma y disparo; Análisis integral de condición\nAnálisis de fallas | 6 | Análisis básico de espectros; Armónicos y bandas laterales; Análisis de forma de onda; Análisis de fase; Análisis de transitorios; Análisis orbital; Línea central de la flecha; Envolvente; Desbalance de masa; Desalineamiento; Errores de concentricidad; Holgura mecánica; Rozamientos; Inestabilidades; Flecha arqueada; Defectos en rodamientos y chumaceras; Defectos de motores eléctricos; Defectos de cajas de engranes; Resonancia y velocidades críticas\nProcesamiento de señales | 4 | Señal analógica y digital; muestreo; Aplicación de la FFT; Ventanas (uniforme, Hanning, flat-top); Filtros (pasa bajas, pasa altas, pasa banda, de seguimiento); Anti-aliasing; Ancho de banda y resolución; Reducción de ruido; Promediado (lineal, síncrono, exponencial); Rango dinámico; Compensación de run-out\nReconocimiento de acciones correctivas | 2 | Alineación de flechas; Concentricidad; Balanceo; Acciones básicas de mantenimiento; Lubricación\nPruebas de aceptación | 2 | Procedimientos de prueba; Especificaciones y normas aplicables; Reporte de pruebas de aceptación\nNormas de referencia | 1 | Normas internacionales (ISO, IEC), nacionales y regionales\nBalanceo en campo | 2 | Un plano; Dos planos\nPruebas y diagnóstico de equipos | 1 | Prueba de impacto; Respuesta forzada (coherencia, función de transferencia); Análisis modal; Seguridad en el proceso\nDinámica de rotores y chumaceras | 1 | Características del rotor; Características de las chumaceras\nReportes y documentación | 1 | Reportes de monitoreo de condición; Historial de máquinas; Toma de decisiones y acciones recomendadas\nDeterminación de severidad de fallas | 3 | Niveles global, de banda angosta y de componente; Análisis de espectros; Análisis de forma de onda y órbita; Tablas, gráficas y fórmulas de severidad",
+    "editions": [
+      {
+        "active": true,
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "duration": "5 días",
+        "schedule": "Lun–Vie, 8:00–17:30 h",
+        "exam": "Sáb 28 nov, 9:00–12:00 h (3 h)",
+        "deadline": "2026-10-16",
+        "venue": "Krystal Urban Monterrey",
+        "city": "Monterrey, Nuevo León",
+        "map": "https://maps.app.goo.gl/c18o558aMpEVjxcF8"
+      }
+    ],
+    "seoTitle": "Curso análisis de vibraciones nivel 2 (Categoría II) | MPC",
+    "seoDesc": "Curso de análisis de vibraciones nivel 2: diagnóstico de fallas con espectros, forma de onda y fase, y examen Categoría II del Vibration Institute.",
+    "createdAt": "2026-11-04T19:03:30.647Z",
+    "updatedAt": "2026-11-04T19:03:30.647Z",
+    "certLogo": "/assets/partners/vibration-institute.png"
+  },
+  {
+    "id": "curso-categoria-iii",
+    "slug": "categoria-iii",
+    "title": "Análisis de Vibraciones Categoría III",
+    "code": "CAT III",
+    "published": true,
+    "order": 2,
+    "level": 3,
+    "trainingHours": 38,
+    "description": "Desarrolla criterio experto para el diagnóstico de sistemas mecánicos complejos: análisis modal, diagnóstico estructural y diseño de programas de monitoreo de condición de clase mundial.",
+    "profile": "El analista categoría III establece, dirige o ejecuta programas de monitoreo de condición y diagnóstico de máquinas, con análisis de espectros, formas de onda y órbitas. También está calificado para realizar acciones correctivas menores que involucran formas de deflexión en operación (ODS), balanceo y pruebas de diagnóstico.",
+    "image": "/assets/analisis-de-vibraciones-mpc.png",
+    "brochure": "/docs/FLYER-CURSO-CAT-III-2026.pdf",
+    "audience": "Analistas CAT II con más de 36 meses de experiencia en vibraciones",
+    "skills": "Dirigir programas | Diseñar, implementar y gestionar programas de monitoreo de condición, con priorización de equipos y procedimientos.\nDiagnóstico avanzado | Analizar espectros, formas de onda, órbitas, transitorios y línea central de la flecha.\nPruebas especializadas | Realizar ODS, pruebas de impacto, análisis modal y balanceo en varios planos.",
+    "requirements": [
+      [
+        "Experiencia recomendada",
+        "36 meses en vibraciones"
+      ],
+      [
+        "Capacitación mínima",
+        "90 horas (38 horas + Categoría II del VI)"
+      ],
+      [
+        "Cursos recomendados",
+        "Vibraciones básicas de maquinaria – CAT III y Balanceo de maquinaria rotativa – CAT III"
+      ]
+    ],
+    "syllabus": "Principios de vibración | 1 | Movimiento básico; Período y frecuencia; Amplitud (pico, pico a pico, RMS); Desplazamiento, velocidad y aceleración; Unidades y conversiones; Dominios del tiempo, orbital y de la frecuencia; Vectores y modulación; Fase; Frecuencia natural, resonancia y velocidades críticas; Fuerza, respuesta, amortiguamiento y rigidez; Formas modales\nAdquisición de datos | 1 | Instrumentación y toma de lecturas; Rango dinámico; Transductores; Montaje de sensores; Fmax y tiempo de adquisición; Convenciones de sensores de proximidad; Disparo (triggering); Planeación y procedimientos de prueba; Reconocimiento de datos deficientes; Calibración del sistema de vibración\nMonitoreo de condición | 2 | Configuración y mantenimiento de la base de datos; Evaluación y priorización de equipos; Diseño del programa de monitoreo; Configuración de alarmas (banda angosta y envolvente); Línea base y tendencias; Planeación de rutas y tareas; Tecnologías complementarias: aceite, partículas de desgaste, termografía, corriente de motor y emisión acústica; Niveles de alarma y disparo; Redacción de procedimientos; Implementación y gestión del programa; Análisis integral de condición; Pronóstico\nProcesamiento de señales | 5 | Detección RMS y pico; Conversión analógico-digital y muestreo; Cálculo de la FFT; Ventanas (uniforme, Hanning, flat-top); Filtros; Anti-aliasing; Reducción de ruido; Promediado; Rango dinámico; Relación señal-ruido; Mapas espectrales; Compensación de run-out\nAnálisis de fallas | 4 | Espectros, armónicos y bandas laterales; Forma de onda; Fase; Transitorios; Órbitas; Línea central de la flecha; Envolvente; Desalineamiento; Errores de concentricidad; Holgura mecánica; Rozamientos; Inestabilidades; Flecha arqueada; Defectos en rodamientos y chumaceras; Defectos de motores eléctricos; Vibración inducida por flujo; Defectos de cajas de engranes; Resonancia y velocidades críticas\nReconocimiento de acciones correctivas | 4 | Alineación de flechas; Concentricidad; Balanceo; Reemplazo de partes; Control de flujo; Aislamiento y amortiguamiento; Control de resonancia; Mantenimiento básico; Lubricación\nPruebas de aceptación | 1 | Especificaciones y normas aplicables; Reporte de pruebas de aceptación\nNormas de referencia | 1 | Normas internacionales (ISO, IEC), nacionales y regionales\nBalanceo en campo | 2 | Un plano; Dos planos; Múltiples planos\nPruebas y diagnóstico de equipos | 2 | Prueba de impacto; Respuesta forzada; Pruebas de transitorios; Evaluación del amortiguamiento; Formas de deflexión en operación (ODS); Análisis modal; Vibración torsional; Vibración axial y empuje; Seguridad en el proceso\nDinámica de rotores y chumaceras | 2 | Características del rotor y de las chumaceras; Cálculo de dinámica de rotores; Modelado de fallas en rotores\nReportes y documentación | 1 | Historial de máquinas; Reportes de diagnóstico y de pronóstico; Investigación de fallas; Toma de decisiones y acciones recomendadas\nDeterminación de severidad de fallas | 2 | Niveles global, de banda angosta y de componente; Análisis de espectros; Análisis de forma de onda y órbita; Tablas, gráficas y fórmulas de severidad",
+    "editions": [
+      {
+        "active": true,
+        "start": "2026-11-09",
+        "end": "2026-11-13",
+        "duration": "5 días",
+        "schedule": "Lun–Vie, 8:00–17:00 h",
+        "exam": "Vie 14 nov, 9:00–13:00 h (4 h)",
+        "deadline": "2026-10-05",
+        "venue": "Krystal Urban Monterrey",
+        "city": "Monterrey, Nuevo León",
+        "map": "https://maps.app.goo.gl/c18o558aMpEVjxcF8"
+      }
+    ],
+    "seoTitle": "Curso análisis de vibraciones nivel 3 (Categoría III) | MPC",
+    "seoDesc": "Curso de análisis de vibraciones nivel 3 para diagnóstico experto de sistemas complejos, con examen Categoría III del Vibration Institute (ISO 18436-2).",
+    "createdAt": "2026-11-04T19:03:30.647Z",
+    "updatedAt": "2026-11-04T19:03:30.647Z",
+    "certLogo": "/assets/partners/vibration-institute.png"
+  }
+]

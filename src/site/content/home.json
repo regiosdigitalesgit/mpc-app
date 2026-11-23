@@ -1,0 +1,260 @@
+{
+  "hero": {
+    "eyebrow": "Tu aliado en confiabilidad",
+    "title": "Mantenimiento predictivo con más de <em>35 años</em> de certidumbre operativa.",
+    "text": "<p>Mantenimiento predictivo con tecnología de monitoreo y el criterio de analistas certificados para entregar certidumbre operativa a tu planta.</p>",
+    "buttons": [
+      {
+        "label": "Agendar llamada",
+        "href": "#"
+      },
+      {
+        "label": "Ver soluciones",
+        "href": "#"
+      }
+    ],
+    "image": "/assets/analisis-de-vibraciones-en-monterrey.png"
+  },
+  "solutions": {
+    "eyebrow": "Soluciones integrales de confiabilidad",
+    "title": "Confiabilidad que protege la <em>continuidad</em> de tu operación.",
+    "lead": "<p>Tecnología, servicios especializados y experiencia técnica para anticipar fallas y maximizar la disponibilidad de tus activos.</p>",
+    "button": {
+      "label": "Ver todas las soluciones de MPC",
+      "href": "/soluciones/"
+    },
+    "cards": [
+      {
+        "title": "Pólizas de monitoreo de condición",
+        "text": "<p>Monitoreo periódico de activos críticos para detectar anomalías a tiempo, reducir riesgos y asegurar la <strong>continuidad operativa</strong>.</p>",
+        "button": {
+          "label": "Conocer servicio",
+          "href": "/polizas-de-monitoreo-de-condicion/"
+        },
+        "image": "/assets/analisis-de-vibraciones-mpc.png"
+      },
+      {
+        "title": "Análisis avanzado de vibración",
+        "text": "<p>Análisis especializado con <strong>ODS, análisis modal y transitorio</strong> para identificar la <strong>causa raíz de problemas complejos</strong> en maquinaria rotativa.</p>",
+        "button": {
+          "label": "Conocer servicio",
+          "href": "/analisis-avanzado-de-vibracion/"
+        },
+        "image": "/assets/analisis-de-vibracion-avanzado.png"
+      },
+      {
+        "title": "Análisis de circuitos de motores eléctricos",
+        "text": "<p>Diagnóstico integral de motores eléctricos para evaluar aislamiento, rotor, estator y calidad de energía, <strong>reduciendo riesgos y tiempos de intervención</strong>.</p>",
+        "button": {
+          "label": "Conocer servicio",
+          "href": "/analisis-de-circuitos-de-motores-electricos/"
+        },
+        "image": "/assets/analisis-de-circuitos-en-motores-electricos.png"
+      },
+      {
+        "title": "Termografía infrarroja",
+        "text": "<p>Análisis y evaluación del <strong>comportamiento térmico</strong> de los activos para detectar desviaciones, prevenir fallas y mantener la<strong> continuidad operativa</strong>.</p>",
+        "button": {
+          "label": "Conocer servicio",
+          "href": "/termografia-infrarroja/"
+        },
+        "image": "/assets/solucion-termografia-infrarroja-monterrey.png"
+      },
+      {
+        "title": "Productos y tecnología",
+        "text": "<p>MPC integra <strong>instrumentación especializada</strong> para capturar información confiable de tus activos críticos y convertirla en <strong>decisiones de mantenimiento</strong> respaldadas por datos.</p>",
+        "button": {
+          "label": "Ver productos",
+          "href": "/productos/"
+        },
+        "image": "/assets/instrumentos-analisis-de-vibraciones-sensores.png"
+      },
+      {
+        "title": "Plataforma ORIOS",
+        "text": "<p>La condición de tus <strong>activos, siempre disponible</strong>, con tendencias, alertas, diagnósticos e historial de intervenciones, todo desde una <strong>misma plataforma</strong>.</p>",
+        "button": {
+          "label": "Conocer ORIOS",
+          "href": "/orios/"
+        },
+        "image": "/assets/orios-mpc-mantenimiento-predictivo.png"
+      }
+    ]
+  },
+  "criterio": {
+    "eyebrow": "El criterio que nos distingue",
+    "title": "Más de tres décadas de criterio que <em>respaldan</em> cada diagnóstico.",
+    "image": "/assets/certidumbre-operativa-en-mantenimiento.png",
+    "list": [
+      "Analistas certificados",
+      "Tecnología de punta",
+      "Presencia en todo México",
+      "+1,000 clientes"
+    ],
+    "stats": [
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"></path><path d=\"m9 12 2 2 4-4\"></path></svg>",
+        "title": "+35 años",
+        "text": "de <b>experiencia </b>y criterio acumulado en <b>confiabilidad industrial</b>."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2\"></path></svg>",
+        "title": "4 niveles",
+        "text": "de <b>certificación </b>en <b>análisis de vibración </b>avalados por el <b>Vibration Institute</b>."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 16h.01\"></path><path d=\"M16 16h.01\"></path><path d=\"M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z\"></path><path d=\"M8 16h.01\"></path></svg>",
+        "title": "+6 sectores",
+        "text": "de experiencia en <b>múltiples industrias</b> y entornos operativos de alta exigencia."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"16\" y=\"16\" width=\"6\" height=\"6\" rx=\"1\"></rect><rect x=\"2\" y=\"16\" width=\"6\" height=\"6\" rx=\"1\"></rect><rect x=\"9\" y=\"2\" width=\"6\" height=\"6\" rx=\"1\"></rect><path d=\"M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3\"></path><path d=\"M12 12V8\"></path></svg>",
+        "title": "3 áreas",
+        "text": "de <b>especialidad</b>: análisis de <b>vibraciones</b>, <b>termografía</b>, <b>motores </b>eléctricos."
+      }
+    ]
+  },
+  "trayectoria": {
+    "eyebrow": "Nuestra trayectoria",
+    "title": "Una empresa líder en <em>monitoreo de condición</em> a nivel nacional.",
+    "paras": [
+      "<p>Con experiencia especializada en distintas industrias y proyectos de alta exigencia, nos hemos consolidado como un referente nacional en soluciones de monitoreo de condición y confiabilidad industrial.</p>",
+      "<p>Integramos tecnología especializada, analistas certificados bajo estándares internacionales y una metodología basada en el diagnóstico preciso de los activos para identificar condiciones anormales, anticipar fallas y generar información que permita tomar mejores decisiones de mantenimiento.</p>"
+    ],
+    "buttons": [],
+    "image": "/assets/la-mejor-empresa-de-mantenimiento-predictivo-en-monterrey.png"
+  },
+  "industries": {
+    "eyebrow": "Las industrias que atendemos",
+    "title": "Soluciones adaptadas a la realidad de <em>cada sector</em>.",
+    "lead": "<p>Entendemos que cada sector tiene retos distintos; por eso desarrollamos estrategias de confiabilidad industrial alineadas a tus activos y procesos.</p>",
+    "button": {
+      "label": "Ver todas las industrias",
+      "href": "#"
+    },
+    "items": [
+      {
+        "name": "Acerera",
+        "button": {
+          "label": "Ver industria",
+          "href": "#"
+        },
+        "image": "/assets/acerera.jpg",
+        "href": "/industria-acerera/"
+      },
+      {
+        "name": "Cemento",
+        "button": {
+          "label": "Ver industria",
+          "href": "#"
+        },
+        "image": "/assets/cementera.jpg",
+        "href": "/industria-cementera/"
+      },
+      {
+        "name": "Papelera",
+        "button": {
+          "label": "Ver industria",
+          "href": "#"
+        },
+        "image": "/assets/papelera.jpg",
+        "href": "/industria-papelera/"
+      },
+      {
+        "name": "Minería",
+        "button": {
+          "label": "Ver industria",
+          "href": "#"
+        },
+        "image": "/assets/industria-mina.jpg",
+        "href": "/industria-minera/"
+      },
+      {
+        "name": "Automotriz",
+        "button": {
+          "label": "Ver industria",
+          "href": "#"
+        },
+        "image": "/assets/industria-automotriz.jpg",
+        "href": "/industria-automotriz/"
+      },
+      {
+        "name": "Alimentos",
+        "button": {
+          "label": "Ver industria",
+          "href": "#"
+        },
+        "image": "/assets/industria-alimentos.jpg",
+        "href": "/industria-alimentos/"
+      }
+    ]
+  },
+  "cases": {
+    "eyebrow": "Casos de estudio",
+    "title": "La confiabilidad llevada a la <em>práctica</em>.",
+    "button": {
+      "label": "Ver todos los casos",
+      "href": "#"
+    }
+  },
+  "orios": {
+    "eyebrow": "Plataforma ORIOS",
+    "title": "La condición de tus activos, <em>siempre disponible</em>.",
+    "lead": "<p>Monitoreo en tiempo real, reportes especializados y seguimiento del mantenimiento predictivo desde una sola plataforma.</p>",
+    "features": [
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"12\"></line><line x1=\"12\" x2=\"12.01\" y1=\"16\" y2=\"16\"></line></svg>",
+        "title": "Dashboard en tiempo real",
+        "text": "El estado de todos tus activos en una misma plataforma."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"></path><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"></path><path d=\"M10 9H8\"></path><path d=\"M16 13H8\"></path><path d=\"M16 17H8\"></path></svg>",
+        "title": "Reportes especializados",
+        "text": "Diagnóstico de causa raíz y recomendación de un analista."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 18v-6a5 5 0 1 1 10 0v6\"></path><path d=\"M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z\"></path><path d=\"M21 12h1\"></path><path d=\"M18.5 4.5 18 5\"></path><path d=\"M2 12h1\"></path><path d=\"M12 2v1\"></path><path d=\"m4.929 4.929.707.707\"></path><path d=\"M12 12v6\"></path></svg>",
+        "title": "Alertas y notificaciones",
+        "text": "Alertas de equipos en situaciones críticas."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 2v3\"></path><path d=\"M16 2v3\"></path><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"></rect><path d=\"M3 9h18\"></path><path d=\"m9 15 2 2 4-4\"></path></svg>",
+        "title": "Agenda de monitoreos",
+        "text": "Seguimiento al calendario de mantenimiento."
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Conocer ORIOS",
+        "href": "/orios/"
+      },
+      {
+        "label": "Solicitar una demo",
+        "href": "/contacto/?tema=Demostraci%C3%B3n%20de%20ORIOS"
+      }
+    ],
+    "image": "/assets/orios-plataforma-de-mantenimiento.png"
+  },
+  "posts": {
+    "eyebrow": "Recursos técnicos",
+    "title": "Conocimiento que <em>fortalece</em> tu criterio.",
+    "button": {
+      "label": "Ver todos los artículos",
+      "href": "#"
+    }
+  },
+  "cta": {
+    "pill": "Lleva el mantenimiento al siguiente nivel",
+    "title": "El siguiente paso hacia la certidumbre operativa <em>comienza aquí.</em>",
+    "text": "<p>Conoce cómo una estrategia de monitoreo predictivo puede mejorar la disponibilidad y continuidad de tu operación.</p>",
+    "buttons": [
+      {
+        "label": "Agendemos una llamada",
+        "href": "/contacto/"
+      },
+      {
+        "label": "Ver soluciones",
+        "href": "/soluciones/"
+      }
+    ]
+  }
+}

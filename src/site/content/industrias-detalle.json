@@ -1,0 +1,915 @@
+{
+  "shared": {
+    "services": [
+      {
+        "key": "polizas",
+        "name": "Pólizas de monitoreo de condición",
+        "href": "/polizas-de-monitoreo-de-condicion/",
+        "image": "/assets/analisis-de-vibraciones-mpc.png"
+      },
+      {
+        "key": "vibracion",
+        "name": "Análisis avanzado de vibración",
+        "href": "/analisis-avanzado-de-vibracion/",
+        "image": "/assets/analisis-de-vibracion-avanzado.png"
+      },
+      {
+        "key": "motores",
+        "name": "Análisis de circuitos de motores eléctricos",
+        "href": "/analisis-de-circuitos-de-motores-electricos/",
+        "image": "/assets/analisis-de-circuitos-en-motores-electricos.png"
+      },
+      {
+        "key": "termografia",
+        "name": "Termografía infrarroja",
+        "href": "/termografia-infrarroja/",
+        "image": "/assets/solucion-termografia-infrarroja-monterrey.png"
+      }
+    ],
+    "benefits": [
+      [
+        "calendar",
+        "Continuidad operativa",
+        "Anticipa fallas y programe intervenciones sin detener la producción de forma inesperada."
+      ],
+      [
+        "check",
+        "Confiabilidad de activos",
+        "Decisiones de mantenimiento basadas en la condición real de cada equipo crítico."
+      ],
+      [
+        "users",
+        "Criterio especializado",
+        "Analistas certificados bajo ISO 18436-2 interpretan cada medición y emiten un diagnóstico."
+      ],
+      [
+        "news",
+        "Información siempre disponible",
+        "Resultados, tendencias e historial de cada activo consultables en la plataforma ORIOS."
+      ]
+    ]
+  },
+  "industries": [
+    {
+      "slug": "industria-acerera",
+      "name": "Acerera",
+      "image": "/assets/acerera.jpg",
+      "title": "Monitoreo de condición para laminación y acería <em>sin paros inesperados</em>.",
+      "lead": "Monitoreo de condición en la industria acerera para trenes de laminación, reductores y ventiladores que trabajan con cargas de impacto y calor extremo.",
+      "intro": [
+        "En la industria acerera, los equipos operan bajo <strong>altas cargas, temperaturas extremas y condiciones de trabajo exigentes</strong>, por lo que una falla puede generar paros costosos y afectar toda la cadena de producción.",
+        "El monitoreo de condición permite identificar cambios en el comportamiento de <strong>motores, reductores, ventiladores, bombas y otros activos críticos</strong>, anticipando posibles fallas para planificar intervenciones y mantener la continuidad de la operación."
+      ],
+      "assets": [
+        [
+          "Chumaceras de rodillos de trabajo y respaldo",
+          "La pista exterior del rodamiento es uno de los puntos de falla más frecuentes en laminación."
+        ],
+        [
+          "Reductores y cajas de piñones",
+          "Transmiten el par del motor principal al tren; sufren picaduras y desgaste de dientes."
+        ],
+        [
+          "Motores principales de laminación",
+          "Equipos de gran potencia donde una falla eléctrica deja fuera toda la línea."
+        ],
+        [
+          "Ventiladores de tiro y extracción de humos",
+          "Acumulan material y pierden balance con la operación continua."
+        ],
+        [
+          "Bombas de descascarillado y enfriamiento",
+          "Operan a alta presión y con agua contaminada con cascarilla."
+        ],
+        [
+          "Grúas y mesas de rodillos",
+          "Movimiento de planchón y bobina con arranques y paros constantes."
+        ]
+      ],
+      "failures": [
+        [
+          "box",
+          "Defectos en rodamientos de chumaceras",
+          "Frecuencias de falla en pista exterior, interior y elementos rodantes, detectadas con análisis de envolvente."
+        ],
+        [
+          "wave",
+          "Excentricidad y desbalance de rodillos",
+          "Componentes a la velocidad de giro que afectan la vibración y el espesor de la lámina."
+        ],
+        [
+          "nut",
+          "Desgaste en engranes de reductores",
+          "Armónicos y bandas laterales del engrane que delatan dientes dañados o desgaste del piñón."
+        ],
+        [
+          "bolt",
+          "Barras rotas y asimetría en motores",
+          "Análisis de circuitos para evaluar rotor y devanados sin detener el motor principal."
+        ]
+      ],
+      "serviceText": {
+        "polizas": "Rutas periódicas sobre motores, reductores y ventiladores críticos para seguir su tendencia y programar intervenciones.",
+        "vibracion": "Diagnóstico de resonancias, impactos y fallas complejas en trenes de laminación y equipos de alta carga.",
+        "motores": "Evaluación de aislamiento, rotor y estator en motores de gran potencia antes de que una falla detenga la línea.",
+        "termografia": "Inspección sin contacto de rodamientos, conexiones y tableros que operan en ambientes de alta temperatura."
+      },
+      "faq": [
+        [
+          "¿Se puede monitorear el tren de laminación sin detenerlo?",
+          "Sí. Las mediciones de vibración, el análisis de motores y la termografía se realizan con el equipo en operación."
+        ],
+        [
+          "¿Qué medición conviene para rodamientos de baja velocidad?",
+          "El análisis de envolvente y la forma de onda en el tiempo permiten aislar los impactos de un rodamiento dañado aunque el equipo gire lento."
+        ],
+        [
+          "¿Cómo se prioriza qué medir primero?",
+          "En el levantamiento inicial se clasifican los activos por criticidad: los que detienen la colada o la laminación van primero."
+        ]
+      ],
+      "challenge": {
+        "eyebrow": "El reto de la acería",
+        "title": "Cargas de impacto, calor y <em>cero margen</em> para fallar."
+      },
+      "assetsHead": {
+        "eyebrow": "Activos críticos de la acería",
+        "title": "Del horno al tren de <em>laminación</em>.",
+        "lead": "Medimos los equipos donde una falla detiene la colada o la laminación y arrastra al resto del proceso."
+      },
+      "failuresHead": {
+        "eyebrow": "Fallas que detectamos a tiempo",
+        "title": "Lo que la vibración revela en un <em>tren de laminación</em>."
+      },
+      "servicesHead": {
+        "eyebrow": "Cómo ayuda MPC en la acería",
+        "title": "Cuatro soluciones, un diagnóstico para <em>tu línea</em>."
+      },
+      "benefitsHead": {
+        "eyebrow": "Lo que gana tu acería",
+        "title": "Más continuidad entre <em>paros programados</em>."
+      },
+      "benefits": [
+        [
+          "calendar",
+          "Paros planeados, no forzados",
+          "Llega al paro programado con la lista de equipos a intervenir ya definida."
+        ],
+        [
+          "check",
+          "Calidad de lámina más estable",
+          "Detectar excentricidad y vibración en rodillos protege la tolerancia del producto."
+        ],
+        [
+          "thermo",
+          "Inspección segura en zonas calientes",
+          "Termografía sin contacto en equipos expuestos a temperaturas extremas."
+        ],
+        [
+          "news",
+          "Historial por activo",
+          "Tendencias de cada chumacera y reductor disponibles en ORIOS para comparar campañas."
+        ]
+      ],
+      "ctaTitle": "Llega al próximo paro de <em>laminación</em> con un plan claro."
+    },
+    {
+      "slug": "industria-cementera",
+      "name": "Cemento",
+      "image": "/assets/cementera.jpg",
+      "title": "Monitoreo de condición para hornos y molinos <em>siempre en marcha</em>.",
+      "lead": "Monitoreo de condición en la industria cementera para hornos rotatorios, molinos verticales y de bolas, trituradoras y ventiladores que nunca se detienen.",
+      "intro": [
+        "La producción de cemento depende de equipos que trabajan de forma continua y bajo condiciones severas. Una falla en un activo crítico puede detener procesos completos y generar importantes pérdidas de productividad.",
+        "Mediante el monitoreo de condición es posible conocer el estado real de <strong>molinos, trituradoras, ventiladores, transportadores, motores y reductores</strong>, detectando anomalías con anticipación para intervenir en el momento adecuado."
+      ],
+      "assets": [
+        [
+          "Rodillos de soporte del horno",
+          "Cargan el peso del horno rotatorio; sus rodamientos son de los más críticos de la planta."
+        ],
+        [
+          "Corona y piñón de molinos",
+          "Engranes de gran tamaño y baja velocidad que requieren una medición especializada."
+        ],
+        [
+          "Molinos verticales y de bolas",
+          "Molienda de crudo y cemento con cargas altas y variables."
+        ],
+        [
+          "Ventiladores de tiro inducido y precalentador",
+          "Una falla de rodamiento detiene el horno y puede dañar flecha y carcasa."
+        ],
+        [
+          "Trituradoras primarias",
+          "Reciben impactos constantes del material de cantera."
+        ],
+        [
+          "Elevadores de cangilones y transportadores",
+          "Mueven el material entre procesos y suelen ser cuellos de botella."
+        ]
+      ],
+      "failures": [
+        [
+          "box",
+          "Daño en rodamientos de rodillos de soporte",
+          "Frecuencias de defecto y temperatura anormal en los apoyos del horno rotatorio."
+        ],
+        [
+          "nut",
+          "Desgaste en corona y piñón",
+          "Patrones de engrane que indican desalineamiento, picaduras o mala lubricación."
+        ],
+        [
+          "wave",
+          "Desbalance por acumulación en ventiladores",
+          "El material adherido a los álabes eleva la vibración y acelera el desgaste."
+        ],
+        [
+          "thermo",
+          "Puntos calientes en la carcasa del horno",
+          "Termografía para detectar zonas con refractario dañado antes de que afecten la estructura."
+        ]
+      ],
+      "serviceText": {
+        "polizas": "Seguimiento periódico de molinos, ventiladores y transportadores para detectar anomalías con anticipación.",
+        "vibracion": "Análisis de engranes, coronas y comportamiento dinámico en molinos y equipos de baja velocidad.",
+        "motores": "Diagnóstico integral de los motores que mueven molinos, ventiladores y transportadores.",
+        "termografia": "Inspección térmica de rodamientos, motores y de la carcasa del horno durante la operación."
+      },
+      "faq": [
+        [
+          "¿El polvo afecta la calidad de las mediciones?",
+          "No. Los sensores y equipos que utiliza MPC están diseñados para ambientes industriales con polvo, temperatura y vibración."
+        ],
+        [
+          "¿Pueden medir la corona del molino?",
+          "Sí. El análisis de engranes de gran tamaño y baja velocidad forma parte del análisis avanzado de vibración."
+        ],
+        [
+          "¿Qué aporta la termografía al horno?",
+          "Permite revisar la temperatura de la carcasa en operación para localizar zonas con refractario dañado o desgastado."
+        ]
+      ],
+      "challenge": {
+        "eyebrow": "El reto de la planta de cemento",
+        "title": "Procesos continuos donde un paro cuesta <em>días</em>, no horas."
+      },
+      "assetsHead": {
+        "eyebrow": "Activos críticos del proceso de cemento",
+        "title": "De la cantera al <em>despacho</em>.",
+        "lead": "Seguimos los equipos que sostienen la producción continua de clínker y cemento."
+      },
+      "failuresHead": {
+        "eyebrow": "Fallas que detectamos a tiempo",
+        "title": "Señales tempranas en <em>hornos y molinos</em>."
+      },
+      "servicesHead": {
+        "eyebrow": "Cómo ayuda MPC en cemento",
+        "title": "Confiabilidad para una operación que <em>no se detiene</em>."
+      },
+      "benefitsHead": {
+        "eyebrow": "Lo que gana tu planta",
+        "title": "Más días de horno en <em>operación</em>."
+      },
+      "benefits": [
+        [
+          "calendar",
+          "Paros de horno mejor planeados",
+          "Cada paro mayor llega con un diagnóstico de los equipos que realmente lo necesitan."
+        ],
+        [
+          "wave",
+          "Medición en equipos de baja velocidad",
+          "Medición adecuada para molinos, coronas y equipos que giran lento con cargas altas."
+        ],
+        [
+          "thermo",
+          "Vigilancia del refractario",
+          "La termografía de la carcasa ayuda a decidir cuándo intervenir el revestimiento."
+        ],
+        [
+          "check",
+          "Menos daño colateral",
+          "Detectar un rodamiento de ventilador a tiempo evita dañar flecha y carcasa."
+        ]
+      ],
+      "ctaTitle": "Mantén tu <em>horno</em> en marcha entre paros programados."
+    },
+    {
+      "slug": "industria-papelera",
+      "name": "Papelera",
+      "image": "/assets/papelera.jpg",
+      "title": "Monitoreo de condición para máquinas de papel con <em>menos roturas</em>.",
+      "lead": "Monitoreo de condición en la industria papelera para la sección de prensas, secadores y transmisiones de líneas que trabajan de forma continua y sincronizada.",
+      "intro": [
+        "Las líneas de producción de la industria papelera dependen de numerosos equipos que trabajan de manera continua y sincronizada. Una falla en un solo activo puede generar interrupciones que impacten directamente la productividad de toda la línea.",
+        "A través del monitoreo de condición, MPC identifica cambios en el comportamiento de <strong>motores, rodillos, reductores, ventiladores y otros activos críticos</strong>, permitiendo anticipar problemas y programar intervenciones con mayor precisión."
+      ],
+      "assets": [
+        [
+          "Rodillos de prensa y fieltros",
+          "Una falla en la sección de prensas provoca roturas de hoja y paros de máquina."
+        ],
+        [
+          "Cilindros secadores",
+          "Operan con vapor y temperatura alta; sus rodamientos exigen seguimiento constante."
+        ],
+        [
+          "Rodillos guía y de fieltro",
+          "Muchos puntos de apoyo que una ruta manual difícilmente cubre."
+        ],
+        [
+          "Refinadores y bombas de pasta",
+          "Equipos de preparación con cargas variables y material abrasivo."
+        ],
+        [
+          "Motores y reductores de accionamiento",
+          "Mantienen la sincronía de velocidad entre secciones."
+        ],
+        [
+          "Bombas de vacío y ventiladores",
+          "Equipos auxiliares críticos para el drenado y el secado."
+        ]
+      ],
+      "failures": [
+        [
+          "wave",
+          "Desbalance y excentricidad en rodillos",
+          "Vibración que se traduce en marcas en el papel e inestabilidad de la hoja."
+        ],
+        [
+          "box",
+          "Daño en rodamientos de secadores",
+          "Lubricación afectada por temperatura y vapor en la sección de secado."
+        ],
+        [
+          "nut",
+          "Desalineamiento y holguras",
+          "Entre motores, reductores y rodillos que deben mantener la misma velocidad."
+        ],
+        [
+          "flask",
+          "Deterioro de fieltros",
+          "Cambios en la vibración de la sección de prensas que anticipan fallas del fieltro."
+        ]
+      ],
+      "serviceText": {
+        "polizas": "Rutas de medición sobre rodillos, secadores y transmisiones para anticipar problemas en toda la línea.",
+        "vibracion": "Diagnóstico de resonancias y comportamiento dinámico en rodillos y estructuras de la máquina de papel.",
+        "motores": "Evaluación de motores y accionamientos que mantienen sincronizada la línea de producción.",
+        "termografia": "Revisión térmica de rodamientos, secadores, tableros y conexiones con la línea en operación."
+      },
+      "faq": [
+        [
+          "¿Pueden ayudar si la vibración afecta la calidad del papel?",
+          "Sí. El análisis avanzado de vibración identifica qué rodillo o estructura genera la vibración para corregir la causa raíz."
+        ],
+        [
+          "¿Se puede medir en la sección de secado con la temperatura que tiene?",
+          "Sí. Se utilizan sensores y procedimientos adecuados para equipos que operan con vapor y temperatura alta."
+        ],
+        [
+          "¿Con qué frecuencia se recomienda medir?",
+          "Depende de la criticidad de cada equipo; la periodicidad se define por activo en la planeación de la póliza."
+        ]
+      ],
+      "challenge": {
+        "eyebrow": "El reto de la industria papelera",
+        "title": "Una línea sincronizada donde un rodillo <em>detiene todo</em>."
+      },
+      "assetsHead": {
+        "eyebrow": "Activos críticos de la línea",
+        "title": "De la preparación de pasta al <em>enrollador</em>.",
+        "lead": "Medimos los equipos cuya condición afecta tanto la disponibilidad de la máquina como la calidad del papel."
+      },
+      "failuresHead": {
+        "eyebrow": "Fallas que detectamos a tiempo",
+        "title": "Antes de que aparezcan como <em>roturas de hoja</em>."
+      },
+      "servicesHead": {
+        "eyebrow": "Cómo ayuda MPC en papel",
+        "title": "Diagnóstico para cada <em>sección</em> de la máquina."
+      },
+      "benefitsHead": {
+        "eyebrow": "Lo que gana tu línea",
+        "title": "Más producción, menos <em>roturas</em>."
+      },
+      "benefits": [
+        [
+          "check",
+          "Calidad de hoja más estable",
+          "Corregir vibración en rodillos reduce marcas y variaciones en el papel."
+        ],
+        [
+          "calendar",
+          "Cambios de fieltro y rodillo a tiempo",
+          "Programa los cambios según la condición real, no solo por calendario."
+        ],
+        [
+          "thermo",
+          "Secadores bajo control",
+          "Termografía de rodamientos y cilindros con la máquina en operación."
+        ],
+        [
+          "news",
+          "Toda la línea en una vista",
+          "La condición de cada sección consultable en ORIOS."
+        ]
+      ],
+      "ctaTitle": "Menos roturas de hoja, más <em>producción</em> continua."
+    },
+    {
+      "slug": "industria-minera",
+      "name": "Minería",
+      "image": "/assets/industria-mina.jpg",
+      "title": "Monitoreo de condición para molienda y transporte de mineral <em>sin interrupciones</em>.",
+      "lead": "Monitoreo de condición en la industria minera para molinos, trituradoras, bandas y bombas de lodos que operan con polvo, impactos y cargas extremas.",
+      "intro": [
+        "La minería opera con equipos sometidos a <strong>altas cargas, vibraciones, polvo y condiciones ambientales exigentes</strong>. En este entorno, una falla puede significar no solo un costo de reparación, sino una interrupción importante de la operación.",
+        "El monitoreo de condición permite conocer el comportamiento de <strong>trituradoras, molinos, bandas transportadoras, motores, bombas y otros activos críticos</strong>, identificando señales tempranas de deterioro para anticipar fallas y planificar intervenciones sin comprometer la continuidad operativa."
+      ],
+      "assets": [
+        [
+          "Molinos SAG y de bolas",
+          "Su reductor y sus rodamientos definen la capacidad de la planta concentradora."
+        ],
+        [
+          "Trituradoras primarias y secundarias",
+          "Reciben impactos constantes y cargas que cambian con el mineral."
+        ],
+        [
+          "Bandas transportadoras",
+          "Poleas, rodillos, motores y reductores a lo largo de grandes distancias."
+        ],
+        [
+          "Bombas de lodos",
+          "El alto contenido de sólidos desgasta impulsores y carcasas."
+        ],
+        [
+          "Cribas vibratorias",
+          "Equipos que vibran por diseño y requieren separar la vibración normal de la falla."
+        ],
+        [
+          "Ventiladores principales de mina",
+          "Críticos para la seguridad en operaciones subterráneas."
+        ]
+      ],
+      "failures": [
+        [
+          "nut",
+          "Fallas en reductores de molinos",
+          "Daño en engranes y rodamientos de la transmisión principal del molino."
+        ],
+        [
+          "box",
+          "Rodamientos de poleas y rodillos",
+          "Falta de lubricación y sobrecarga en bandas transportadoras."
+        ],
+        [
+          "flask",
+          "Desgaste por abrasión en bombas",
+          "El lodo con sólidos provoca picaduras, desbalance y cambios de comportamiento."
+        ],
+        [
+          "wave",
+          "Holguras e impactos en trituradoras",
+          "Análisis de forma de onda para detectar soltura en bastidor y apoyos."
+        ]
+      ],
+      "serviceText": {
+        "polizas": "Programa de monitoreo para trituradoras, molinos, bandas y bombas con seguimiento de tendencias.",
+        "vibracion": "Análisis de impactos, holguras y comportamiento estructural en cribas, trituradoras y molinos.",
+        "motores": "Diagnóstico de motores de gran capacidad para reducir riesgos y tiempos de intervención.",
+        "termografia": "Inspección sin contacto de motores y sistemas eléctricos que operan con polvo y cargas variables."
+      },
+      "faq": [
+        [
+          "¿Trabajan en unidades mineras alejadas?",
+          "Sí. MPC cuenta con cobertura nacional e internacional; la logística de cada visita se define en la planeación."
+        ],
+        [
+          "¿Cómo distinguen la vibración normal de una criba de una falla?",
+          "Con análisis de espectro y forma de onda se separa la vibración propia del equipo de los patrones asociados a una falla."
+        ],
+        [
+          "¿Qué pasa si se detecta una falla grave?",
+          "El reporte indica la severidad y la recomendación técnica para que tu equipo decida cuándo y cómo intervenir."
+        ]
+      ],
+      "challenge": {
+        "eyebrow": "El reto de la minería",
+        "title": "Equipos gigantes en el <em>entorno más exigente</em>."
+      },
+      "assetsHead": {
+        "eyebrow": "Activos críticos de la operación",
+        "title": "De la trituración a la <em>concentradora</em>.",
+        "lead": "Priorizamos los equipos que limitan el procesamiento de mineral cuando fallan."
+      },
+      "failuresHead": {
+        "eyebrow": "Fallas que detectamos a tiempo",
+        "title": "Señales de deterioro bajo <em>polvo y carga</em>."
+      },
+      "servicesHead": {
+        "eyebrow": "Cómo ayuda MPC en minería",
+        "title": "Criterio técnico para <em>activos de gran capacidad</em>."
+      },
+      "benefitsHead": {
+        "eyebrow": "Lo que gana tu operación",
+        "title": "Más toneladas procesadas, <em>menos sorpresas</em>."
+      },
+      "benefits": [
+        [
+          "calendar",
+          "Mantenimiento mayor planeado",
+          "Decide cuándo intervenir un molino con información de su condición real."
+        ],
+        [
+          "users",
+          "Analistas en sitio",
+          "Especialistas certificados con cobertura nacional e internacional."
+        ],
+        [
+          "check",
+          "Menos daño en cadena",
+          "Detectar una polea o un rodamiento a tiempo evita daños mayores en la banda."
+        ],
+        [
+          "shield",
+          "Operación más segura",
+          "Inspección sin contacto de equipos eléctricos y mecánicos en zonas de riesgo."
+        ]
+      ],
+      "ctaTitle": "Protege la <em>molienda</em> y el transporte de mineral."
+    },
+    {
+      "slug": "industria-automotriz",
+      "name": "Automotriz",
+      "image": "/assets/industria-automotriz.jpg",
+      "title": "Monitoreo de condición para líneas automotrices con <em>máxima disponibilidad</em>.",
+      "lead": "Monitoreo de condición en la industria automotriz para prensas de estampado, pintura, ensamble y servicios de planta que sostienen el ritmo de producción.",
+      "intro": [
+        "En la industria automotriz, la disponibilidad de las líneas de producción es crítica. Los paros inesperados pueden afectar volúmenes de producción, tiempos de entrega y eficiencia operativa, haciendo de la confiabilidad un factor estratégico.",
+        "El monitoreo de condición permite evaluar continuamente equipos como <strong>motores, reductores, transportadores, ventiladores y maquinaria de producción</strong>, detectando desviaciones antes de que provoquen una interrupción y facilitando decisiones de mantenimiento basadas en la condición real."
+      ],
+      "assets": [
+        [
+          "Prensas de estampado",
+          "Motores, volantes y transmisiones sometidos a cargas de impacto en cada golpe."
+        ],
+        [
+          "Ventiladores de casetas de pintura",
+          "Su falla detiene el proceso de pintura y afecta la calidad del acabado."
+        ],
+        [
+          "Transportadores de carrocerías",
+          "Accionamientos y cadenas que mueven la producción entre estaciones."
+        ],
+        [
+          "Compresores de aire",
+          "Servicio crítico para herramientas, robots y procesos de toda la planta."
+        ],
+        [
+          "Robots y celdas de soldadura",
+          "Reductores y motores que trabajan en ciclos repetitivos."
+        ],
+        [
+          "Tableros y centros de control de motores",
+          "Puntos calientes eléctricos que pueden detener una línea completa."
+        ]
+      ],
+      "failures": [
+        [
+          "box",
+          "Rodamientos de motores de prensa",
+          "Defectos acelerados por las cargas de impacto del estampado."
+        ],
+        [
+          "bolt",
+          "Deterioro de aislamiento en motores",
+          "Análisis de circuitos para evaluar devanados sometidos a arranques frecuentes."
+        ],
+        [
+          "wave",
+          "Desbalance en ventiladores de pintura",
+          "Vibración que desgasta rodamientos y compromete la operación de la caseta."
+        ],
+        [
+          "thermo",
+          "Conexiones calientes en tableros",
+          "Termografía de tableros y centros de control durante la producción."
+        ]
+      ],
+      "serviceText": {
+        "polizas": "Monitoreo periódico de los activos que sostienen la disponibilidad de cada línea de producción.",
+        "vibracion": "Diagnóstico avanzado de prensas, transmisiones y equipos con comportamiento dinámico complejo.",
+        "motores": "Evaluación de motores en líneas críticas para detectar fallas eléctricas antes de un paro.",
+        "termografia": "Revisión térmica de tableros, centros de control y motores con la línea en producción."
+      },
+      "faq": [
+        [
+          "¿Pueden apoyar a proveedores Tier 1 y Tier 2?",
+          "Sí. Los programas se adaptan al tamaño de la planta y a la criticidad de sus líneas de producción."
+        ],
+        [
+          "¿Cómo se entregan los resultados?",
+          "Mediante reportes técnicos y la plataforma ORIOS, donde se consulta la condición de cada activo y su historial."
+        ],
+        [
+          "¿Se puede medir sin afectar el tiempo de ciclo?",
+          "Sí. Las mediciones se hacen con la línea en operación y sin interferir con la producción."
+        ]
+      ],
+      "challenge": {
+        "eyebrow": "El reto de la planta automotriz",
+        "title": "Cada minuto de línea detenida afecta <em>la entrega</em>."
+      },
+      "assetsHead": {
+        "eyebrow": "Activos críticos por área de producción",
+        "title": "De estampado a <em>ensamble final</em>.",
+        "lead": "Medimos los equipos que marcan el ritmo de la línea y los servicios que la mantienen funcionando."
+      },
+      "failuresHead": {
+        "eyebrow": "Fallas que detectamos a tiempo",
+        "title": "Desviaciones antes de que <em>paren la línea</em>."
+      },
+      "servicesHead": {
+        "eyebrow": "Cómo ayuda MPC en automotriz",
+        "title": "Confiabilidad al ritmo de tu <em>producción</em>."
+      },
+      "benefitsHead": {
+        "eyebrow": "Lo que gana tu planta",
+        "title": "Disponibilidad que protege tus <em>entregas</em>."
+      },
+      "benefits": [
+        [
+          "calendar",
+          "Intervenciones en fines de semana",
+          "Programa el mantenimiento en ventanas de paro, no en plena producción."
+        ],
+        [
+          "check",
+          "Menos penalizaciones",
+          "Evitar paros inesperados protege los compromisos de entrega con tu cliente."
+        ],
+        [
+          "users",
+          "Soporte para Tier 1 y Tier 2",
+          "Programas adaptados al tamaño de la planta y la criticidad de sus líneas."
+        ],
+        [
+          "news",
+          "Evidencia para auditorías",
+          "Reportes técnicos e historial por activo disponibles en ORIOS."
+        ]
+      ],
+      "ctaTitle": "Asegura la disponibilidad de tu <em>línea de producción</em>."
+    },
+    {
+      "slug": "industria-alimentos",
+      "name": "Alimentos",
+      "image": "/assets/industria-alimentos.jpg",
+      "title": "Monitoreo de condición para la producción de alimentos <em>sin interrupciones</em>.",
+      "lead": "Monitoreo de condición en la industria de alimentos para bombas sanitarias, refrigeración, empaque y transportadores en plantas que trabajan sin pausa.",
+      "intro": [
+        "Una operación continua es esencial en la industria alimentaria, donde un paro inesperado puede afectar la producción, los tiempos de entrega y la eficiencia de toda la planta. Por ello, conocer la condición de los equipos antes de que fallen es una ventaja operativa.",
+        "El monitoreo de condición permite detectar anomalías en <strong>motores, bombas, reductores, ventiladores y equipos de producción</strong>, ayudando a planificar el mantenimiento sin esperar a que una falla interrumpa el proceso."
+      ],
+      "assets": [
+        [
+          "Bombas sanitarias y de CIP",
+          "Operan con limpieza frecuente y condiciones que favorecen la cavitación."
+        ],
+        [
+          "Compresores de refrigeración",
+          "Sostienen la cadena de frío; una falla compromete producto terminado."
+        ],
+        [
+          "Transportadores y líneas de empaque",
+          "Muchos puntos de rodamiento expuestos a humedad por lavados."
+        ],
+        [
+          "Mezcladores y agitadores",
+          "Reductores y rodamientos con cargas variables según el producto."
+        ],
+        [
+          "Llenadoras y taponadoras",
+          "Equipos de alta velocidad que marcan el ritmo de la línea."
+        ],
+        [
+          "Calderas y ventiladores",
+          "Servicios de vapor y aire necesarios para el proceso."
+        ]
+      ],
+      "failures": [
+        [
+          "flask",
+          "Cavitación en bombas",
+          "Energía de alta frecuencia que desgasta impulsores y sellos en procesos y sistemas CIP."
+        ],
+        [
+          "box",
+          "Rodamientos contaminados por lavado",
+          "La humedad entra a alojamientos y reductores y degrada la lubricación."
+        ],
+        [
+          "wave",
+          "Desbalance en compresores y ventiladores",
+          "Vibraciones que comprometen la cadena de frío y los servicios de planta."
+        ],
+        [
+          "thermo",
+          "Sobrecalentamiento en motores",
+          "Motores de empaque y transporte con arranques frecuentes y ambiente húmedo."
+        ]
+      ],
+      "serviceText": {
+        "polizas": "Seguimiento de bombas, compresores y equipos de proceso para planificar el mantenimiento sin interrumpir la producción.",
+        "vibracion": "Diagnóstico de cavitación, resonancias y fallas complejas en bombas y agitadores.",
+        "motores": "Evaluación de motores en equipos de proceso y refrigeración críticos para la planta.",
+        "termografia": "Inspección térmica de compresores, motores y sistemas eléctricos sin contacto con el producto."
+      },
+      "faq": [
+        [
+          "¿Las mediciones interfieren con la inocuidad?",
+          "No. Se realizan sobre los equipos, sin contacto con el producto y respetando los protocolos de cada planta."
+        ],
+        [
+          "¿Pueden medir equipos de refrigeración?",
+          "Sí. Compresores, motores y ventiladores de los sistemas de refrigeración se incluyen en las rutas de monitoreo."
+        ],
+        [
+          "¿Cómo detectan la cavitación?",
+          "La cavitación genera energía de alta frecuencia distinta a la de los rodamientos; el análisis de espectro permite identificarla."
+        ]
+      ],
+      "challenge": {
+        "eyebrow": "El reto de la industria de alimentos",
+        "title": "Lavados, humedad y producción que <em>no puede esperar</em>."
+      },
+      "assetsHead": {
+        "eyebrow": "Activos críticos de proceso y empaque",
+        "title": "Del proceso a la <em>línea de empaque</em>.",
+        "lead": "Cuidamos los equipos que sostienen la producción y la cadena de frío."
+      },
+      "failuresHead": {
+        "eyebrow": "Fallas que detectamos a tiempo",
+        "title": "Problemas que la humedad y el lavado <em>aceleran</em>."
+      },
+      "servicesHead": {
+        "eyebrow": "Cómo ayuda MPC en alimentos",
+        "title": "Continuidad para una operación <em>de alto volumen</em>."
+      },
+      "benefitsHead": {
+        "eyebrow": "Lo que gana tu planta",
+        "title": "Producción y cadena de frío <em>protegidas</em>."
+      },
+      "benefits": [
+        [
+          "thermo",
+          "Cadena de frío confiable",
+          "Seguimiento de compresores y motores de refrigeración antes de que fallen."
+        ],
+        [
+          "calendar",
+          "Mantenimiento en paros sanitarios",
+          "Aprovecha las ventanas de limpieza para intervenir lo que realmente lo necesita."
+        ],
+        [
+          "shield",
+          "Sin contacto con el producto",
+          "Mediciones externas que respetan los protocolos de inocuidad de la planta."
+        ],
+        [
+          "check",
+          "Menos producto perdido",
+          "Evitar paros a mitad de lote reduce mermas y reprocesos."
+        ]
+      ],
+      "ctaTitle": "Protege tu producción y la <em>cadena de frío</em>."
+    },
+    {
+      "slug": "industria-quimica",
+      "name": "Química",
+      "image": "/assets/instrumentos-analisis-de-vibraciones-sensores.png",
+      "title": "Monitoreo de condición para procesos químicos <em>estables y seguros</em>.",
+      "lead": "Monitoreo de condición en la industria química para bombas de proceso, compresores y agitadores donde una falla compromete la seguridad y la continuidad.",
+      "intro": [
+        "En la industria química, la confiabilidad de los equipos es fundamental para mantener procesos estables, seguros y eficientes. Las condiciones de operación y la criticidad de ciertos activos hacen indispensable detectar cualquier cambio antes de que evolucione en una falla.",
+        "MPC monitorea la condición de <strong>bombas, motores, compresores, ventiladores y otros equipos rotativos</strong>, proporcionando información técnica para priorizar intervenciones, reducir riesgos y mantener la continuidad de los procesos."
+      ],
+      "assets": [
+        [
+          "Bombas centrífugas de proceso",
+          "Rodamientos y sellos mecánicos concentran la mayoría de sus fallas."
+        ],
+        [
+          "Compresores centrífugos y reciprocantes",
+          "Equipos de alta criticidad en procesos con gases."
+        ],
+        [
+          "Agitadores y mezcladores de reactores",
+          "Reductores y flechas largas con cargas cambiantes."
+        ],
+        [
+          "Ventiladores y sopladores",
+          "Manejo de gases y extracción en áreas de proceso."
+        ],
+        [
+          "Motores en áreas clasificadas",
+          "Equipos eléctricos que deben vigilarse sin poner en riesgo al personal."
+        ],
+        [
+          "Tuberías, válvulas y aislamiento",
+          "Pérdidas térmicas y gradientes anormales visibles con termografía."
+        ]
+      ],
+      "failures": [
+        [
+          "flask",
+          "Cavitación y desgaste de impulsores",
+          "Condiciones de operación que dañan bombas y anticipan fallas de sello."
+        ],
+        [
+          "box",
+          "Rodamientos y sellos mecánicos",
+          "Las fallas más comunes en bombas centrífugas, detectables con tendencia de vibración."
+        ],
+        [
+          "wave",
+          "Inestabilidad en compresores",
+          "Vibraciones anormales en equipos rotativos críticos para el proceso."
+        ],
+        [
+          "thermo",
+          "Pérdidas de aislamiento térmico",
+          "Gradientes anormales en tuberías y recipientes localizados a distancia segura."
+        ]
+      ],
+      "serviceText": {
+        "polizas": "Monitoreo de bombas, compresores y equipos rotativos para priorizar intervenciones con información técnica.",
+        "vibracion": "Diagnóstico avanzado de compresores, bombas y agitadores con comportamiento dinámico complejo.",
+        "motores": "Evaluación de motores en procesos continuos para reducir riesgos de paro.",
+        "termografia": "Inspección a distancia segura de motores, tableros, tuberías y aislamiento térmico."
+      },
+      "faq": [
+        [
+          "¿Las inspecciones son seguras en áreas de proceso?",
+          "Sí. Las mediciones se realizan siguiendo los protocolos de seguridad de cada planta y, en termografía, desde una distancia segura."
+        ],
+        [
+          "¿Pueden anticipar fallas de sello en bombas?",
+          "La tendencia de vibración permite detectar condiciones como cavitación y desalineamiento que suelen preceder a una falla de sello."
+        ],
+        [
+          "¿Pueden detectar problemas de aislamiento térmico?",
+          "Sí. La termografía infrarroja localiza pérdidas, gradientes anormales y deficiencias de aislamiento en tuberías y recipientes."
+        ]
+      ],
+      "challenge": {
+        "eyebrow": "El reto de la industria química",
+        "title": "Confiabilidad que también es <em>seguridad</em>."
+      },
+      "assetsHead": {
+        "eyebrow": "Activos críticos del proceso",
+        "title": "Equipos rotativos en el <em>corazón del proceso</em>.",
+        "lead": "Priorizamos los activos cuya falla puede provocar una fuga, un paro de proceso o un riesgo para el personal."
+      },
+      "failuresHead": {
+        "eyebrow": "Fallas que detectamos a tiempo",
+        "title": "Antes de que una falla se convierta en <em>riesgo</em>."
+      },
+      "servicesHead": {
+        "eyebrow": "Cómo ayuda MPC en química",
+        "title": "Información técnica para <em>priorizar con seguridad</em>."
+      },
+      "benefitsHead": {
+        "eyebrow": "Lo que gana tu planta",
+        "title": "Procesos estables, <em>riesgos controlados</em>."
+      },
+      "benefits": [
+        [
+          "shield",
+          "Menos riesgo de fugas",
+          "Detectar a tiempo el deterioro de sellos y rodamientos en bombas de proceso."
+        ],
+        [
+          "thermo",
+          "Inspección a distancia segura",
+          "Termografía de equipos, tuberías y recipientes sin exposición del personal."
+        ],
+        [
+          "calendar",
+          "Paros de planta mejor planeados",
+          "Llega al paro general con la lista de equipos a intervenir priorizada."
+        ],
+        [
+          "news",
+          "Trazabilidad técnica",
+          "Historial de condición por activo disponible en ORIOS para auditorías."
+        ]
+      ],
+      "ctaTitle": "Procesos estables con <em>riesgos bajo control</em>."
+    }
+  ]
+}

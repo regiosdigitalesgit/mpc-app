@@ -1,0 +1,179 @@
+[
+  {
+    "id": "case-compresor",
+    "title": "Dientes dañados en engranes de compresor de tornillo",
+    "slug": "dientes-danados-en-engranes-de-compresor",
+    "featured": true,
+    "published": true,
+    "company": "Planta papelera · área de servicios",
+    "sector": "Papelera",
+    "service": "Análisis de vibraciones",
+    "assets": "Compresor de tornillo",
+    "component": "Par de engranes de incremento",
+    "analyst": "Adán Marcelino Carrizales Esparza",
+    "analystRole": "Analista de vibraciones",
+    "date": "2015-06-23T12:00:00.000Z",
+    "cover": "/assets/papelera.jpg",
+    "summary": "El análisis de vibraciones detectó dientes dañados en el engrane motriz de un compresor crítico, lo que permitió planear la reparación y reducir el tiempo de paro de la línea.",
+    "results": "Frecuencia de falla | 216 cpm | encuentro de dientes de los engranes, identificado en el espectro\nOrigen de la falla | 46 dientes | engrane motriz del par de incremento\nDetección | Alta frecuencia | medición PeakVue en etapa temprana",
+    "challenge": "<p>En una planta papelera la presión del aire comprimido no puede variar. Si es inferior a la requerida, la zona de prensado no retira la humedad adecuada de la hoja y el papel terminado queda fuera de especificación, lo que obliga a reprocesar con pérdida de tiempo e ingresos.</p><p>Por eso los compresores se consideran equipos críticos: una falla puede detener la línea o reducir la velocidad del proceso y retrasar la producción.</p>",
+    "context": "<p>Como parte del programa de mantenimiento predictivo de la planta, se realizó un análisis de vibraciones para conocer el estado de los rodamientos del compresor del área de servicios.</p>",
+    "findings": "<p>Las mediciones se tomaron el 23 de junio de 2015 con el motor operando a 1,781 rpm. El compresor cuenta con un par de engranes que incrementa la velocidad del lóbulo macho: 46 dientes en el engrane motriz y 41 en el conducido.</p><p>En el espectro apareció la frecuencia de 216 cpm, que corresponde a la frecuencia de encuentro de dientes de los engranes. En los espectros de hasta 120 kcpm se observaron además bandas laterales de esa frecuencia alrededor de la frecuencia de engranaje (GMF).</p><p>La forma de onda correlacionada mostró una modulación a la velocidad de giro provocada por los impactos entre dientes dañados. Junto con el espectro, confirmó que el engrane con problemas era el motriz.</p>",
+    "evidence": [
+      {
+        "image": "/assets/casos/compresor-engranes-esquema.png",
+        "caption": "Ubicación del par de engranes de incremento dentro del compresor de tornillo."
+      },
+      {
+        "image": "/assets/casos/compresor-espectro-ruta.png",
+        "caption": "Espectro de ruta en alta frecuencia: aparece la frecuencia de 216 cpm, correspondiente al encuentro de dientes de los engranes."
+      },
+      {
+        "image": "/assets/casos/compresor-espectro-gmf.png",
+        "caption": "Espectro de alta frecuencia: bandas laterales de la frecuencia de encuentro de dientes alrededor de la frecuencia de engranaje (GMF)."
+      },
+      {
+        "image": "/assets/casos/compresor-forma-onda.png",
+        "caption": "Forma de onda correlacionada: modulación a la velocidad de giro causada por los impactos entre dientes dañados."
+      },
+      {
+        "image": "/assets/casos/compresor-bandas-laterales.png",
+        "caption": "Bandas laterales a 1X del motor alrededor de la frecuencia de engranaje, que señalan al engrane motriz como origen."
+      }
+    ],
+    "data": [
+      [
+        "Velocidad del motor",
+        "1,781 rpm"
+      ],
+      [
+        "Engrane motriz",
+        "46 dientes"
+      ],
+      [
+        "Engrane conducido",
+        "41 dientes"
+      ],
+      [
+        "Lóbulo macho",
+        "1,998 rpm · 4 lóbulos"
+      ],
+      [
+        "Lóbulo hembra",
+        "1,332.1 rpm · 6 lóbulos"
+      ],
+      [
+        "Encuentro de dientes",
+        "216 cpm"
+      ]
+    ],
+    "diagnosis": "Dientes dañados en el engrane motriz (46 dientes) del par de incremento del compresor, detectados en etapa temprana mediante análisis de vibraciones en alta frecuencia.",
+    "actions": "<p>Con el diagnóstico confirmado, el área de mantenimiento planeó la intervención para realizar el trabajo en el menor tiempo posible y disminuir el tiempo de paro de la línea, en lugar de enfrentar una falla imprevista del compresor.</p>",
+    "lessons": "Un programa de mantenimiento predictivo permite programar a tiempo los equipos críticos y los que requieren más tiempo de intervención, evitando retrasos en la producción.\nSaber qué equipos son críticos ayuda a decidir mejor, considerando el tipo de falla y el tiempo que tomará el mantenimiento.\nConocer los datos de cada componente (rodamientos, dientes de cada engrane y lóbulos de cada tornillo) permite identificar con exactitud la fuente del problema.\nEn equipos con varias velocidades, como motor, lóbulo macho y lóbulo hembra, la información del equipo hace que el diagnóstico sea más confiable.\nLas mediciones en alta frecuencia y alta resolución ayudan a detectar fallas prematuras en rodamientos y engranes.",
+    "quote": "",
+    "quoteAuthor": "",
+    "body": "",
+    "seoTitle": "Engranes dañados en compresor detectados a tiempo | MPC",
+    "seoDesc": "Caso real: el análisis de vibraciones detectó dientes dañados en los engranes de un compresor antes de una falla mayor. Mediciones, diagnóstico y acciones.",
+    "createdAt": "2026-10-27T17:05:29.760Z",
+    "updatedAt": "2026-10-27T17:05:29.760Z"
+  },
+  {
+    "id": "case1",
+    "title": "Reducción del 68% en fallas de motores en línea de estampado",
+    "slug": "reduccion-del-68-en-fallas-de-motores-en-linea-de-estampado",
+    "sector": "Automotriz",
+    "service": "Análisis de vibraciones",
+    "summary": "Programa predictivo en 24 motores críticos de una línea de estampado de alto volumen.",
+    "metric": "68% menos fallas",
+    "cover": "/assets/automotriz-reduccion-fallas-motores.png",
+    "body": "",
+    "published": true,
+    "date": "2026-08-18T05:34:37.000Z",
+    "seoTitle": "Menos fallas en motores de una línea de estampado | MPC",
+    "seoDesc": "Caso de ejemplo: cómo un programa de monitoreo de condición redujo las fallas en los motores de una línea de estampado automotriz.",
+    "createdAt": "2026-08-18T05:34:37.000Z",
+    "updatedAt": "2026-08-18T06:08:01.000Z",
+    "company": "Planta automotriz Tier 1",
+    "assets": "Motores y reductores de prensas",
+    "results": "Reducción de fallas | 68% | en motores y reductores de la línea\nEquipos monitoreados | 24 | motores críticos en el programa predictivo",
+    "featured": false,
+    "component": "Rodamientos y alineación",
+    "analyst": "",
+    "analystRole": "",
+    "challenge": "<p>Una planta automotriz Tier 1 enfrentaba paros recurrentes en su línea de estampado por fallas imprevistas de motores y reductores. Cada paro implicaba penalizaciones de entrega al OEM y altos costos de mantenimiento correctivo.</p>",
+    "context": "<p>La planta realizaba mantenimiento por calendario, sin información sobre la condición real de sus 24 motores críticos.</p>",
+    "findings": "<p>Se estableció una ruta mensual de análisis de vibraciones. Las primeras mediciones mostraron desalineamiento en varios acoplamientos y defectos incipientes en rodamientos de dos reductores.</p>",
+    "evidence": [],
+    "data": [
+      [
+        "Equipos en el programa",
+        "24 motores"
+      ],
+      [
+        "Frecuencia de medición",
+        "Mensual"
+      ],
+      [
+        "Solución",
+        "Análisis de vibraciones"
+      ]
+    ],
+    "diagnosis": "Desalineamiento en acoplamientos y defectos incipientes en rodamientos de reductores, detectados antes de provocar un paro.",
+    "actions": "<p>Se programaron alineaciones y cambios de rodamiento en ventanas de mantenimiento planeadas, sin detener la producción.</p>",
+    "lessons": "El monitoreo periódico convierte paros imprevistos en intervenciones planeadas.\nPriorizar los equipos críticos concentra el esfuerzo donde más impacto tiene.",
+    "quote": "",
+    "quoteAuthor": ""
+  },
+  {
+    "id": "case-termo-ejemplo",
+    "title": "Punto caliente en tablero de distribución detectado con termografía",
+    "slug": "punto-caliente-en-tablero-de-distribucion",
+    "featured": false,
+    "published": true,
+    "company": "Planta de alimentos",
+    "sector": "Alimentos",
+    "service": "Termografía infrarroja",
+    "assets": "Tablero de distribución principal",
+    "component": "Conexión de interruptor termomagnético",
+    "analyst": "",
+    "analystRole": "",
+    "date": "2026-07-10T12:00:00.000Z",
+    "cover": "/assets/solucion-termografia-infrarroja-monterrey.png",
+    "summary": "Una inspección termográfica de rutina identificó una conexión con alta resistencia en el tablero principal antes de que provocara una falla eléctrica.",
+    "results": "Hallazgo | Fase B | conexión con temperatura anormal\nAcción | Planeada | reapriete en el siguiente paro programado",
+    "challenge": "<p>El tablero de distribución principal alimenta las líneas de envasado. Una falla en este punto detendría toda la producción de la planta.</p>",
+    "context": "<p>La planta realiza una inspección termográfica semestral de sus tableros eléctricos como parte de su programa de monitoreo de condición.</p>",
+    "findings": "<p>Durante la inspección con carga normal se observó una diferencia de temperatura significativa en la conexión de la fase B de un interruptor, respecto de las fases A y C del mismo circuito.</p>",
+    "evidence": [
+      {
+        "image": "/assets/solucion-termografia-infrarroja-monterrey.png",
+        "caption": "Inspección termográfica del tablero de distribución con carga normal de operación."
+      }
+    ],
+    "data": [
+      [
+        "Tipo de inspección",
+        "Termografía infrarroja"
+      ],
+      [
+        "Condición de carga",
+        "Operación normal"
+      ],
+      [
+        "Componente",
+        "Conexión fase B"
+      ]
+    ],
+    "diagnosis": "Alta resistencia de contacto en la conexión de la fase B del interruptor, asociada a un apriete deficiente.",
+    "actions": "<p>Se programó el reapriete y la limpieza de la conexión en el siguiente paro planeado. La inspección posterior confirmó temperaturas uniformes entre fases.</p>",
+    "lessons": "Las inspecciones termográficas periódicas detectan problemas eléctricos sin detener la operación.\nComparar fases del mismo circuito ayuda a valorar la severidad de una anomalía.",
+    "quote": "",
+    "quoteAuthor": "",
+    "body": "",
+    "seoTitle": "Punto caliente en tablero detectado con termografía | MPC",
+    "seoDesc": "Caso de ejemplo: la termografía infrarroja encontró un punto caliente en un tablero de distribución y se corrigió antes de un paro no programado.",
+    "createdAt": "2026-10-27T17:05:29.760Z",
+    "updatedAt": "2026-10-27T17:05:29.760Z"
+  }
+]

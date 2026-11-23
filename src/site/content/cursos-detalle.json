@@ -1,0 +1,768 @@
+{
+  "shared": {
+    "certTitle": "Vibration Institute · ISO 18436-2",
+    "venue": {
+      "name": "Krystal Urban Monterrey",
+      "city": "Monterrey, Nuevo León, México.",
+      "text": "El hotel cuenta con estacionamiento, servicio de restaurante y amplia infraestructura para eventos de capacitación industrial.",
+      "map": "https://maps.app.goo.gl/c18o558aMpEVjxcF8"
+    },
+    "register": {
+      "eyebrow": "Inscripción al curso",
+      "title": "Asegura tu lugar en el próximo <em>grupo</em>.",
+      "text": "Completa tus datos y uno de nuestros asesores se pondrá en contacto contigo para confirmar tu inscripción y compartirte los detalles del curso.",
+      "perks": [
+        "Sin costo de registro inicial",
+        "Confirmación en menos de 24 h",
+        "Opciones para grupos empresariales"
+      ]
+    },
+    "vi": {
+      "logo": "/assets/partners/vibration-institute.png",
+      "title": "Certificación del Vibration Institute",
+      "text": "El programa de certificación del Vibration Institute está acreditado por ANAB conforme a ISO/IEC 17024 desde 2010 y sigue un cuerpo de conocimiento alineado a ISO 18436-2. Es reconocido como uno de los estándares más altos de competencia en análisis de vibraciones.",
+      "points": [
+        "Acreditado por ANAB (ISO/IEC 17024)",
+        "Cuerpo de conocimiento ISO 18436-2",
+        "Cuatro categorías de analista (I a IV)",
+        "MPC es representante del Vibration Institute"
+      ]
+    },
+    "faq": [
+      {
+        "q": "¿Necesito la Categoría I para tomar la Categoría II?",
+        "a": "No necesariamente. El Vibration Institute permite el ingreso directo a Categoría II con 36 meses de experiencia, o con 12 meses más una carrera técnica o profesional, además de 38 horas de capacitación."
+      },
+      {
+        "q": "¿Cuándo es el examen de certificación?",
+        "a": "Al terminar el curso. La fecha y el horario de cada examen aparecen en la ficha de esta página."
+      },
+      {
+        "q": "¿La certificación tiene validez internacional?",
+        "a": "Sí. La certificación del Vibration Institute está acreditada por ANAB conforme a ISO/IEC 17024 y su cuerpo de conocimiento sigue ISO 18436-2."
+      },
+      {
+        "q": "¿Pueden capacitar a un grupo de mi empresa?",
+        "a": "Sí. Contamos con opciones para grupos empresariales; indícalo en el formulario de inscripción y un asesor te contactará."
+      }
+    ]
+  },
+  "courses": [
+    {
+      "slug": "categoria-i",
+      "code": "CAT I",
+      "option": "Categoría I — 24 al 27 de noviembre 2026",
+      "title": "Análisis de Vibraciones Categoría I",
+      "subtitle": "Analista certificado conforme a ISO 18436-2",
+      "description": "Proporciona los conocimientos teóricos y prácticos para interpretar señales de vibración en los dominios del tiempo y la frecuencia, y aplicar instrumentos de diagnóstico para la detección de fallas en maquinaria rotativa.",
+      "image": "/assets/categoriai.png",
+      "duration": "4 días · Lun–Jue, 8:00–17:30 h",
+      "dates": "24 al 27 de nov 2026",
+      "exam": "Sáb 28 nov 9:00–11:00 h",
+      "deadline": "16 de octubre de 2026",
+      "content": [
+        {
+          "title": "Principios de vibración: período, frecuencia, amplitud y unidades"
+        },
+        {
+          "title": "Instrumentación, transductores y montaje de sensores"
+        },
+        {
+          "title": "Procesamiento de señales y aplicación de la FFT"
+        },
+        {
+          "title": "Análisis de espectros: desbalance, desalineamiento y holguras"
+        },
+        {
+          "title": "Defectos de rodamientos y balanceo en campo (un plano)"
+        },
+        {
+          "title": "Criterios de severidad y normas de vibración ISO"
+        }
+      ],
+      "certText": "Reconocida por ANSI como uno de los más altos estándares de conocimiento en análisis de vibraciones. Validez internacional.",
+      "audience": "Personal con al menos 6 meses de experiencia en vibraciones",
+      "brochure": "/docs/FLYER-CURSO-CAT-I-2026.pdf",
+      "level": 1,
+      "profile": "El analista categoría I realiza actividades de monitoreo de condición y diagnóstico de maquinaria con instrumentos de un canal: toma de datos en rutas predefinidas, pruebas en estado estable conforme a procedimientos y comparación de lecturas contra niveles de alerta establecidos.",
+      "skills": [
+        {
+          "icon": "wave",
+          "title": "Tomar datos confiables",
+          "text": "Medir en rutas predefinidas con instrumentos de un canal y el montaje correcto del sensor."
+        },
+        {
+          "icon": "alert",
+          "title": "Comparar contra alertas",
+          "text": "Evaluar lecturas contra niveles de alerta establecidos y reconocer cambios de condición."
+        },
+        {
+          "icon": "search",
+          "title": "Detectar datos deficientes",
+          "text": "Reconocer mediciones dudosas y variaciones respecto a la línea base del equipo."
+        }
+      ],
+      "requirements": [
+        [
+          "Experiencia mínima",
+          "6 meses en vibraciones"
+        ],
+        [
+          "Capacitación mínima",
+          "30 horas"
+        ],
+        [
+          "Curso recomendado",
+          "Introducción a las vibraciones de maquinaria – CAT I"
+        ]
+      ],
+      "trainingHours": 30,
+      "modules": [
+        {
+          "title": "Principios de vibración",
+          "hours": 6,
+          "topics": [
+            "Movimiento básico",
+            "Período y frecuencia",
+            "Amplitud (pico, pico a pico, RMS)",
+            "Mediciones de desplazamiento, velocidad y aceleración",
+            "Dominios del tiempo, orbital y de la frecuencia",
+            "Fase, frecuencia natural, resonancia y velocidades críticas",
+            "Vibración de flecha y de carcasa"
+          ]
+        },
+        {
+          "title": "Adquisición de datos",
+          "hours": 6,
+          "topics": [
+            "Instrumentación y toma de lecturas",
+            "Transductores",
+            "Montaje de sensores y frecuencia natural de montaje",
+            "Procedimientos de prueba",
+            "Carga y descarga de la base de datos",
+            "Reconocimiento de datos deficientes",
+            "Calibración del sistema de vibración"
+          ]
+        },
+        {
+          "title": "Monitoreo de condición",
+          "hours": 4,
+          "topics": [
+            "Severidad de vibración",
+            "Reconocimiento de variaciones respecto a la línea base"
+          ]
+        },
+        {
+          "title": "Procesamiento de señales",
+          "hours": 6,
+          "topics": [
+            "Aplicación de la FFT"
+          ]
+        },
+        {
+          "title": "Análisis de datos",
+          "hours": 4,
+          "topics": [
+            "Análisis básico de espectros",
+            "Armónicos y bandas laterales"
+          ]
+        },
+        {
+          "title": "Pruebas de aceptación",
+          "hours": 2,
+          "topics": [
+            "Procedimientos de prueba"
+          ]
+        },
+        {
+          "title": "Pruebas y diagnóstico de equipos",
+          "hours": 2,
+          "topics": [
+            "Seguridad en el proceso"
+          ]
+        },
+        {
+          "title": "Determinación de severidad de fallas",
+          "hours": 4,
+          "topics": [
+            "Niveles global, de banda angosta y de componente"
+          ]
+        },
+        {
+          "title": "Balanceo en campo",
+          "hours": 2,
+          "topics": [
+            "Balanceo en un plano"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "categoria-ii",
+      "code": "CAT II",
+      "option": "Categoría II — 23 al 27 de noviembre 2026",
+      "title": "Análisis de Vibraciones Categoría II",
+      "subtitle": "Analista certificado conforme a ISO 18436-2",
+      "description": "Capacita en diagnóstico avanzado de fallas mediante análisis de espectros, formas de onda y fase. Provee las herramientas para la gestión integral de un programa de monitoreo de condición en planta industrial.",
+      "image": "/assets/categoriaii.png",
+      "duration": "5 días · Lun–Vie, 8:00–17:30 h",
+      "dates": "23 al 27 de nov 2026",
+      "exam": "Sáb 28 nov 9:00–12:00 h (3 h)",
+      "deadline": "16 de octubre de 2026",
+      "content": [
+        {
+          "title": "Vibraciones Básicas de Maquinaria",
+          "items": [
+            "Conceptos de vibración, movimiento y medición.",
+            "Frecuencia, amplitud, excitación y velocidades críticas."
+          ]
+        },
+        {
+          "title": "Adquisición de Datos",
+          "items": [
+            "Selección de parámetros y sensores de medición.",
+            "Rangos de frecuencia, visualización de datos."
+          ]
+        },
+        {
+          "title": "Procesamiento de Datos",
+          "items": [
+            "Muestreo y análisis de señales de vibración.",
+            "Uso de ventanas, filtros y promediado de datos."
+          ]
+        },
+        {
+          "title": "Diagnóstico de Fallas",
+          "items": [
+            "Técnicas para identificar defectos mecánicos.",
+            "Análisis de rodamientos, engranes y maquinaria rotativa."
+          ]
+        },
+        {
+          "title": "Evaluación de la Condición",
+          "items": [
+            "Severidad de vibraciones en ejes, rodamientos y carcasas.",
+            "Análisis de tendencias e históricos de condición."
+          ]
+        },
+        {
+          "title": "Pruebas de Maquinaria",
+          "items": [
+            "Descripción de pruebas e inspecciones en campo.",
+            "Determinación de líneas base y elaboración de reportes."
+          ]
+        },
+        {
+          "title": "Monitoreo Periódico",
+          "items": [
+            "Organización de activos y rutas de inspección.",
+            "Determinación de frecuencias de medición y reportes."
+          ]
+        },
+        {
+          "title": "Balanceo en Un Solo Plano",
+          "items": [
+            "Identificación y evaluación del desbalance.",
+            "Aplicación de pesos de prueba y corrección del desbalance."
+          ]
+        }
+      ],
+      "certText": "Reconocida por ANSI como uno de los más altos estándares de conocimiento en análisis de vibraciones. Validez internacional.",
+      "audience": "Personal con 12 a 18 meses de experiencia en análisis de vibraciones",
+      "brochure": "/docs/FLYER-CURSO-CAT-II-2026.pdf",
+      "level": 2,
+      "profile": "El analista categoría II realiza análisis de vibraciones con instrumentos de un canal conforme a procedimientos establecidos, configura los instrumentos y mantiene la base de datos de resultados.",
+      "skills": [
+        {
+          "icon": "search",
+          "title": "Diagnosticar fallas comunes",
+          "text": "Analizar espectros, formas de onda y fase para identificar desbalance, desalineamiento, holguras y defectos de rodamientos."
+        },
+        {
+          "icon": "alert",
+          "title": "Configurar alarmas",
+          "text": "Definir alarmas de banda angosta y envolvente, evaluar tendencias y mantener la base de datos."
+        },
+        {
+          "icon": "wrench",
+          "title": "Recomendar acciones",
+          "text": "Proponer alineación, balanceo en uno y dos planos, lubricación y otras acciones correctivas."
+        }
+      ],
+      "requirements": [
+        [
+          "Experiencia mínima",
+          "18 meses en vibraciones"
+        ],
+        [
+          "Capacitación mínima",
+          "38 horas + Categoría I del VI"
+        ],
+        [
+          "Ingreso directo (sin examen CAT I)",
+          "36 meses de experiencia, o 12 meses más carrera técnica o profesional, con 38 horas de capacitación"
+        ],
+        [
+          "Curso recomendado",
+          "Vibraciones básicas de maquinaria – CAT II"
+        ]
+      ],
+      "trainingHours": 38,
+      "modules": [
+        {
+          "title": "Principios de vibración",
+          "hours": 2,
+          "topics": [
+            "Movimiento básico",
+            "Período y frecuencia",
+            "Amplitud (pico, pico a pico, RMS)",
+            "Mediciones de desplazamiento, velocidad y aceleración",
+            "Dominios del tiempo, orbital y de la frecuencia",
+            "Fase, frecuencia natural, resonancia y velocidades críticas",
+            "Vibración de flecha y de carcasa"
+          ]
+        },
+        {
+          "title": "Adquisición de datos",
+          "hours": 2,
+          "topics": [
+            "Instrumentación y toma de lecturas",
+            "Transductores",
+            "Montaje de sensores y frecuencia natural de montaje",
+            "Procedimientos de prueba",
+            "Carga y descarga de la base de datos",
+            "Reconocimiento de datos deficientes",
+            "Calibración del sistema de vibración"
+          ]
+        },
+        {
+          "title": "Monitoreo de condición",
+          "hours": 2,
+          "topics": [
+            "Severidad de vibración",
+            "Configuración de alarmas (banda angosta y envolvente)",
+            "Evaluación de línea base y tendencias",
+            "Planeación de rutas y tareas",
+            "Tecnologías complementarias: aceite, partículas de desgaste, termografía, corriente de motor y emisión acústica",
+            "Reconocimiento de variaciones de línea base",
+            "Determinación de niveles de alarma y disparo",
+            "Análisis integral de condición"
+          ]
+        },
+        {
+          "title": "Análisis de fallas",
+          "hours": 6,
+          "topics": [
+            "Análisis básico de espectros",
+            "Armónicos y bandas laterales",
+            "Análisis de forma de onda",
+            "Análisis de fase",
+            "Análisis de transitorios",
+            "Análisis orbital",
+            "Línea central de la flecha",
+            "Envolvente",
+            "Desbalance de masa",
+            "Desalineamiento",
+            "Errores de concentricidad",
+            "Holgura mecánica",
+            "Rozamientos",
+            "Inestabilidades",
+            "Flecha arqueada",
+            "Defectos en rodamientos y chumaceras",
+            "Defectos de motores eléctricos",
+            "Defectos de cajas de engranes",
+            "Resonancia y velocidades críticas"
+          ]
+        },
+        {
+          "title": "Procesamiento de señales",
+          "hours": 4,
+          "topics": [
+            "Señal analógica y digital; muestreo",
+            "Aplicación de la FFT",
+            "Ventanas (uniforme, Hanning, flat-top)",
+            "Filtros (pasa bajas, pasa altas, pasa banda, de seguimiento)",
+            "Anti-aliasing",
+            "Ancho de banda y resolución",
+            "Reducción de ruido",
+            "Promediado (lineal, síncrono, exponencial)",
+            "Rango dinámico",
+            "Compensación de run-out"
+          ]
+        },
+        {
+          "title": "Reconocimiento de acciones correctivas",
+          "hours": 2,
+          "topics": [
+            "Alineación de flechas",
+            "Concentricidad",
+            "Balanceo",
+            "Acciones básicas de mantenimiento",
+            "Lubricación"
+          ]
+        },
+        {
+          "title": "Pruebas de aceptación",
+          "hours": 2,
+          "topics": [
+            "Procedimientos de prueba",
+            "Especificaciones y normas aplicables",
+            "Reporte de pruebas de aceptación"
+          ]
+        },
+        {
+          "title": "Normas de referencia",
+          "hours": 1,
+          "topics": [
+            "Normas internacionales (ISO, IEC), nacionales y regionales"
+          ]
+        },
+        {
+          "title": "Balanceo en campo",
+          "hours": 2,
+          "topics": [
+            "Un plano",
+            "Dos planos"
+          ]
+        },
+        {
+          "title": "Pruebas y diagnóstico de equipos",
+          "hours": 1,
+          "topics": [
+            "Prueba de impacto",
+            "Respuesta forzada (coherencia, función de transferencia)",
+            "Análisis modal",
+            "Seguridad en el proceso"
+          ]
+        },
+        {
+          "title": "Dinámica de rotores y chumaceras",
+          "hours": 1,
+          "topics": [
+            "Características del rotor",
+            "Características de las chumaceras"
+          ]
+        },
+        {
+          "title": "Reportes y documentación",
+          "hours": 1,
+          "topics": [
+            "Reportes de monitoreo de condición",
+            "Historial de máquinas",
+            "Toma de decisiones y acciones recomendadas"
+          ]
+        },
+        {
+          "title": "Determinación de severidad de fallas",
+          "hours": 3,
+          "topics": [
+            "Niveles global, de banda angosta y de componente",
+            "Análisis de espectros",
+            "Análisis de forma de onda y órbita",
+            "Tablas, gráficas y fórmulas de severidad"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "categoria-iii",
+      "code": "CAT III",
+      "option": "Categoría III — 9 al 13 de noviembre 2026",
+      "title": "Análisis de Vibraciones Categoría III",
+      "subtitle": "Analista certificado conforme a ISO 18436-2",
+      "description": "Desarrolla criterio experto para el diagnóstico de sistemas mecánicos complejos: análisis modal, diagnóstico estructural y diseño de programas de monitoreo de condición de clase mundial.",
+      "image": "/assets/analisis-de-vibraciones-mpc.png",
+      "duration": "5 días · Lun–Vie, 8:00–17:00 h",
+      "dates": "9 al 13 de nov 2026",
+      "exam": "Vie 14 nov 9:00–13:00 h (4 h)",
+      "deadline": "5 de octubre de 2026",
+      "content": [
+        {
+          "title": "Principios de vibración",
+          "items": [
+            "Naturaleza física de la vibración, movimiento vibratorio, grados de libertad, mediciones y magnitudes de vibración.",
+            "Relación entre desplazamiento, velocidad y aceleración."
+          ]
+        },
+        {
+          "title": "Procesamiento de señales",
+          "items": [
+            "Instrumentación y técnicas de procesamiento digital de señales aplicadas al análisis de vibraciones.",
+            "Resolución, rango dinámico, demodulación y visualización de datos."
+          ]
+        },
+        {
+          "title": "Análisis de frecuencia y fase",
+          "items": [
+            "Análisis de frecuencias, ordenadas, frecuencias no sincrónicas y fenómenos de pulsación (beat).",
+            "Resonancia, bandas laterales, modulación y formas características del espectro."
+          ]
+        },
+        {
+          "title": "Pruebas en maquinaria",
+          "items": [
+            "Conceptos, formas modales, excitación mediante shaker y pruebas de impacto.",
+            "Pruebas de amortiguamiento, amplificación y velocidades críticas."
+          ]
+        },
+        {
+          "title": "Monitoreo y evaluación de condiciones",
+          "items": [
+            "Conocimiento de la maquinaria y aplicación de estrategias de monitoreo por rutas o sistemas permanentes.",
+            "Protección de equipos, evaluación preliminar de condición (screening) y análisis de tendencias."
+          ]
+        },
+        {
+          "title": "Procedimientos de adquisición de datos",
+          "items": [
+            "Acelerómetros, sensores de velocidad, sondas de proximidad y encoders para la captura de señales.",
+            "Acondicionamiento de señal, configuración de disparo (triggering) y conceptos de calibración."
+          ]
+        },
+        {
+          "title": "Análisis de forma de onda",
+          "items": [
+            "Procesamiento y presentación de señales en el dominio del tiempo para el diagnóstico de maquinaria.",
+            "Medición y análisis de fase, relaciones armónicas y evaluación de la onda de tiempo."
+          ]
+        },
+        {
+          "title": "Análisis de orbitales y posición \"Shaft Centerline\"",
+          "items": [
+            "Construcción, sincronización y análisis de órbitas para evaluar el comportamiento dinámico del rotor.",
+            "Determinación de la posición de la línea central del eje (shaft centerline)."
+          ]
+        },
+        {
+          "title": "Balanceo de máquinas rotativas",
+          "items": [
+            "Desbalance de masa, fuerzas asociadas, velocidades críticas y consideraciones previas al balanceo.",
+            "Aplicación de balanceo en un plano mediante pesos de prueba, método de cuatro corridas."
+          ]
+        },
+        {
+          "title": "Maquinaria, componentes y frecuencias asociadas a fallas potenciales",
+          "items": [
+            "Identificación de frecuencias de falla comunes en rotores, cojinetes de película fluida, rodamientos, cajas de engranes y sistemas de transmisión.",
+            "Análisis de frecuencias características en motores, generadores, bombas, ventiladores, compresores, bandas y rodillos."
+          ]
+        }
+      ],
+      "certText": "El nivel más alto de la norma ISO 18436-2. Acreditado por ANSI. Reconocimiento internacional como experto en diagnóstico de maquinaria.",
+      "audience": "Analistas CAT II con más de 36 meses de experiencia en vibraciones",
+      "brochure": "/docs/FLYER-CURSO-CAT-III-2026.pdf",
+      "level": 3,
+      "profile": "El analista categoría III establece, dirige o ejecuta programas de monitoreo de condición y diagnóstico de máquinas, con análisis de espectros, formas de onda y órbitas. También está calificado para realizar acciones correctivas menores que involucran formas de deflexión en operación (ODS), balanceo y pruebas de diagnóstico.",
+      "skills": [
+        {
+          "icon": "calendar",
+          "title": "Dirigir programas",
+          "text": "Diseñar, implementar y gestionar programas de monitoreo de condición, con priorización de equipos y procedimientos."
+        },
+        {
+          "icon": "search",
+          "title": "Diagnóstico avanzado",
+          "text": "Analizar espectros, formas de onda, órbitas, transitorios y línea central de la flecha."
+        },
+        {
+          "icon": "wave",
+          "title": "Pruebas especializadas",
+          "text": "Realizar ODS, pruebas de impacto, análisis modal y balanceo en varios planos."
+        }
+      ],
+      "requirements": [
+        [
+          "Experiencia recomendada",
+          "36 meses en vibraciones"
+        ],
+        [
+          "Capacitación mínima",
+          "90 horas (38 horas + Categoría II del VI)"
+        ],
+        [
+          "Cursos recomendados",
+          "Vibraciones básicas de maquinaria – CAT III y Balanceo de maquinaria rotativa – CAT III"
+        ]
+      ],
+      "trainingHours": 38,
+      "modules": [
+        {
+          "title": "Principios de vibración",
+          "hours": 1,
+          "topics": [
+            "Movimiento básico",
+            "Período y frecuencia",
+            "Amplitud (pico, pico a pico, RMS)",
+            "Desplazamiento, velocidad y aceleración",
+            "Unidades y conversiones",
+            "Dominios del tiempo, orbital y de la frecuencia",
+            "Vectores y modulación",
+            "Fase",
+            "Frecuencia natural, resonancia y velocidades críticas",
+            "Fuerza, respuesta, amortiguamiento y rigidez",
+            "Formas modales"
+          ]
+        },
+        {
+          "title": "Adquisición de datos",
+          "hours": 1,
+          "topics": [
+            "Instrumentación y toma de lecturas",
+            "Rango dinámico",
+            "Transductores",
+            "Montaje de sensores",
+            "Fmax y tiempo de adquisición",
+            "Convenciones de sensores de proximidad",
+            "Disparo (triggering)",
+            "Planeación y procedimientos de prueba",
+            "Reconocimiento de datos deficientes",
+            "Calibración del sistema de vibración"
+          ]
+        },
+        {
+          "title": "Monitoreo de condición",
+          "hours": 2,
+          "topics": [
+            "Configuración y mantenimiento de la base de datos",
+            "Evaluación y priorización de equipos",
+            "Diseño del programa de monitoreo",
+            "Configuración de alarmas (banda angosta y envolvente)",
+            "Línea base y tendencias",
+            "Planeación de rutas y tareas",
+            "Tecnologías complementarias: aceite, partículas de desgaste, termografía, corriente de motor y emisión acústica",
+            "Niveles de alarma y disparo",
+            "Redacción de procedimientos",
+            "Implementación y gestión del programa",
+            "Análisis integral de condición",
+            "Pronóstico"
+          ]
+        },
+        {
+          "title": "Procesamiento de señales",
+          "hours": 5,
+          "topics": [
+            "Detección RMS y pico",
+            "Conversión analógico-digital y muestreo",
+            "Cálculo de la FFT",
+            "Ventanas (uniforme, Hanning, flat-top)",
+            "Filtros",
+            "Anti-aliasing",
+            "Reducción de ruido",
+            "Promediado",
+            "Rango dinámico",
+            "Relación señal-ruido",
+            "Mapas espectrales",
+            "Compensación de run-out"
+          ]
+        },
+        {
+          "title": "Análisis de fallas",
+          "hours": 4,
+          "topics": [
+            "Espectros, armónicos y bandas laterales",
+            "Forma de onda",
+            "Fase",
+            "Transitorios",
+            "Órbitas",
+            "Línea central de la flecha",
+            "Envolvente",
+            "Desalineamiento",
+            "Errores de concentricidad",
+            "Holgura mecánica",
+            "Rozamientos",
+            "Inestabilidades",
+            "Flecha arqueada",
+            "Defectos en rodamientos y chumaceras",
+            "Defectos de motores eléctricos",
+            "Vibración inducida por flujo",
+            "Defectos de cajas de engranes",
+            "Resonancia y velocidades críticas"
+          ]
+        },
+        {
+          "title": "Reconocimiento de acciones correctivas",
+          "hours": 4,
+          "topics": [
+            "Alineación de flechas",
+            "Concentricidad",
+            "Balanceo",
+            "Reemplazo de partes",
+            "Control de flujo",
+            "Aislamiento y amortiguamiento",
+            "Control de resonancia",
+            "Mantenimiento básico",
+            "Lubricación"
+          ]
+        },
+        {
+          "title": "Pruebas de aceptación",
+          "hours": 1,
+          "topics": [
+            "Especificaciones y normas aplicables",
+            "Reporte de pruebas de aceptación"
+          ]
+        },
+        {
+          "title": "Normas de referencia",
+          "hours": 1,
+          "topics": [
+            "Normas internacionales (ISO, IEC), nacionales y regionales"
+          ]
+        },
+        {
+          "title": "Balanceo en campo",
+          "hours": 2,
+          "topics": [
+            "Un plano",
+            "Dos planos",
+            "Múltiples planos"
+          ]
+        },
+        {
+          "title": "Pruebas y diagnóstico de equipos",
+          "hours": 2,
+          "topics": [
+            "Prueba de impacto",
+            "Respuesta forzada",
+            "Pruebas de transitorios",
+            "Evaluación del amortiguamiento",
+            "Formas de deflexión en operación (ODS)",
+            "Análisis modal",
+            "Vibración torsional",
+            "Vibración axial y empuje",
+            "Seguridad en el proceso"
+          ]
+        },
+        {
+          "title": "Dinámica de rotores y chumaceras",
+          "hours": 2,
+          "topics": [
+            "Características del rotor y de las chumaceras",
+            "Cálculo de dinámica de rotores",
+            "Modelado de fallas en rotores"
+          ]
+        },
+        {
+          "title": "Reportes y documentación",
+          "hours": 1,
+          "topics": [
+            "Historial de máquinas",
+            "Reportes de diagnóstico y de pronóstico",
+            "Investigación de fallas",
+            "Toma de decisiones y acciones recomendadas"
+          ]
+        },
+        {
+          "title": "Determinación de severidad de fallas",
+          "hours": 2,
+          "topics": [
+            "Niveles global, de banda angosta y de componente",
+            "Análisis de espectros",
+            "Análisis de forma de onda y órbita",
+            "Tablas, gráficas y fórmulas de severidad"
+          ]
+        }
+      ]
+    }
+  ]
+}

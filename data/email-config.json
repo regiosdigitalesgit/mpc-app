@@ -1,0 +1,11 @@
+{
+  "provider": "custom",
+  "host": "",
+  "port": "587",
+  "secure": false,
+  "user": "",
+  "password": "",
+  "fromName": "MPC México",
+  "fromEmail": "",
+  "notifyEmail": ""
+}

@@ -1,0 +1,108 @@
+{
+  "tagline": "Más de 35 años de criterio acumulado | <b>Tu aliado en confiabilidad.</b>",
+  "columns": [
+    {
+      "title": "Soluciones",
+      "items": [
+        {
+          "label": "Pólizas de monitoreo",
+          "href": "/polizas-de-monitoreo-de-condicion/"
+        },
+        {
+          "label": "Análisis de vibraciones",
+          "href": "/analisis-avanzado-de-vibracion/"
+        },
+        {
+          "label": "Motores eléctricos",
+          "href": "/analisis-de-circuitos-de-motores-electricos/"
+        },
+        {
+          "label": "Termografía infrarroja",
+          "href": "/termografia-infrarroja/"
+        }
+      ]
+    },
+    {
+      "title": "ORIOS",
+      "items": [
+        {
+          "label": "Conoce la plataforma",
+          "href": "/orios/"
+        },
+        {
+          "label": "Recorrido por la plataforma",
+          "href": "/orios/#recorrido"
+        },
+        {
+          "label": "Solicita una demostración",
+          "href": "/contacto/"
+        }
+      ]
+    },
+    {
+      "title": "Oferta comercial",
+      "items": [
+        {
+          "label": "Industrias y aplicaciones",
+          "href": "/industrias/"
+        },
+        {
+          "label": "Productos y tecnología",
+          "href": "/productos/"
+        },
+        {
+          "label": "Cursos con certificación",
+          "href": "/cursos/"
+        }
+      ]
+    },
+    {
+      "title": "Recursos",
+      "items": [
+        {
+          "label": "Artículos y noticias",
+          "href": "/blog/"
+        },
+        {
+          "label": "Casos de estudio",
+          "href": "/casos-de-estudio/"
+        },
+        {
+          "label": "Descargables",
+          "href": "/descargables/"
+        }
+      ]
+    },
+    {
+      "title": "Compañía",
+      "items": [
+        {
+          "label": "Nosotros",
+          "href": "/nosotros/"
+        },
+        {
+          "label": "Carreras",
+          "href": "/carreras/"
+        },
+        {
+          "label": "Contacto",
+          "href": "/contacto/"
+        }
+      ]
+    }
+  ],
+  "copyright": "© 2026 MPC — Mantenimiento Predictivo Computarizado.",
+  "legal": {
+    "label": "Aviso de Privacidad",
+    "href": "/aviso-de-privacidad/"
+  },
+  "email": "contacto@mpc.mx",
+  "phone": "+52 (81) 8357 3488",
+  "social": {
+    "facebook": "#",
+    "linkedin": "#",
+    "instagram": "#",
+    "tiktok": "#",
+    "youtube": "#"
+  }
+}

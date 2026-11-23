@@ -1,0 +1,15 @@
+{
+  "hero": {
+    "eyebrow": "Productos",
+    "title": "Acelerómetros industriales y sensores de vibración."
+  },
+  "list": {
+    "eyebrow": "Tecnología de alto nivel",
+    "title": "Productos y herramientas para <em>monitoreo de condición</em>.",
+    "button": {
+      "label": "Hablar con un especialista",
+      "href": "/contacto/"
+    },
+    "lead": "Cada acelerómetro industrial, sensor de vibración y accesorio IEPE para tu programa de monitoreo de condición. Un especialista de MPC te ayuda a elegir el sensor, el montaje y el cableado adecuados para cada equipo y para las condiciones de tu planta."
+  }
+}

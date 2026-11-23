@@ -1,0 +1,163 @@
+{
+  "hero": {
+    "eyebrow": "Análisis de circuitos de motores eléctricos",
+    "title": "Diagnóstico de motores eléctricos sin desmontarlos."
+  },
+  "intro": {
+    "eyebrow": "Evalúa la condición de tus motores",
+    "title": "Conoce la <em>condición de tus motores</em> antes de que una anomalía afecte tu operación.",
+    "paras": [
+      "<p>Con el diagnóstico de motores eléctricos de MPC evaluamos, mediante tecnología avanzada, la <strong>condición integral de los motores eléctricos</strong> sin necesidad de desmontarlos. </p>",
+      "<p>Nuestro análisis permite evaluar <strong>aislamiento</strong>, <strong>rotor</strong>, <strong>estator</strong>, <strong>calidad de energía</strong>, circuito de potencia y entrehierro.</p>"
+    ],
+    "buttons": [
+      {
+        "label": "Conoce los casos de estudio",
+        "href": "/casos-de-estudio/"
+      }
+    ],
+    "image": "/assets/analisis-de-circuitos-en-motores-electricos.png"
+  },
+  "value": {
+    "eyebrow": "Condiciones que podemos diagnosticar",
+    "title": "Identificamos con <em>precisión</em> las condiciones y modos de falla más comunes en tus activos.",
+    "cards": [
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"m15 9-6 6\"></path><path d=\"m9 9 6 6\"></path></svg>",
+        "title": "Barras rotas",
+        "text": "Discontinuidades en las barras del rotor que afectan el desempeño y la eficiencia del motor."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 6h4a2 2 0 0 1 2 2v7\"></path><path d=\"M6 12v9\"></path><path d=\"m8.5 3.5-5 5\"></path><path d=\"m8.5 8.5-5-5\"></path><circle cx=\"18\" cy=\"18\" r=\"3\"></circle></svg>",
+        "title": "Bobinados defectuosos",
+        "text": "Anomalías en los bobinados que pueden comprometer el funcionamiento y la confiabilidad del motor."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z\"></path><path d=\"M17 14V2\"></path></svg>",
+        "title": "Soldaduras deficientes",
+        "text": "Uniones deficientes que generan resistencias anormales y afectan la operación del rotor."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 3h6\"></path><path d=\"M13 3v4\"></path><path d=\"M2 10v6\"></path><path d=\"M2 13h4\"></path><path d=\"M6 16a2 2 0 002 2h1a2 2 0 011.6.8l.3.4a2 2 0 001.6.8h2.264a2 2 0 001.789-1.106l1.67-3.341a1 1 0 01.895-.553H21a1 1 0 001-1v-4a1 1 0 00-1-1h-3.5a1 1 0 01-.8-.4l-.9-1.2A1 1 0 0015 7h-4a1 1 0 00-.8.4l-.9 1.2a1 1 0 01-.8.4H7a1 1 0 00-1 1z\"></path></svg>",
+        "title": "Porosidades en el rotor",
+        "text": "Porosidades o defectos internos que pueden reducir la integridad y desempeño del rotor."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 5v14\"></path><path d=\"m18.065 8.496-12.125 7\"></path><path d=\"m5.94 8.504 12.125 7\"></path></svg>",
+        "title": "Juntas resistivas",
+        "text": "Conexiones de alta resistencia que generan pérdidas y alteraciones en el funcionamiento del motor."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m12 15 4 4\"></path><path d=\"M2.352 10.648a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l6.029-6.029a1 1 0 1 1 3 3l-6.029 6.029a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l6.365-6.367A1 1 0 0 0 8.716 4.282z\"></path><path d=\"m5 8 4 4\"></path></svg>",
+        "title": "Desequilibrio magnético",
+        "text": "Asimetrías magnéticas que generan esfuerzos adicionales y afectan la estabilidad operativa."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M13.433 2a1 1 0 0 1 .824.448 18 18 0 0 1 0 19.104 1 1 0 0 1-.824.448h-2.866a1 1 0 0 1-.824-.448 18 18 0 0 1 0-19.104A1 1 0 0 1 10.567 2z\"></path></svg>",
+        "title": "Componentes ovalados",
+        "text": "Deformaciones en estator, rotor o rodamientos que pueden provocar condiciones anormales de operación."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10.768 5.111 13.44 2.44a1.5 1.5 0 012.474 1.561l-1.633 4.625\"></path><path d=\"m18.889 13.232.672-.672A1.5 1.5 0 0018.5 10h-2.844\"></path><path d=\"m2 2 20 20\"></path><path d=\"m7.94 7.94-3.5 3.499A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l5.5-5.5\"></path></svg>",
+        "title": "Fallas de aislamiento",
+        "text": "Deterioro del aislamiento que puede provocar fugas de corriente, cortocircuitos y fallas prematuras."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "Detección de condiciones anormales en motores",
+    "title": "Planifica <em>intervenciones</em> con mayor oportunidad.",
+    "lead": "<p>El <strong>valor del análisis y diagnóstico</strong> no está únicamente en detectar una anomalía, sino en <strong>determinar su evolución y establecer una ventana de intervención</strong>.</p>",
+    "button": {
+      "label": "¡Solicita una cotización!",
+      "href": "/contacto/"
+    },
+    "steps": [
+      {
+        "n": "01.",
+        "title": "Identificación del modo de falla",
+        "text": "<p>Correlacionamos patrones eléctricos y mecánicos para <strong>diferenciar el mecanismo que está generando la condición</strong>, no solo señalar que existe una anomalía.</p>"
+      },
+      {
+        "n": "02.",
+        "title": "Cuantificación de la severidad",
+        "text": "<p>Determinamos la <strong>magnitud de la condición y su impacto potencial</strong>, estableciendo criterios para priorizar equipos y definir la respuesta requerida.</p>"
+      },
+      {
+        "n": "03.",
+        "title": "Evolución de la condición",
+        "text": "<p>Comparamos mediciones y comportamiento histórico para <strong>identificar la velocidad de cambio de una condición</strong> y determinar si permanece estable o requiere intervención.</p>"
+      },
+      {
+        "n": "04.",
+        "title": "Ventana de intervención",
+        "text": "<p>Integramos diagnóstico, severidad y tendencia para <strong>establecer cuándo intervenir sin esperar a la falla ni adelantar innecesariamente el mantenimiento</strong>.</p>"
+      }
+    ],
+    "benefits": []
+  },
+  "techniques": null,
+  "industries": null,
+  "banner": "Tu aliado en <em>confiabilidad</em>.",
+  "faq": {
+    "eyebrow": "Preguntas frecuentes",
+    "title": "Lo que necesitas saber.",
+    "items": [
+      {
+        "q": "¿Qué fallas puede identificar el análisis de motores eléctricos?",
+        "a": "<p>Permite identificar condiciones asociadas con problemas en rotor, estator, rodamientos, aislamiento, circuito de potencia, entrehierro y calidad de la alimentación, entre otras condiciones que pueden afectar el desempeño del motor.</p>"
+      },
+      {
+        "q": "¿Es necesario detener el motor para realizar el análisis?",
+        "a": "<p>Depende de la prueba utilizada y del objetivo del diagnóstico. Algunas mediciones pueden realizarse con el equipo en operación, mientras que otras requieren condiciones específicas de inspección.</p>"
+      },
+      {
+        "q": "¿Qué información se obtiene del análisis?",
+        "a": "<p>Realizamos un levantamiento inicial para identificar los activos, evaluar su criticidad, establecer puntos de medición y definir la frecuencia adecuada de monitoreo.</p>"
+      },
+      {
+        "q": "¿Cómo se determina si un motor requiere intervención?",
+        "a": "<p>El diagnóstico considera la magnitud de la condición detectada, su comportamiento histórico y los criterios técnicos aplicables para establecer su prioridad y definir una ventana de intervención.</p>"
+      },
+      {
+        "q": "¿Cada cuánto debe analizarse un motor?",
+        "a": "<p>La frecuencia depende de factores como criticidad del equipo, condiciones de operación, historial de fallas y estrategia de mantenimiento. No todos los motores requieren la misma frecuencia de monitoreo.</p>"
+      },
+      {
+        "q": "¿El análisis permite anticipar una falla?",
+        "a": "<p>Permite identificar condiciones incipientes y cambios en el comportamiento del motor que pueden indicar la evolución de un mecanismo de falla. La capacidad de anticipación depende de la prueba, la condición detectada y la disponibilidad de mediciones históricas.</p>"
+      },
+      {
+        "q": "¿Qué diferencia existe entre una medición y un diagnóstico?",
+        "a": "<p>Una medición proporciona un parámetro de condición; el diagnóstico interpreta ese comportamiento, lo relaciona con posibles mecanismos de falla y determina su relevancia para la operación y el mantenimiento.</p>"
+      },
+      {
+        "q": "¿Qué pasa si el motor presenta una condición anormal?",
+        "a": "<p>La información obtenida permite determinar la severidad y evolución de la condición para establecer las acciones de seguimiento o intervención correspondientes, evitando tomar decisiones únicamente con base en una medición aislada.</p>"
+      },
+      {
+        "q": "¿Se puede comparar la condición de diferentes motores?",
+        "a": "<p>Sí, siempre que las condiciones de medición, características del equipo y criterios de evaluación sean comparables. Esto permite establecer prioridades dentro de una población de motores.</p>"
+      },
+      {
+        "q": "¿Qué valor aporta el historial de mediciones?",
+        "a": "<p>Permite observar la evolución de una condición en el tiempo, distinguir cambios puntuales de tendencias y contar con mayor evidencia para definir cuándo intervenir.</p>"
+      }
+    ]
+  },
+  "cta": {
+    "pill": "Motores bajo control",
+    "title": "Transforma el diagnóstico en <em>decisiones de mantenimiento</em>.",
+    "text": "<p>Identifica mecanismos de falla y establece ventanas de intervención con información confiable.</p>",
+    "buttons": [
+      {
+        "label": "Agendemos una llamada",
+        "href": "/contacto/"
+      },
+      {
+        "label": "Ver casos de estudio",
+        "href": "/casos-de-estudio/"
+      }
+    ]
+  }
+}

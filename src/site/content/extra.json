@@ -1,0 +1,100 @@
+{
+  "industries": [
+    {
+      "slug": "industria-acerera",
+      "name": "Acerera",
+      "image": "/assets/acerera.jpg",
+      "title": "Acerera",
+      "heading": "Confiabilidad para la industria <em>acerera</em>.",
+      "paras": [
+        "Texto por llenar. Esta página no existe en el sitio original; MPC debe proporcionar el contenido de la industria y se edita desde Panel → Editar páginas."
+      ]
+    },
+    {
+      "slug": "industria-cementera",
+      "name": "Cemento",
+      "image": "/assets/cementera.jpg",
+      "title": "Cemento",
+      "heading": "Confiabilidad para la industria <em>cemento</em>.",
+      "paras": [
+        "Texto por llenar. Esta página no existe en el sitio original; MPC debe proporcionar el contenido de la industria y se edita desde Panel → Editar páginas."
+      ]
+    },
+    {
+      "slug": "industria-papelera",
+      "name": "Papelera",
+      "image": "/assets/papelera.jpg",
+      "title": "Papelera",
+      "heading": "Confiabilidad para la industria <em>papelera</em>.",
+      "paras": [
+        "Texto por llenar. Esta página no existe en el sitio original; MPC debe proporcionar el contenido de la industria y se edita desde Panel → Editar páginas."
+      ]
+    },
+    {
+      "slug": "industria-minera",
+      "name": "Minería",
+      "image": "/assets/industria-mina.jpg",
+      "title": "Minería",
+      "heading": "Confiabilidad para la industria <em>minería</em>.",
+      "paras": [
+        "Texto por llenar. Esta página no existe en el sitio original; MPC debe proporcionar el contenido de la industria y se edita desde Panel → Editar páginas."
+      ]
+    },
+    {
+      "slug": "industria-automotriz",
+      "name": "Automotriz",
+      "image": "/assets/industria-automotriz.jpg",
+      "title": "Automotriz",
+      "heading": "Confiabilidad para la industria <em>automotriz</em>.",
+      "paras": [
+        "Texto por llenar. Esta página no existe en el sitio original; MPC debe proporcionar el contenido de la industria y se edita desde Panel → Editar páginas."
+      ]
+    },
+    {
+      "slug": "industria-alimentos",
+      "name": "Alimentos",
+      "image": "/assets/industria-alimentos.jpg",
+      "title": "Alimentos",
+      "heading": "Confiabilidad para la industria <em>alimentos</em>.",
+      "paras": [
+        "Texto por llenar. Esta página no existe en el sitio original; MPC debe proporcionar el contenido de la industria y se edita desde Panel → Editar páginas."
+      ]
+    },
+    {
+      "slug": "industria-quimica",
+      "name": "Química",
+      "image": "",
+      "title": "Química",
+      "heading": "Confiabilidad para la industria <em>química</em>.",
+      "paras": [
+        "Texto por llenar. Esta página no existe en el sitio original; MPC debe proporcionar el contenido de la industria y se edita desde Panel → Editar páginas."
+      ]
+    }
+  ],
+  "orios": {
+    "title": "Plataforma ORIOS"
+  },
+  "recursos": {
+    "title": "Recursos técnicos",
+    "items": [
+      {
+        "title": "Blog y artículos",
+        "text": "Texto por llenar.",
+        "href": "/blog/",
+        "cta": "Ver artículos",
+        "icon": "news"
+      },
+      {
+        "title": "Casos de estudio",
+        "text": "Texto por llenar.",
+        "href": "/casos-de-estudio/",
+        "cta": "Ver casos",
+        "icon": "book"
+      }
+    ]
+  },
+  "contacto": {
+    "title": "Texto por llenar",
+    "text": "El original solo tiene el encabezado en esta página. Agrega aquí la invitación a contactar desde Panel → Editar páginas."
+  }
+}

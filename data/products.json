@@ -1,0 +1,118 @@
+[
+  {
+    "id": "prod1",
+    "name": "TREA331 Acelerómetro Triaxial Industrial",
+    "slug": "trea331-acelerometro-triaxial-industrial",
+    "category": "Acelerómetro Industrial",
+    "brand": "CTC",
+    "image": "/assets/TREA331.png",
+    "excerpt": "Acelerómetro triaxial industrial de 100 mV/g diseñado para el monitoreo y análisis de vibraciones en aplicaciones de mantenimiento predictivo y monitoreo de condición.",
+    "body": "<p>El CTC TREA331 es un acelerómetro triaxial industrial diseñado para la medición y análisis de vibraciones en maquinaria y equipos industriales. Su configuración triaxial permite obtener mediciones simultáneas en los ejes X, Y y Z desde un solo punto de medición.</p>\n<p>Cuenta con una sensibilidad de 100 mV/g, amplio rango de frecuencia y construcción robusta en acero inoxidable 316L. Su diseño compacto y de bajo perfil facilita su instalación en espacios reducidos, mientras que su sellado hermético proporciona mayor protección para aplicaciones industriales.</p>",
+    "specs": [
+      [
+        "Desempeño",
+        ""
+      ],
+      [
+        "Sensibilidad",
+        "100 mV/g ±15%"
+      ],
+      [
+        "Rango de frecuencia",
+        "0.5 Hz – 10 kHz"
+      ],
+      [
+        "Rango dinámico",
+        "±80 g pico"
+      ],
+      [
+        "Frecuencia de resonancia",
+        "44 kHz"
+      ],
+      [
+        "Eléctricas",
+        ""
+      ],
+      [
+        "Corriente de excitación",
+        "2–10 mA"
+      ],
+      [
+        "Voltaje de alimentación",
+        "18–30 VDC"
+      ],
+      [
+        "Voltaje de polarización",
+        "10–14 VDC"
+      ],
+      [
+        "Impedancia de salida",
+        "<100 Ω"
+      ],
+      [
+        "Construcción",
+        ""
+      ],
+      [
+        "Tipo de sensor",
+        "Acelerómetro triaxial"
+      ],
+      [
+        "Elemento sensor",
+        "Cerámica PZT"
+      ],
+      [
+        "Tecnología",
+        "Shear Mode"
+      ],
+      [
+        "Material",
+        "Acero inoxidable 316L"
+      ],
+      [
+        "Peso",
+        "110 g"
+      ],
+      [
+        "Conector",
+        "4 Pin Mini-MIL"
+      ],
+      [
+        "Montaje",
+        "1/4-28 / M6x1"
+      ],
+      [
+        "Sellado",
+        "Hermético soldado"
+      ],
+      [
+        "Ambiente y certificación",
+        ""
+      ],
+      [
+        "Temperatura de operación",
+        "-54 a 121 °C"
+      ],
+      [
+        "Protección contra choque",
+        "10,000 g pico"
+      ],
+      [
+        "Certificación",
+        "SIL 2"
+      ]
+    ],
+    "datasheet": "",
+    "published": true,
+    "order": 0,
+    "seoTitle": "Acelerómetro triaxial industrial CTC TREA331 | MPC México",
+    "seoDesc": "Acelerómetro triaxial IEPE CTC TREA331 para medir vibración en maquinaria industrial. Especificaciones, aplicaciones y cotización con MPC México.",
+    "createdAt": "2026-10-16T04:10:10.202Z",
+    "updatedAt": "2026-10-16T04:10:10.202Z",
+    "highlights": "100 mV/g | Sensibilidad\n0.5 Hz – 10 kHz | Rango de frecuencia\nX · Y · Z | Medición triaxial\nSIL 2 | Certificación",
+    "applications": "Motores eléctricos\nBombas\nVentiladores\nCompresores\nReductores y cajas de engranes\nMaquinaria rotativa en general",
+    "features": "Mide los tres ejes desde un solo punto de montaje.\nConstrucción en acero inoxidable 316L con sellado hermético soldado.\nDiseño compacto y de bajo perfil para espacios reducidos.\nOpera de -54 a 121 °C y soporta impactos de hasta 10,000 g.",
+    "kind": "sensor",
+    "model": "TREA331"
+  }
+]

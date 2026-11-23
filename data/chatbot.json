@@ -1,0 +1,161 @@
+{
+  "enabled": false,
+  "team": "Equipo MPC",
+  "welcome": {
+    "greeting": "¡Hola! 👋 Soy el asistente de MPC. ¿En qué te puedo ayudar hoy?",
+    "options": [
+      {
+        "label": "Quiero cotizar un servicio o producto",
+        "funnel": "prospecto"
+      },
+      {
+        "label": "Ya soy cliente y necesito soporte",
+        "funnel": "soporte"
+      }
+    ]
+  },
+  "funnels": {
+    "prospecto": {
+      "name": "Prospectos",
+      "icon": "🏭",
+      "formType": "contacto",
+      "steps": [
+        {
+          "id": "service",
+          "question": "¿Qué te interesa?",
+          "field": null,
+          "dataKey": "solution",
+          "options": [
+            {
+              "label": "Pólizas de monitoreo",
+              "value": "Pólizas de monitoreo de condición"
+            },
+            {
+              "label": "Análisis de vibración",
+              "value": "Análisis avanzado de vibración"
+            },
+            {
+              "label": "Motores eléctricos o termografía",
+              "value": "Motores eléctricos / Termografía"
+            },
+            {
+              "label": "Productos, ORIOS o cursos",
+              "value": "Productos / ORIOS / Cursos"
+            }
+          ]
+        },
+        {
+          "id": "industry",
+          "question": "¿En qué industria opera tu planta?",
+          "field": null,
+          "dataKey": "industry",
+          "options": [
+            {
+              "label": "Acerera o minería",
+              "value": "Acerera / Minería"
+            },
+            {
+              "label": "Cemento o química",
+              "value": "Cemento / Química"
+            },
+            {
+              "label": "Automotriz",
+              "value": "Automotriz"
+            },
+            {
+              "label": "Alimentos, papel u otra",
+              "value": "Alimentos / Papel / Otra"
+            }
+          ]
+        },
+        {
+          "id": "name",
+          "question": "Para conectarte con un asesor, ¿cuál es tu nombre?",
+          "field": "name",
+          "placeholder": "Tu nombre completo"
+        },
+        {
+          "id": "company",
+          "question": "¿Cuál es el nombre de tu empresa?",
+          "field": "company",
+          "placeholder": "Nombre de tu empresa"
+        },
+        {
+          "id": "email",
+          "question": "¿Y cuál es tu correo electrónico?",
+          "field": "email",
+          "placeholder": "tu@empresa.com",
+          "inputType": "email"
+        }
+      ],
+      "successMessage": "¡Listo, {name}! Un especialista de MPC te contactará a la brevedad. 🎯",
+      "successOptions": [
+        {
+          "label": "Ver casos de estudio",
+          "action": "link:/casos-de-estudio/"
+        },
+        {
+          "label": "Cerrar chat",
+          "action": "close"
+        }
+      ],
+      "noteTemplate": "[Chatbot] Interés: {solution} | Industria: {industry}"
+    },
+    "soporte": {
+      "name": "Soporte",
+      "icon": "🛠️",
+      "formType": "contacto",
+      "steps": [
+        {
+          "id": "topic",
+          "question": "¿Con qué necesitas ayuda?",
+          "field": null,
+          "dataKey": "topic",
+          "options": [
+            {
+              "label": "Plataforma ORIOS o acceso",
+              "value": "Plataforma / acceso"
+            },
+            {
+              "label": "Reporte o diagnóstico",
+              "value": "Reporte / diagnóstico"
+            },
+            {
+              "label": "Facturación",
+              "value": "Facturación"
+            },
+            {
+              "label": "Otro tema",
+              "value": "Otro"
+            }
+          ]
+        },
+        {
+          "id": "name",
+          "question": "¿Cuál es tu nombre?",
+          "field": "name",
+          "placeholder": "Tu nombre completo"
+        },
+        {
+          "id": "email",
+          "question": "{name}, ¿a qué correo te contactamos?",
+          "field": "email",
+          "placeholder": "tu@empresa.com",
+          "inputType": "email"
+        }
+      ],
+      "successMessage": "Gracias, {name}. Nuestro equipo de soporte te escribirá en breve.",
+      "successOptions": [
+        {
+          "label": "Ir a contacto",
+          "action": "link:/contacto/"
+        },
+        {
+          "label": "Cerrar chat",
+          "action": "close"
+        }
+      ],
+      "noteTemplate": "[Chatbot Soporte] Tema: {topic}"
+    }
+  }
+}

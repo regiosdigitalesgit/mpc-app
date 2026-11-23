@@ -1,0 +1,291 @@
+{
+  "hero": {
+    "eyebrow": "Análisis avanzado de vibración",
+    "title": "Análisis de vibraciones para cuando lo convencional no es suficiente."
+  },
+  "intro": {
+    "eyebrow": "Decisiones basadas en evidencia",
+    "title": "Diagnóstico avanzado para identificar la <em>causa raíz</em> de problemas complejos.",
+    "paras": [
+      "<p>En nuestro servicio de análisis de vibraciones aplicamos <strong>análisis avanzados</strong>, como ODS, análisis modal, análisis transitorio y amplificación de movimiento, para estudiar el comportamiento dinámico de maquinaria rotativa.</p>",
+      "<p>Nuestros especialistas interpretan la respuesta vibratoria de cada equipo para <strong>identificar la causa raíz de problemas complejos</strong>, determinar su severidad y definir acciones correctivas con mayor precisión.</p>"
+    ],
+    "buttons": [
+      {
+        "label": "Conoce los casos de estudio",
+        "href": "/casos-de-estudio/"
+      }
+    ],
+    "image": "/assets/analisis-de-vibracion-avanzado.png"
+  },
+  "value": {
+    "eyebrow": "Lo que revela el análisis avanzado",
+    "title": "Profundizamos en el comportamiento de los activos para identificar <em>problemas complejos</em>.",
+    "cards": [
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" id=\"Layer_1\" viewBox=\"0 0 128 128\"><g><path d=\"m124 36h-20c-1.7 0-3 1.3-3 3s1.3 3 3 3h12.8l-31.4 31.4c-1.2 1.2-1.2 3.1 0 4.2.6.6 1.4.9 2.1.9s1.5-.3 2.1-.9l31.4-31.4v12.8c0 1.7 1.3 3 3 3s3-1.3 3-3v-20c0-1.7-1.3-3-3-3z\"></path><path d=\"m79 99c0-7.2-5.2-13.3-12-14.7v-63.1l9 9c.6.6 1.4.9 2.1.9s1.5-.3 2.1-.9c1.2-1.2 1.2-3.1 0-4.2l-14.1-14.1c-1.2-1.2-3.1-1.2-4.2 0l-14.2 14.1c-1.2 1.2-1.2 3.1 0 4.2 1.2 1.2 3.1 1.2 4.2 0l9-9v63.1c-1.9.4-3.7 1.1-5.3 2.2l-44.4-44.5h12.8c1.7 0 3-1.3 3-3s-1.3-3-3-3h-20c-1.7 0-3 1.3-3 3v20c0 1.7 1.3 3 3 3s3-1.3 3-3v-12.8l44.5 44.5c-1.6 2.4-2.5 5.2-2.5 8.3 0 8.3 6.7 15 15 15s15-6.7 15-15zm-15 9c-5 0-9-4-9-9s4-9 9-9 9 4 9 9-4 9-9 9z\"></path></g></svg>",
+        "title": "Resonancia estructural",
+        "text": "Identificamos frecuencias críticas que amplifican la vibración y comprometen la estabilidad operativa."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\"><g id=\"Guides\"></g><g id=\"_x32_0\"></g><g id=\"_x31_9\"></g><g id=\"_x31_8\"></g><g id=\"_x31_7\"></g><g id=\"_x31_6\"></g><g id=\"_x31_5\"></g><g id=\"_x31_4\"></g><g id=\"_x31_3\"></g><g id=\"_x31_2\"><path d=\"m29 9.5c-.552 0-1 .447-1 1v4.5c0 1.103-.897 2-2 2s-2-.897-2-2v-8.5c0-2.481-2.019-4.5-4.5-4.5s-4.5 2.019-4.5 4.5v8c0 1.379-1.122 2.5-2.5 2.5s-2.5-1.121-2.5-2.5v-8.5c0-2.206-1.794-4-4-4s-4 1.794-4 4v4.5c0 .553.448 1 1 1s1-.447 1-1v-4.5c0-1.103.897-2 2-2s2 .897 2 2v8.5c0 2.481 2.019 4.5 4.5 4.5s4.5-2.019 4.5-4.5v-8c0-1.379 1.122-2.5 2.5-2.5s2.5 1.121 2.5 2.5v8.5c0 2.206 1.794 4 4 4s4-1.794 4-4v-4.5c0-.553-.448-1-1-1z\"></path><path d=\"m16.293 23.293-.707.707h-.586c-.552 0-1 .447-1 1s.448 1 1 1h1c.265 0 .52-.105.707-.293l1-1c.391-.391.391-1.023 0-1.414s-1.023-.391-1.414 0z\"></path><path d=\"m29 24h-8c-.035 0-.065.016-.099.02-.457-2.289-2.48-4.02-4.901-4.02s-4.444 1.731-4.901 4.02c-.034-.004-.064-.02-.099-.02h-8c-.552 0-1 .447-1 1s.448 1 1 1h8c.035 0 .065-.016.099-.02.457 2.289 2.48 4.02 4.901 4.02s4.444-1.731 4.901-4.02c.034.004.064.02.099.02h8c.552 0 1-.447 1-1s-.448-1-1-1zm-13 4c-1.654 0-3-1.346-3-3s1.346-3 3-3 3 1.346 3 3-1.346 3-3 3z\"></path></g><g id=\"_x31_1\"></g><g id=\"_x31_0\"></g><g id=\"_x30_9\"></g><g id=\"_x30_8\"></g><g id=\"_x30_7\"></g><g id=\"_x30_6\"></g><g id=\"_x30_5\"></g><g id=\"_x30_4\"></g><g id=\"_x30_3\"></g><g id=\"_x30_2\"></g><g id=\"_x30_1\"></g></svg>",
+        "title": "Modulación de amplitud",
+        "text": "Analizamos patrones dinámicos que evidencian interacciones anormales entre componentes del equipo."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" id=\"Capa_1\" x=\"0px\" y=\"0px\" viewBox=\"0 0 512 512\" style=\"enable-background:new 0 0 512 512;\" xml:space=\"preserve\"><g>\t<g> <path d=\"M500.537,212.423l-59.884-14.532c-3.344-10.535-7.559-20.729-12.595-30.463l30.723-51.203 c3.541-5.902,2.611-13.457-2.256-18.324L414.1,55.475c-4.867-4.867-12.423-5.797-18.323-2.256L344.57,83.941 c-9.735-5.038-19.931-9.253-30.461-12.595l-14.532-59.883C297.944,4.736,291.922,0,285,0h-60c-6.922,0-12.944,4.736-14.577,11.463 l-14.532,59.883c-10.53,3.342-20.726,7.558-30.461,12.595l-51.206-30.722c-5.901-3.541-13.455-2.611-18.323,2.256L53.475,97.9 c-4.867,4.867-5.797,12.422-2.256,18.324l30.723,51.203c-5.047,9.754-9.27,19.971-12.616,30.529l-57.963,14.491 C4.685,214.117,0,220.117,0,227v60c0,6.883,4.685,12.883,11.362,14.552l57.963,14.491c3.348,10.56,7.568,20.774,12.615,30.528 l-30.722,51.203c-3.541,5.902-2.611,13.457,2.256,18.324L95.9,458.525c4.866,4.867,12.421,5.797,18.324,2.256l51.203-30.722 c9.754,5.047,19.972,9.269,30.529,12.616l14.491,57.963C212.117,507.315,218.117,512,225,512h60 c6.883,0,12.883-4.685,14.552-11.362l14.491-57.963c10.558-3.347,20.775-7.569,30.529-12.616l51.203,30.722 c5.901,3.541,13.457,2.611,18.324-2.256l42.426-42.427c4.867-4.867,5.797-12.422,2.256-18.324l-30.722-51.203 c5.036-9.732,9.25-19.926,12.594-30.461l59.884-14.533C507.264,299.945,512,293.922,512,287v-60 C512,220.078,507.264,214.055,500.537,212.423z M482,275.205L425.156,289c-5.333,1.294-9.534,5.397-10.953,10.699 c-3.746,13.998-9.269,27.357-16.413,39.705c-2.731,4.721-2.686,10.552,0.121,15.229l29.12,48.533l-25.863,25.864l-48.532-29.119 c-4.677-2.807-10.509-2.853-15.229-0.122c-12.353,7.146-25.713,12.668-39.709,16.415c-5.266,1.409-9.353,5.564-10.674,10.852 L273.288,482h-36.576l-13.736-54.944c-1.321-5.288-5.408-9.443-10.674-10.852c-13.996-3.746-27.356-9.269-39.709-16.415 c-4.72-2.73-10.551-2.685-15.229,0.122l-48.532,29.119l-25.863-25.864l29.12-48.533c2.807-4.677,2.853-10.509,0.121-15.229 c-7.145-12.348-12.667-25.707-16.413-39.705c-1.409-5.265-5.564-9.352-10.853-10.674L30,275.288v-36.577l54.944-13.736 c5.288-1.322,9.443-5.408,10.853-10.674c3.746-13.998,9.269-27.357,16.414-39.708c2.73-4.721,2.684-10.552-0.122-15.229 l-29.12-48.533l25.863-25.863l48.535,29.12c4.675,2.806,10.507,2.852,15.228,0.121c12.358-7.149,25.718-12.671,39.706-16.414 c5.302-1.418,9.405-5.619,10.7-10.953L236.795,30h36.41l13.794,56.844c1.295,5.333,5.398,9.534,10.7,10.953 c13.988,3.743,27.348,9.265,39.706,16.414c4.719,2.731,10.552,2.685,15.228-0.121l48.535-29.12l25.863,25.863l-29.12,48.533 c-2.806,4.677-2.853,10.508-0.122,15.229c7.146,12.351,12.668,25.71,16.414,39.708c1.419,5.301,5.62,9.405,10.953,10.699 L482,238.795V275.205z\"></path>\t</g></g><g>\t<g> <path d=\"M255,152c-57.897,0-105,47.103-105,105c0,57.897,47.103,105,105,105c57.897,0,105-47.103,105-105 C360,199.103,312.897,152,255,152z M255,332c-41.355,0-75-33.645-75-75c0-41.355,33.645-75,75-75s75,33.645,75,75 S296.355,332,255,332z\"></path>\t</g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g></svg>",
+        "title": "Fallas en engranajes",
+        "text": "Diagnosticamos patrones vibratorios asociados con desgaste, daño o defectos en los dientes."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" height=\"512\" viewBox=\"0 0 128 128\" width=\"512\"><g><path d=\"m64 4.557a59.443 59.443 0 1 0 59.443 59.443 59.51 59.51 0 0 0 -59.443-59.443zm0 115.386a55.943 55.943 0 1 1 55.943-55.943 56.005 56.005 0 0 1 -55.943 55.943z\"></path><path d=\"m64 15.592a48.408 48.408 0 1 0 48.408 48.408 48.463 48.463 0 0 0 -48.408-48.408zm31.186 80.676a8.021 8.021 0 1 1 1.091-1.091q-.537.555-1.091 1.091zm-63.463-1.091a8.032 8.032 0 1 1 1.094 1.094q-.557-.537-1.094-1.094zm1.094-63.448a8.024 8.024 0 1 1 -1.094 1.094q.538-.557 1.094-1.094zm63.46 1.094a8.032 8.032 0 1 1 -1.094-1.094q.556.537 1.094 1.094zm-4.347 23.927a28.663 28.663 0 0 0 -3.073-7.376 11.412 11.412 0 0 0 6.5-1.208 34.86 34.86 0 0 1 2.015 4.857 11.556 11.556 0 0 0 -5.442 3.727zm5.441 18.227a34.86 34.86 0 0 1 -2.015 4.857 11.565 11.565 0 0 0 -6.5-1.208 28.663 28.663 0 0 0 3.074-7.376 11.556 11.556 0 0 0 5.441 3.727zm-17.537 20.38a34.976 34.976 0 0 1 -4.857 2.014 11.556 11.556 0 0 0 -3.727-5.441 28.684 28.684 0 0 0 7.377-3.073 11.567 11.567 0 0 0 1.207 6.5zm-15.834-6.003a25.354 25.354 0 1 1 25.354-25.354 25.384 25.384 0 0 1 -25.354 25.354zm-10.977 8.017a34.86 34.86 0 0 1 -4.857-2.015 11.564 11.564 0 0 0 1.207-6.5 28.684 28.684 0 0 0 7.377 3.074 11.556 11.556 0 0 0 -3.727 5.441zm-20.38-17.537a35.027 35.027 0 0 1 -2.014-4.857 11.556 11.556 0 0 0 5.441-3.727 28.677 28.677 0 0 0 3.073 7.376 11.559 11.559 0 0 0 -6.5 1.208zm-2.014-26.811a34.976 34.976 0 0 1 2.014-4.857 11.415 11.415 0 0 0 6.5 1.208 28.663 28.663 0 0 0 -3.073 7.376 11.556 11.556 0 0 0 -5.441-3.727zm17.537-20.379a34.81 34.81 0 0 1 4.857-2.015 11.556 11.556 0 0 0 3.727 5.441 28.684 28.684 0 0 0 -7.377 3.073 11.562 11.562 0 0 0 -1.207-6.499zm26.811-2.015a34.81 34.81 0 0 1 4.857 2.015 11.564 11.564 0 0 0 -1.207 6.5 28.684 28.684 0 0 0 -7.377-3.074 11.556 11.556 0 0 0 3.727-5.441zm25.9 21.844h-.02a38.425 38.425 0 0 0 -2.648-6.387l.016-.015a11.45 11.45 0 0 0 3.271-6.74 44.644 44.644 0 0 1 6.487 15.6 11.471 11.471 0 0 0 -7.102-2.458zm-18.953-22.7-.015.015a38.355 38.355 0 0 0 -6.387-2.648v-.019a11.466 11.466 0 0 0 -2.462-7.107 44.666 44.666 0 0 1 15.586 6.477 11.471 11.471 0 0 0 -6.718 3.28zm-9.9-2.652a8.027 8.027 0 1 1 -8.024-8.029 8.035 8.035 0 0 1 8.027 8.027zm-19.554 0v.02a38.425 38.425 0 0 0 -6.387 2.648l-.015-.016a11.443 11.443 0 0 0 -6.756-3.261 44.662 44.662 0 0 1 15.621-6.5 11.469 11.469 0 0 0 -2.46 7.107zm-22.7 18.953.016.015a38.39 38.39 0 0 0 -2.648 6.387h-.02a11.472 11.472 0 0 0 -7.107 2.459 44.653 44.653 0 0 1 6.489-15.595 11.457 11.457 0 0 0 3.271 6.732zm-2.652 9.9a8.027 8.027 0 1 1 -8.026 8.026 8.035 8.035 0 0 1 8.027-8.027zm0 19.554h.02a38.425 38.425 0 0 0 2.648 6.387l-.016.015a11.457 11.457 0 0 0 -3.27 6.73 44.661 44.661 0 0 1 -6.484-15.6 11.469 11.469 0 0 0 7.103 2.467zm18.953 22.7.015-.016a38.425 38.425 0 0 0 6.387 2.648v.02a11.448 11.448 0 0 0 2.487 7.113 44.638 44.638 0 0 1 -15.623-6.493 11.456 11.456 0 0 0 6.735-3.271zm9.9 2.652a8.027 8.027 0 1 1 8.029 8.028 8.035 8.035 0 0 1 -8.027-8.027zm19.554 0v-.02a38.436 38.436 0 0 0 6.387-2.647l.015.015a11.456 11.456 0 0 0 6.735 3.274 44.657 44.657 0 0 1 -15.6 6.486 11.463 11.463 0 0 0 2.465-7.107zm22.7-18.953-.015-.015a38.355 38.355 0 0 0 2.648-6.387h.019a11.464 11.464 0 0 0 7.108-2.466 44.641 44.641 0 0 1 -6.485 15.611 11.444 11.444 0 0 0 -3.271-6.742zm2.652-9.9a8.027 8.027 0 1 1 8.031-8.027 8.035 8.035 0 0 1 -8.027 8.027z\"></path><path d=\"m64 46.182a17.818 17.818 0 1 0 17.818 17.818 17.838 17.838 0 0 0 -17.818-17.818zm0 32.136a14.318 14.318 0 1 1 14.318-14.318 14.333 14.333 0 0 1 -14.318 14.318z\"></path></g></svg>",
+        "title": "Fallas en rodamientos",
+        "text": "Analizamos frecuencias características asociadas con defectos en pistas y elementos rodantes."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" id=\"Capa_1\" x=\"0px\" y=\"0px\" viewBox=\"0 0 512 512\" style=\"enable-background:new 0 0 512 512;\" xml:space=\"preserve\" width=\"512\" height=\"512\"><g>\t<g id=\"Page-1_13_\"> <g id=\"finance_and_pointers_export_13_\" transform=\"translate(-416.000000, -306.000000)\"> <path id=\"circles_x2C_-rotation_x2C_-ball_x2C_-sphere_x2C_-roll_x2C_-motion\" d=\"M672,373.763 c66.061,0,119.702,53.172,120.462,119.052C874.237,512.663,928,551.71,928,599.645c0,56.092-73.874,100.014-178.562,115.068 c-8.232,1.184-15.865-4.53-17.049-12.762c-1.184-8.232,4.53-15.865,12.762-17.049c91.42-13.146,152.732-49.599,152.732-85.257 c0-29.187-41.493-59.56-108.865-76.651c-0.021,0.087-0.043,0.174-0.066,0.261C775.963,575.77,728.528,614.704,672,614.704 s-103.963-38.934-116.952-91.448c-0.023-0.087-0.044-0.174-0.066-0.261c-67.372,17.091-108.865,47.464-108.865,76.651 c0,31.162,46.826,62.932,119.651,79.221l-18.757-25.01c-4.99-6.654-3.642-16.092,3.012-21.083 c6.654-4.99,16.092-3.642,21.083,3.012l45.176,60.235c5.805,7.74,2.91,18.867-5.931,22.796l-67.765,30.118 c-7.6,3.378-16.499-0.045-19.877-7.645c-3.378-7.6,0.045-16.499,7.645-19.877l29.314-13.028 C473.831,689.376,416,649.274,416,599.645c0-47.935,53.763-86.982,135.538-106.83C552.298,426.934,605.939,373.763,672,373.763z M672,584.586c49.901,0,90.353-40.452,90.353-90.353S721.901,403.88,672,403.88s-90.353,40.452-90.353,90.353 S622.099,584.586,672,584.586z\"></path> </g>\t</g></g></svg>",
+        "title": "Inestabilidad dinámica",
+        "text": "Evaluamos comportamientos anormales asociados con holguras y condiciones dinámicas del equipo."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" id=\"Layer_1\" viewBox=\"0 0 65 65\"><path d=\"m64.5 9.5c0-5-4-9-9-9s-9 4-9 9c0 4.3 3 7.9 7 8.8v12.2h-19v-12.2c4-.9 7-4.5 7-8.8 0-5-4-9-9-9s-9 4-9 9c0 4.3 3 7.9 7 8.8v12.2h-19v-12.2c4-.9 7-4.5 7-8.8 0-5-4-9-9-9s-9 4-9 9c0 4.3 3 7.9 7 8.8v28.5c-4 .9-7 4.5-7 8.8 0 5 4 9 9 9s9-4 9-9c0-4.3-3-7.9-7-8.8v-12.3h19v12.2c-4 .9-7 4.5-7 8.8 0 5 4 9 9 9s9-4 9-9c0-4.3-3-7.9-7-8.8v-12.2h21c1.1 0 2-.9 2-2v-14.2c4-.9 7-4.5 7-8.8zm-37 0c0-2.8 2.2-5 5-5s5 2.2 5 5-2.2 5-5 5-5-2.2-5-5zm-23 0c0-2.8 2.2-5 5-5s5 2.2 5 5-2.2 5-5 5-5-2.2-5-5zm10 46c0 2.8-2.2 5-5 5s-5-2.2-5-5 2.2-5 5-5 5 2.2 5 5zm23 0c0 2.8-2.2 5-5 5s-5-2.2-5-5 2.2-5 5-5 5 2.2 5 5zm18-41c-2.8 0-5-2.2-5-5s2.2-5 5-5 5 2.2 5 5-2.2 5-5 5z\"></path></svg>",
+        "title": "Problemas de transmisión",
+        "text": "Detectamos patrones vibratorios asociados con anomalías en acoplamientos y sistemas de transmisión."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" height=\"512\" viewBox=\"0 0 64 64\" width=\"512\"><g id=\"Electric_Motor-electronics\" data-name=\"Electric Motor-electronics\"><path d=\"m57 18h-22v-2h3a1 1 0 0 0 1-1v-8a1 1 0 0 0 -1-1h-2v-2a1 1 0 0 0 -1-1h-4a1 1 0 0 0 -1 1v2h-2v-2a1 1 0 0 0 -1-1h-4a1 1 0 0 0 -1 1v2h-2a1 1 0 0 0 -1 1v8a1 1 0 0 0 1 1h3v2h-10a3 3 0 0 0 -3 3v7h-7a1 1 0 0 0 -1 1v6a1 1 0 0 0 1 1h7v8a3 3 0 0 0 3 3h8v2h-4a1 1 0 0 0 -1 1v4a1 1 0 0 0 1 1h34a1 1 0 0 0 1-1v-4a1 1 0 0 0 -1-1h-4v-2h10a5.006 5.006 0 0 0 5-5v-19a5.006 5.006 0 0 0 -5-5zm-7 27h-31v-25h31zm-18-40h2v1h-2zm-8 0h2v1h-2zm-3 3h16v6h-16zm4 8h8v2h-8zm-21 18v-4h6v4zm12 11h-3a1 1 0 0 1 -1-1v-23a1 1 0 0 1 1-1h4v25zm34 8h-32v-2h32zm-5-4h-22v-2h22zm15-7a3 3 0 0 1 -3 3h-5v-25h5a3 3 0 0 1 3 3z\"></path><path d=\"m54 23h4v2h-4z\"></path><path d=\"m54 27h4v2h-4z\"></path><path d=\"m22 22v20a1 1 0 0 0 1 1h23a1 1 0 0 0 1-1v-20a1 1 0 0 0 -1-1h-23a1 1 0 0 0 -1 1zm2 7h21v6h-21zm0 8h21v1h-21zm21-10h-21v-1h21zm-21 14v-1h21v1zm21-18v1h-21v-1z\"></path></g></svg>",
+        "title": "Interacción rotor-estructura",
+        "text": "Analizamos comportamientos asociados con roce, contacto u holguras entre componentes del sistema."
+      },
+      {
+        "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 13a2 2 0 0 0 2-2V7a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0V4a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0v-4a2 2 0 0 1 2-2\"></path></svg>",
+        "title": "Fallas complejas",
+        "text": "Correlacionamos patrones vibratorios para determinar mecanismos de falla de alta complejidad."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "De la vibración al diagnóstico",
+    "title": "Análisis avanzado para tomar <em>decisiones</em> sobre tus activos.",
+    "lead": "<p>Profundizamos en la respuesta dinámica de tus equipos para obtener evidencia técnica, aislar mecanismos de falla y sustentar decisiones de mantenimiento.</p>",
+    "button": {
+      "label": "¡Solicita una cotización!",
+      "href": "/contacto/"
+    },
+    "steps": [
+      {
+        "n": "01.",
+        "title": "Menos paros no programados",
+        "text": "<p><strong>Detectamos</strong> condiciones de falla <strong>a tiempo</strong> para intervenir antes de un paro.</p>"
+      },
+      {
+        "n": "02.",
+        "title": "Mayor confiabilidad operacional",
+        "text": "<p><strong>Evaluamos</strong> la condición del activo para sostener una <strong>operación estable y predecible</strong>.</p>"
+      },
+      {
+        "n": "03.",
+        "title": "Mayor vida útil de los activos",
+        "text": "<p><strong>Identificamos</strong> el deterioro <strong>en etapas tempranas</strong> para prolongar la vida de cada componente.</p>"
+      },
+      {
+        "n": "04.",
+        "title": "Menores costos de reparación",
+        "text": "<p><strong>Detectamos</strong> el mecanismo de falla <strong>antes de que provoque daños mayores</strong>.</p>"
+      }
+    ],
+    "benefits": []
+  },
+  "techniques": {
+    "eyebrow": "Análisis especializados",
+    "title": "Profundiza en la <em>causa</em>, no solo en el <em>síntoma</em>.",
+    "lead": "<p>El análisis de vibraciones integra herramientas avanzadas para resolver desde fallas comunes hasta los problemas dinámicos más complejos.</p>",
+    "items": [
+      {
+        "name": "Análisis ODS",
+        "subtitle": "Visualiza cómo se mueve realmente tu maquinaria",
+        "text": "<p>El <strong>análisis ODS</strong> permite observar y comprender los <strong>patrones reales de movimiento</strong> y <strong>deformación</strong> de una <strong>estructura</strong> o equipo durante su operación normal.</p>",
+        "lists": [
+          {
+            "title": "Detecta",
+            "items": [
+              "Deformaciones en operación",
+              "Holguras estructurales",
+              "Problemas de cimentación",
+              "Movimiento relativo entre componentes"
+            ]
+          },
+          {
+            "title": "Valor que aporta",
+            "items": [
+              "Identificación visual del problema",
+              "Correcciones estructurales dirigidas",
+              "Validación de modificaciones"
+            ]
+          }
+        ],
+        "how": "<p><strong>Cómo ayuda:</strong> Facilita la identificación de causas raíz en equipos que presentan vibraciones persistentes o problemas recurrentes.</p>",
+        "image": "/assets/analisis-ods-mpc.png"
+      },
+      {
+        "name": "Amplificación de movimiento",
+        "subtitle": "Haz visible lo que el ojo humano no puede detectar",
+        "text": "<p>Esta tecnología utiliza <strong>video de alta velocidad para amplificar movimientos</strong> imperceptibles y visualizar <strong>comportamientos dinámicos</strong> en maquinaria y estructuras.</p>",
+        "lists": [
+          {
+            "title": "Detecta",
+            "items": [
+              "Vibraciones anormales",
+              "Flexiones estructurales",
+              "Resonancias",
+              "Movimientos excesivos"
+            ]
+          },
+          {
+            "title": "Valor que aporta",
+            "items": [
+              "Diagnósticos rápidos y visuales",
+              "Mayor comprensión del problema",
+              "Comunicación efectiva entre áreas técnicas y operativas"
+            ]
+          }
+        ],
+        "how": "<p><strong>Cómo ayuda: </strong>Permite identificar problemas complejos sin necesidad de detener la producción o realizar desmontajes extensos.</p>",
+        "image": "/assets/amplificacion-de-movimiento.png"
+      },
+      {
+        "name": "Análisis modal",
+        "subtitle": "Comprende el comportamiento dinámico de tus estructuras",
+        "text": "<p>El análisis modal determina las <strong>frecuencias naturales</strong> y modos de <strong>vibración de estructuras</strong> y equipos para <strong>evitar fenómenos de resonancia</strong> que puedan generar daños severos.</p>",
+        "lists": [
+          {
+            "title": "Detecta",
+            "items": [
+              "Frecuencias naturales",
+              "Modos de vibración",
+              "Riesgos de resonancia",
+              "Debilidades estructurales"
+            ]
+          },
+          {
+            "title": "Valor que aporta",
+            "items": [
+              "Mayor seguridad operacional",
+              "Optimización de diseños y modificaciones",
+              "Prevención de fallas estructurales"
+            ]
+          }
+        ],
+        "how": "<p><strong>Cómo ayuda:</strong> Reduce riesgos asociados a vibraciones excesivas en equipos críticos, estructuras metálicas y sistemas de soporte.</p>",
+        "image": "/assets/analisis-modal.png"
+      },
+      {
+        "name": "Análisis transitorio",
+        "subtitle": "Diagnóstico avanzado para eventos dinámicos",
+        "text": "<p>Permite <strong>capturar</strong> y <strong>analizar</strong> <strong>eventos de corta duración</strong> que <strong>no pueden ser detectados</strong> mediante análisis convencionales.</p>",
+        "lists": [
+          {
+            "title": "Detecta",
+            "items": [
+              "Arranques y paros",
+              "Golpes mecánicos",
+              "Eventos de impacto",
+              "Comportamientos dinámicos críticos"
+            ]
+          },
+          {
+            "title": "Valor que aporta",
+            "items": [
+              "Identificación de problemas ocultos",
+              "Diagnósticos más profundos",
+              "Mejor entendimiento de fenómenos complejos"
+            ]
+          }
+        ],
+        "how": "<p><strong>Cómo ayuda:</strong> Permite evaluar condiciones operativas especiales que pueden acelerar el deterioro de los activos.</p>",
+        "image": "/assets/analisis-transitorio.png"
+      },
+      {
+        "name": "Servicio remoto de análisis de vibraciones",
+        "subtitle": "Seguimiento periódico de tus activos sin desplazamiento constante a planta",
+        "text": "<p>Compartes las mediciones de vibración tomadas en tus equipos y los analistas de MPC realizan el diagnóstico, seguimiento de tendencias y reporte de condición de forma remota.</p>",
+        "lists": [
+          {
+            "title": "Detecta",
+            "items": [
+              "Desbalanceos",
+              "Desalineaciones",
+              "Daño en rodamientos",
+              "Tendencias de deterioro"
+            ]
+          },
+          {
+            "title": "Valor que aporta",
+            "items": [
+              "Diagnóstico especializado sin visitas frecuentes",
+              "Reportes periódicos de condición",
+              "Optimización de costos de monitoreo"
+            ]
+          }
+        ],
+        "how": "<p><strong>Cómo ayuda:</strong> Permite a plantas con equipo de medición propio o ubicaciones remotas acceder al criterio de analistas certificados MPC sin requerir presencia constante en sitio.</p>",
+        "image": "/assets/servicio-remoto-de-analisis-de-vibraciones.png"
+      }
+    ]
+  },
+  "industries": null,
+  "banner": "Tu aliado en <em>confiabilidad</em>.",
+  "faq": {
+    "eyebrow": "Preguntas frecuentes",
+    "title": "Lo que necesitas saber.",
+    "items": [
+      {
+        "q": "¿Qué es el análisis de vibración avanzado?",
+        "a": "<p>Es una evaluación especializada de las señales de vibración de los equipos para <strong>identificar condiciones anormales, mecanismos de falla y su evolución</strong> antes de que afecten la operación.</p>"
+      },
+      {
+        "q": "¿Qué tipo de fallas puede detectar?",
+        "a": "<p>Permite identificar condiciones como <strong>desbalanceo, desalineación, holguras, fallas en rodamientos, engranajes y resonancias</strong>, entre otros fenómenos asociados al comportamiento dinámico del equipo.</p>"
+      },
+      {
+        "q": "¿En qué equipos se puede realizar?",
+        "a": "<p>Puede aplicarse en <strong>motores, bombas, ventiladores, compresores, cajas de engranes, turbinas y otros equipos rotativos críticos</strong>.</p>"
+      },
+      {
+        "q": "¿Qué diferencia hay entre un análisis convencional y uno avanzado?",
+        "a": "<p>El análisis avanzado profundiza en la interpretación de las señales mediante <strong>técnicas especializadas para determinar con mayor precisión la naturaleza, severidad y evolución</strong> de una condición de falla.</p>"
+      },
+      {
+        "q": "¿Necesito detener el equipo para realizar el análisis?",
+        "a": "<p>No necesariamente. El análisis normalmente se realiza <strong>con el equipo en operación y bajo sus condiciones habituales de trabajo</strong>, permitiendo evaluar su comportamiento real.</p>"
+      },
+      {
+        "q": "¿Qué recibo al finalizar el análisis?",
+        "a": "<p>Un <strong>diagnóstico de la condición del activo</strong>, con la identificación de posibles mecanismos de falla y recomendaciones orientadas a <strong>tomar decisiones de mantenimiento con mayor certeza</strong>.</p>"
+      },
+      {
+        "q": "¿Con qué frecuencia debe realizarse?",
+        "a": "<p>Depende de la <strong>criticidad del activo, sus condiciones de operación y su historial de comportamiento</strong>. Con estos factores se puede establecer una estrategia de monitoreo adecuada.</p>"
+      },
+      {
+        "q": "¿El análisis puede determinar cuándo ocurrirá una falla?",
+        "a": "<p>No es posible establecer una fecha exacta de falla. Sin embargo, permite <strong>identificar tendencias y cambios en la condición del equipo</strong> para anticipar su evolución y tomar acciones oportunas.</p>"
+      }
+    ]
+  },
+  "cta": {
+    "pill": "Mayor profundidad para entender la condición de tus equipos",
+    "title": "Lleva el análisis de tus activos a un nivel de <em>mayor precisión</em>.",
+    "text": "<p>Obtén información avanzada para localizar el origen de anomalías y definir acciones con mayor certeza.</p>",
+    "buttons": [
+      {
+        "label": "Agendemos una llamada",
+        "href": "/contacto/"
+      },
+      {
+        "label": "Ver casos de estudio",
+        "href": "/casos-de-estudio/"
+      }
+    ]
+  }
+}

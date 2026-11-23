@@ -1,0 +1,19 @@
+{
+  "name": "mpc-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3006",
+    "build": "next build",
+    "start": "next start --port 3006"
+  },
+  "dependencies": {
+    "html-to-image": "^1.11.13",
+    "jose": "^6.2.12",
+    "jspdf": "^4.2.1",
+    "next": "^15.5.27",
+    "nodemailer": "^10.0.14",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
