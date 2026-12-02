@@ -2,8 +2,9 @@
 const nextConfig = {
   trailingSlash: true,
   devIndicators: false,
-  // Paquete autónomo para el servidor (cPanel): incluye solo lo necesario para correr el sitio
-  output: 'standalone',
+  // Paquete autónomo solo para el ZIP de cPanel (scripts/build-deploy.mjs pone NEXT_STANDALONE=1).
+  // En un hosting que publica desde GitHub (npm run build + npm start) se compila normal.
+  ...(process.env.NEXT_STANDALONE === '1' ? { output: 'standalone' } : {}),
   // Permite compilar en otra carpeta sin tocar la del servidor de desarrollo (scripts/build-deploy.mjs)
   distDir: process.env.NEXT_DIST_DIR || '.next',
   // El sitio usa <img> normales: sin optimizador de Next ni sharp (binario atado al sistema

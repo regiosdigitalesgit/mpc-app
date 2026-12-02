@@ -1,12 +1,13 @@
 import fs from 'fs'
 import path from 'path'
+import { DATA_DIR } from '@/lib/data-dir'
 import { hashPassword, checkHash } from '@/lib/account'
 import { Sellers } from '@/lib/data'
 
 // Usuarios adicionales del panel (data/users.json). La cuenta principal sigue en data/auth.json
 // (Account) y siempre es administrador. Cada usuario de ventas tiene su ficha de vendedor
 // (Sellers) para que sus cotizaciones salgan con su nombre, correo y WhatsApp.
-const FILE = path.join(process.cwd(), 'data', 'users.json')
+const FILE = path.join(DATA_DIR, 'users.json')
 const read = () => { try { return JSON.parse(fs.readFileSync(FILE, 'utf-8')) } catch { return [] } }
 const write = (list) => { fs.mkdirSync(path.dirname(FILE), { recursive: true }); fs.writeFileSync(FILE, JSON.stringify(list, null, 2), 'utf-8') }
 const same = (a, b) => String(a || '').trim().toLowerCase() === String(b || '').trim().toLowerCase()

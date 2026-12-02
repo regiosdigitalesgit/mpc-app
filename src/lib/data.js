@@ -1,11 +1,12 @@
 import fs from 'fs'
 import path from 'path'
+import { DATA_DIR, dataPaths } from '@/lib/data-dir'
 
-const DIR = path.join(process.cwd(), 'data')
+const DIR = DATA_DIR
 
 function read(file) {
-  const p = path.join(DIR, file)
-  if (!fs.existsSync(p)) {
+  const p = dataPaths(file).find(f => fs.existsSync(f))
+  if (!p) {
     const listFiles = ['articles.json', 'contacts.json', 'subscribers.json', 'quotes.json', 'sellers.json', 'quote-themes.json', 'cases.json', 'products.json', 'vacancies.json', 'downloads.json', 'courses.json']
     return listFiles.includes(file) ? [] : {}
   }

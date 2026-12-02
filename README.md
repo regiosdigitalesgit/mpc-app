@@ -39,7 +39,11 @@ Contenedor fluido: 150 px por lado sin ancho máximo (≥1201 px); 60 px en tabl
 el original mantiene 150 px hasta 768 px). Secciones con 150 px de margen vertical. Tipografía Switzer (títulos 48/64/80 px,
 texto 19.2 px) y Zalando Sans Expanded en etiquetas. Azul #0057FF, lima #C8FF00, tinta #050E2B.
 
-## Publicar (cPanel, Setup Node.js App)
+## Publicar
+- **Desde GitHub (Hostinger u otro hosting Node.js):** cada push publica solo. Variables y pasos en `DEPLOY.md`;
+  lo editado en el panel se guarda en `DATA_DIR`, fuera del proyecto.
+
+### ZIP para cPanel (Setup Node.js App)
 - `node scripts/build-deploy.mjs` — compila y arma `deploy/mpc-deploy.zip` (primera publicación, con `data/` y `.env.production`)
   y `deploy/mpc-actualizacion.zip` (versiones nuevas, sin `data/` ni `.env.production`). Por defecto: `https://nuevo.mpc.mx`, oculto de Google.
 - Producción: `node scripts/build-deploy.mjs https://mpc.mx --index`, o en el servidor cambiar `SITE_URL` y quitar `SITE_NOINDEX=1` en `.env.production`.

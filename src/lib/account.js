@@ -1,10 +1,11 @@
 import fs from 'fs'
 import path from 'path'
+import { DATA_DIR } from '@/lib/data-dir'
 import { scryptSync, randomBytes, timingSafeEqual } from 'crypto'
 
 // Credenciales del panel: data/auth.json (contraseña cifrada con scrypt).
 // Si el archivo no existe se usan ADMIN_USER / ADMIN_PASS de .env.local.
-const FILE = path.join(process.cwd(), 'data', 'auth.json')
+const FILE = path.join(DATA_DIR, 'auth.json')
 
 export function hashPassword(password) {
   const salt = randomBytes(16).toString('hex')

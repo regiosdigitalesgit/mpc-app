@@ -23,7 +23,7 @@ const cp = (a, b) => fs.cpSync(a, b, { recursive: true })
 
 console.log(`\n▸ Compilando para ${SITE_URL}${NOINDEX ? ' (oculto de Google)' : ''}…`)
 rm(path.join(ROOT, DIST)); rm(OUT)
-execSync('npx next build', { stdio: 'inherit', env: { ...process.env, NEXT_DIST_DIR: DIST } })
+execSync('npx next build', { stdio: 'inherit', env: { ...process.env, NEXT_DIST_DIR: DIST, NEXT_STANDALONE: '1' } })
 
 console.log('▸ Armando el paquete…')
 cp(path.join(ROOT, DIST, 'standalone'), OUT)

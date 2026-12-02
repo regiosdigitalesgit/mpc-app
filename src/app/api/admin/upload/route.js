@@ -4,6 +4,7 @@ import { writeFile, mkdir, unlink } from 'fs/promises'
 import path from 'path'
 import { Media } from '@/lib/data'
 import { guard } from '@/lib/session'
+import { DATA_DIR, SEED_DIR, UPLOADS_DIR } from '@/lib/data-dir'
 
 const ALLOWED = ['.jpg', '.jpeg', '.png', '.webp', '.gif', '.avif', '.pdf']
 const MAX_BYTES = 8 * 1024 * 1024
@@ -36,7 +37,7 @@ export async function POST(req) {
 
   // Se guarda fuera de /public para que funcione también en producción (next start)
   const filename = `${slotKey}-${Date.now()}${ext}`
-  const dir = path.join(process.cwd(), 'data', 'uploads')
+  const dir = UPLOADS_DIR
   await mkdir(dir, { recursive: true })
   await writeFile(path.join(dir, filename), Buffer.from(await file.arrayBuffer()))
 
@@ -51,8 +52,7 @@ export async function POST(req) {
 // ¿Algún contenido del panel (artículos, cursos, menú…) usa este archivo?
 function inContent(file) {
   try {
-    const dir = path.join(process.cwd(), 'data')
-    return fs.readdirSync(dir).filter(n => n.endsWith('.json') && n !== 'media.json').some(n => fs.readFileSync(path.join(dir, n), 'utf8').includes(file))
+    return [...new Set([DATA_DIR, SEED_DIR])].filter(d => fs.existsSync(d)).some(dir => fs.readdirSync(dir).filter(n => n.endsWith('.json') && n !== 'media.json').some(n => fs.readFileSync(path.join(dir, n), 'utf8').includes(file)))
   } catch { return true }
 }
 
@@ -65,7 +65,7 @@ export async function DELETE(req) {
   // Borra también el archivo, si ningún otro espacio ni contenido lo usa (evita imágenes huérfanas)
   const file = prev?.file && path.basename(prev.file)
   if (file && !Object.values(Media.all()).some(m => m?.file === prev.file) && !inContent(file)) {
-    await unlink(path.join(process.cwd(), 'data', 'uploads', file)).catch(() => {})
+    await unlink(path.join(UPLOADS_DIR, file)).catch(() => {})
   }
   return NextResponse.json({ ok: true })
 }
